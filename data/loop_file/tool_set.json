@@ -1,0 +1,152 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "deepshard",
+          "lang": "Deepshard",
+          "recipe_id": "[NAMESPACE]:deepshard_ingot",
+          "repair_item": "[NAMESPACE]:deepshard_ingot",
+          "axe": {
+            "digger_tag": "q.any_tag('minecraft:is_axe_item_destructible')",
+            "digger_speed": 9,
+            "durability": 1561,
+            "damage": 7,
+            "enchantable_value": 15,
+            "tags": [
+              "minecraft:is_axe",
+              "minecraft:is_tool",
+              "minecraft:netherite_tier",
+              "minecraft:digger"
+            ]
+          },
+          "hoe": {
+            "digger_tag": "q.any_tag('minecraft:is_hoe_item_destructible')",
+            "digger_speed": 9,
+            "durability": 1561,
+            "damage": 6,
+            "enchantable_value": 15,
+            "tags": [
+              "minecraft:is_hoe",
+              "minecraft:is_tool",
+              "minecraft:netherite_tier"
+            ]
+          },
+          "pickaxe": {
+            "digger_tag": "q.any_tag('minecraft:is_pickaxe_item_destructible')",
+            "digger_speed": 9,
+            "durability": 1561,
+            "damage": 6,
+            "enchantable_value": 15,
+            "tags": [
+              "minecraft:is_pickaxe",
+              "minecraft:is_tool",
+              "minecraft:netherite_tier",
+              "minecraft:digger"
+            ]
+          },
+          "sword": {
+            "enchantable_value": 15,
+            "damage": 8,
+            "durability": 1561,
+            "tags": [
+              "minecraft:is_sword",
+              "minecraft:is_tool",
+              "minecraft:netherite_tier"
+            ]
+          },
+          "shovel": {
+            "digger_tag": "q.any_tag('minecraft:is_shovel_item_destructible')",
+            "digger_speed": 9,
+            "enchantable_value": 15,
+            "damage": 5,
+            "durability": 1561,
+            "tags": [
+              "minecraft:is_shovel",
+              "minecraft:is_tool",
+              "minecraft:netherite_tier",
+              "minecraft:digger"
+            ]
+          }
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}_axe": "${lang} Axe",
+            "item.[NAMESPACE]:${id}_hoe": "${lang} Hoe",
+            "item.[NAMESPACE]:${id}_pickaxe": "${lang} Pickaxe",
+            "item.[NAMESPACE]:${id}_sword": "${lang} Sword",
+            "item.[NAMESPACE]:${id}_shovel": "${lang} Shovel"
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_axe": {
+              "textures": "textures/sb/ob/items/tools/${id}_axe.png"
+            },
+            "[NAMESPACE]:${id}_hoe": {
+              "textures": "textures/sb/ob/items/tools/${id}_hoe.png"
+            },
+            "[NAMESPACE]:${id}_pickaxe": {
+              "textures": "textures/sb/ob/items/tools/${id}_pickaxe.png"
+            },
+            "[NAMESPACE]:${id}_sword": {
+              "textures": "textures/sb/ob/items/tools/${id}_sword.png"
+            },
+            "[NAMESPACE]:${id}_shovel": {
+              "textures": "textures/sb/ob/items/tools/${id}_shovel.png"
+            }
+          }
+        },
+        {
+          "output": "BP/items/tools/${id}_axe.json",
+          "template": "templates/items/axe.item.json"
+        },
+        {
+          "output": "BP/items/tools/${id}_hoe.json",
+          "template": "templates/items/hoe.item.json"
+        },
+        {
+          "output": "BP/items/tools/${id}_pickaxe.json",
+          "template": "templates/items/pickaxe.item.json"
+        },
+        {
+          "output": "BP/items/tools/${id}_sword.json",
+          "template": "templates/items/sword.item.json"
+        },
+        {
+          "output": "BP/items/tools/${id}_shovel.json",
+          "template": "templates/items/shovel.item.json"
+        },
+        {
+          "output": "BP/recipes/tools/${id}_axe.recipe.json",
+          "template": "templates/recipes/axe.recipe.json"
+        },
+        {
+          "output": "BP/recipes/tools/${id}_hoe.recipe.json",
+          "template": "templates/recipes/hoe.recipe.json"
+        },
+        {
+          "output": "BP/recipes/tools/${id}_pickaxe.recipe.json",
+          "template": "templates/recipes/pickaxe.recipe.json"
+        },
+        {
+          "output": "BP/recipes/tools/${id}_sword.recipe.json",
+          "template": "templates/recipes/sword.recipe.json"
+        },
+        {
+          "output": "BP/recipes/tools/${id}_shovel.recipe.json",
+          "template": "templates/recipes/shovel.recipe.json"
+        },
+        {
+          "inject": "BP/scripts/config/items.ts",
+          "location": "// loop_file tool_set",
+          "template": "templates/scripts/toolSet.ts"
+        }
+      ]
+    }
+  ]
+}

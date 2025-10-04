@@ -1,0 +1,326 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_chair",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "[NAMESPACE]:connect": [
+          "sneaked",
+          "single",
+          "end_left",
+          "end_right",
+          "inner",
+          "corner_ne",
+          "corner_se",
+          "corner_sw",
+          "corner_nw"
+        ]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": ["minecraft:cardinal_direction"],
+          "y_rotation_offset": 0
+        }
+      }
+    },
+    "components": {
+      "tag:nonsolid": {},
+      "[NAMESPACE]:connect_chair": {},
+      "[NAMESPACE]:seat": {},
+      "minecraft:map_color": "${map_color}",
+      "tag:[NAMESPACE]:chair": {},
+      "tag:wood": {},
+      "tag:minecraft:is_axe_item_destructible": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "query.all_tags('minecraft:is_axe')"
+            },
+            "destroy_speed": 2
+          }
+        ]
+      },
+      "minecraft:destructible_by_explosion": true,
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].chair.single"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "render_method": "opaque",
+          "texture": "[NAMESPACE]:chair_${id}_legs"
+        },
+        "sides": {
+          "render_method": "opaque",
+          "texture": "[NAMESPACE]:chair_${id}_sides"
+        },
+        "top": {
+          "render_method": "opaque",
+          "texture": "[NAMESPACE]:chair_${id}_top"
+        },
+        "down": {
+          "render_method": "opaque",
+          "texture": "[NAMESPACE]:chair_${id}_bottom"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-7, 0, -7],
+        "size": [14, 10, 14]
+      },
+      "minecraft:selection_box": {
+        "origin": [-7, 0, -7],
+        "size": [14, 10, 14]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": false,
+            "liquid_type": "water",
+            "on_liquid_touches": "popped"
+          }
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') != 'single' && q.block_state('[NAMESPACE]:connect') != 'end_left' && q.block_state('[NAMESPACE]:connect') != 'end_right' && q.block_state('[NAMESPACE]:connect') != 'inner'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_legs"
+            },
+            "backboard": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_backboard"
+            },
+            "sides": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_sides"
+            },
+            "top": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_top_corner"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_bottom_corner"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 0, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, -90, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 180, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 90, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'single' || q.block_state('[NAMESPACE]:connect') == 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.single"
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_legs"
+            },
+            "sides": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_sides"
+            },
+            "top": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_top"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_bottom"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'corner_ne' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.corner"
+          },
+          "minecraft:transformation": {
+            "rotation": [0, 0, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'corner_se' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.corner"
+          },
+          "minecraft:transformation": {
+            "rotation": [0, -90, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'corner_sw' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.corner"
+          },
+          "minecraft:transformation": {
+            "rotation": [0, 180, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'corner_nw' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.corner"
+          },
+          "minecraft:transformation": {
+            "rotation": [0, 90, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'inner' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.merge"
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_legs"
+            },
+            "sides": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_sides"
+            },
+            "backboard": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_backboard"
+            },
+            "top": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_top"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_bottom"
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -7],
+            "size": [16, 10, 14]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -7],
+            "size": [16, 10, 14]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'end_left' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.end.left"
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_legs"
+            },
+            "sides": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_sides"
+            },
+            "backboard": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_backboard"
+            },
+            "top": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_top"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_bottom"
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -7],
+            "size": [15, 10, 14]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -7],
+            "size": [15, 10, 14]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:connect') == 'end_right' && q.block_state('[NAMESPACE]:connect') != 'sneaked'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].chair.end.right"
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_legs"
+            },
+            "sides": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_sides"
+            },
+            "backboard": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_backboard"
+            },
+            "top": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_top"
+            },
+            "down": {
+              "render_method": "opaque",
+              "texture": "[NAMESPACE]:chair_${id}_bottom"
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [-7, 0, -7],
+            "size": [15, 10, 14]
+          },
+          "minecraft:selection_box": {
+            "origin": [-7, 0, -7],
+            "size": [15, 10, 14]
+          }
+        }
+      }
+    ]
+  }
+}

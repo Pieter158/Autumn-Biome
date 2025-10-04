@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_boots",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.boots"
+      }
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}_boots",
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet",
+        "protection": "${protection.boots}"
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_feet",
+        "value": "${enchant_value.boots}"
+      },
+      "minecraft:durability": {
+        "max_durability": "${durability.boots}"
+      }
+    }
+  }
+}

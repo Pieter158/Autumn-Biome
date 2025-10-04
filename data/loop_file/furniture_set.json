@@ -1,0 +1,276 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "willow",
+          "recipe_id": "willow_fence_gate",
+          "sound": "wood",
+          "lang": "Willow",
+          "map_color": "#B4BF61",
+          "prefix": "[NAMESPACE]:"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_door_cabinet": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_drawer_cabinet": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_counter": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_chair": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_table": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_shelf": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_stool": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_special_fence": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_special_fence_gate": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_shutter": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_glass_door": { "sound": "${sound}" },
+            "[NAMESPACE]:${id}_glass_trapdoor": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_door_cabinet.name": "${lang} Door Cabinet",
+            "tile.[NAMESPACE]:${id}_drawer_cabinet.name": "${lang} Drawer Cabinet",
+            "tile.[NAMESPACE]:${id}_counter.name": "${lang} Counter",
+            "tile.[NAMESPACE]:${id}_chair.name": "${lang} Chair",
+            "tile.[NAMESPACE]:${id}_table.name": "${lang} Table",
+            "tile.[NAMESPACE]:${id}_shelf.name": "${lang} Shelf",
+            "tile.[NAMESPACE]:${id}_stool.name": "${lang} Stool",
+            "tile.[NAMESPACE]:${id}_special_fence.name": "${lang} Special Fence",
+            "tile.[NAMESPACE]:${id}_special_fence_gate.name": "${lang} Special Fence Gate",
+            "tile.[NAMESPACE]:${id}_shutter.name": "${lang} Shutter",
+            "tile.[NAMESPACE]:${id}_glass_door.name": "${lang} Glass Door",
+            "tile.[NAMESPACE]:${id}_glass_trapdoor.name": "${lang} Glass Trapdoor"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_glass_door": {
+              "textures": "textures/sb/ob/items/glass_door/${id}/glass_door.png"
+            },
+
+            "[NAMESPACE]:cabinet_${id}_door": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_door_bottom": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door_bottom.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_door_bottom_open": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door_bottom_open.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_door_open": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door_open.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_door_top": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door_top.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_door_top_open": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/door_top_open.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer_left": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer_left.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer_open": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer_open.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer_open_left": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer_open_left.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer_open_right": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer_open_right.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_drawer_right": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/drawer_right.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_front_2": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/front_2.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_sides": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/sides.png"
+            },
+            "[NAMESPACE]:cabinet_${id}_top": {
+              "textures": "textures/sb/ob/blocks/cabinet/${id}/top.png"
+            },
+
+            "[NAMESPACE]:chair_${id}_backboard": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/backboard.png"
+            },
+            "[NAMESPACE]:chair_${id}_bottom": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/bottom.png"
+            },
+            "[NAMESPACE]:chair_${id}_bottom_corner": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/bottom_corner.png"
+            },
+            "[NAMESPACE]:chair_${id}_legs": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/legs.png"
+            },
+            "[NAMESPACE]:chair_${id}_sides": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/sides.png"
+            },
+            "[NAMESPACE]:chair_${id}_stool": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/stool.png"
+            },
+            "[NAMESPACE]:chair_${id}_top": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/top.png"
+            },
+            "[NAMESPACE]:chair_${id}_top_corner": {
+              "textures": "textures/sb/ob/blocks/chair/${id}/top_corner.png"
+            },
+
+            "[NAMESPACE]:${id}_herringbone_planks": {
+              "textures": "textures/sb/ob/blocks/decorated_planks/${id}/herringbone_planks.png"
+            },
+            "[NAMESPACE]:${id}_square_basket_planks": {
+              "textures": "textures/sb/ob/blocks/decorated_planks/${id}/square_basket_planks.png"
+            },
+            "[NAMESPACE]:${id}_tiled_planks": {
+              "textures": "textures/sb/ob/blocks/decorated_planks/${id}/tiled_planks.png"
+            },
+            "[NAMESPACE]:${id}_wide_planks": {
+              "textures": "textures/sb/ob/blocks/decorated_planks/${id}/wide_planks.png"
+            },
+
+            "[NAMESPACE]:${id}_special_fence_connect": {
+              "textures": "textures/sb/ob/blocks/fence/${id}/special_fence.connect.png"
+            },
+            "[NAMESPACE]:${id}_special_fence": {
+              "textures": "textures/sb/ob/blocks/fence/${id}/special_fence.png"
+            },
+            "[NAMESPACE]:${id}_special_fence_gate": {
+              "textures": "textures/sb/ob/blocks/fence/${id}/special_fence_gate.png"
+            },
+
+            "[NAMESPACE]:${id}_framed_glass_side": {
+              "textures": "textures/sb/ob/blocks/framed_glass/${id}/side.png"
+            },
+            "[NAMESPACE]:${id}_framed_glass_top": {
+              "textures": "textures/sb/ob/blocks/framed_glass/${id}/top.png"
+            },
+
+            "[NAMESPACE]:${id}_framed_glass": {
+              "textures": "textures/sb/ob/blocks/glass/${id}_framed"
+            },
+
+            "[NAMESPACE]:glass_door_${id}_bottom": {
+              "textures": "textures/sb/ob/blocks/glass_door/${id}/bottom.png"
+            },
+            "[NAMESPACE]:glass_door_${id}_top": {
+              "textures": "textures/sb/ob/blocks/glass_door/${id}/top.png"
+            },
+
+            "[NAMESPACE]:glass_${id}_trapdoor": {
+              "textures": "textures/sb/ob/blocks/glass_trapdoor/${id}/trapdoor.png"
+            },
+            "[NAMESPACE]:table_${id}_sides": {
+              "textures": "textures/sb/ob/blocks/table/${id}/sides.png"
+            },
+            "[NAMESPACE]:table_${id}_top": {
+              "textures": "textures/sb/ob/blocks/table/${id}/top.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/cabinet/door_cabinet_${id}.block.json",
+          "template": "templates/blocks/furniture/door_cabinet.block.json"
+        },
+        {
+          "output": "BP/blocks/cabinet/drawer_cabinet_${id}.block.json",
+          "template": "templates/blocks/furniture/drawer_cabinet.block.json"
+        },
+        {
+          "output": "BP/blocks/table/table_${id}.block.json",
+          "template": "templates/blocks/furniture/table.block.json"
+        },
+        {
+          "output": "BP/blocks/chair/chair_${id}.block.json",
+          "template": "templates/blocks/furniture/chair.block.json"
+        },
+        {
+          "output": "BP/blocks/counter/counter_${id}.block.json",
+          "template": "templates/blocks/furniture/counter.block.json"
+        },
+        {
+          "output": "BP/blocks/shelf/shelf_${id}.block.json",
+          "template": "templates/blocks/furniture/shelf.block.json"
+        },
+        {
+          "output": "BP/blocks/stool/stool_${id}.block.json",
+          "template": "templates/blocks/furniture/stool.block.json"
+        },
+        {
+          "output": "BP/blocks/glass_trapdoor/glass_trapdoor_${id}.block.json",
+          "template": "templates/blocks/furniture/glass_trapdoor.block.json"
+        },
+        {
+          "output": "BP/blocks/special_fence/${id}_special_fence.block.json",
+          "template": "templates/blocks/furniture/special_fence.block.json"
+        },
+        {
+          "output": "BP/blocks/special_fence/${id}_special_fence_gate.block.json",
+          "template": "templates/blocks/furniture/special_fence_gate.block.json"
+        },
+        {
+          "output": "BP/blocks/shutter/${id}_shutter.block.json",
+          "template": "templates/blocks/furniture/shutter.block.json"
+        },
+        {
+          "output": "BP/blocks/glass_door/${id}_glass_door.block.json",
+          "template": "templates/blocks/furniture/glass_door.block.json"
+        },
+
+        {
+          "output": "BP/recipes/table_${id}.recipe.json",
+          "template": "templates/recipes/furniture/table.recipe.json"
+        },
+        {
+          "output": "BP/recipes/counter_${id}.recipe.json",
+          "template": "templates/recipes/furniture/counter.recipe.json"
+        },
+        {
+          "output": "BP/recipes/drawer_cabinet_${id}.recipe.json",
+          "template": "templates/recipes/furniture/drawer_cabinet.recipe.json"
+        },
+        {
+          "output": "BP/recipes/chair_${id}.recipe.json",
+          "template": "templates/recipes/furniture/chair.recipe.json"
+        },
+        {
+          "output": "BP/recipes/door_cabinet_${id}.recipe.json",
+          "template": "templates/recipes/furniture/door_cabinet.recipe.json"
+        },
+        {
+          "output": "BP/recipes/stool_${id}.recipe.json",
+          "template": "templates/recipes/furniture/stool.recipe.json"
+        },
+        {
+          "output": "BP/recipes/glass_door_${id}.recipe.json",
+          "template": "templates/recipes/furniture/glass_door.recipe.json"
+        },
+        {
+          "output": "BP/recipes/special_fence_${id}.recipe.json",
+          "template": "templates/recipes/furniture/special_fence.recipe.json"
+        },
+        {
+          "output": "BP/recipes/special_fence_gate_${id}.recipe.json",
+          "template": "templates/recipes/furniture/special_fence_gate.recipe.json"
+        },
+        {
+          "output": "BP/recipes/shutter_${id}.recipe.json",
+          "template": "templates/recipes/furniture/shutter.recipe.json"
+        },
+        {
+          "inject": "BP/scripts/config/blocks.ts",
+          "location": "// loop file insert furniture",
+          "template": "templates/scripts/furniture.ts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_wall",
+      "menu_category": {
+        "category": "construction",
+        "group": "minecraft:itemGroup.name.walls"
+      },
+      "states": {
+        "[NAMESPACE]:wall_post_bit": [true, false],
+        "[NAMESPACE]:wall_connection_type_north": ["none", "short", "tall"],
+        "[NAMESPACE]:wall_connection_type_east": ["none", "short", "tall"],
+        "[NAMESPACE]:wall_connection_type_south": ["none", "short", "tall"],
+        "[NAMESPACE]:wall_connection_type_west": ["none", "short", "tall"]
+      }
+    },
+    "components": {
+      "tag:[NAMESPACE]:is_wall": {},
+      "[NAMESPACE]:vanilla_wall": {},
+      "minecraft:item_visual": {
+        "geometry": "geometry.[NAMESPACE].wall.item",
+        "material_instances": "${material_instances}"
+      },
+      "minecraft:collision_box": {
+        "origin": [-4, 0, -4],
+        "size": [8, 16, 8]
+      },
+      "minecraft:transformation": {
+        "scale": [1, 2, 1],
+        "scale_pivot": [0, -0.5, 0]
+      },
+      "minecraft:selection_box": {
+        "origin": [-4, 0, -4],
+        "size": [8, 12.32, 8]
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].wall",
+        "bone_visibility": {
+          "center": "q.block_state('[NAMESPACE]:wall_post_bit')",
+          "north": "q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short'",
+          "north_above": "q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall'",
+          "east": "q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short'",
+          "east_above": "q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall'",
+          "south": "q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short'",
+          "south_above": "q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall'",
+          "west": "q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short'",
+          "west_above": "q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall'",
+          "center_slim_south_north": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short'",
+          "center_slim_south_north_above": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall'",
+          "center_slim_east_west": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short'",
+          "center_slim_east_west_above": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall'"
+        }
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": "${explosion_resistance}"
+      },
+      "minecraft:material_instances": "${material_instances}",
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "${map_color}",
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -4],
+            "size": [8, 12, 8]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -4],
+            "size": [8, 8, 8]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-3, 0, -8],
+            "size": [6, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-3, 0, -8],
+            "size": [6, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short') && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-3, 0, -8],
+            "size": [6, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-3, 0, -8],
+            "size": [6, 6.5, 16]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -3],
+            "size": [16, 12, 6]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -3],
+            "size": [16, 8, 6]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short') && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -4],
+            "size": [16, 12, 8]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -4],
+            "size": [16, 8, 8]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -3],
+            "size": [16, 12, 6]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -3],
+            "size": [16, 6.5, 6]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 6.5, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "!q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 6.5, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [8, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -4],
+            "size": [12, 12, 8]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -4],
+            "size": [12, 8, 8]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -4],
+            "size": [8, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -4],
+            "size": [8, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -4],
+            "size": [12, 12, 8]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -4],
+            "size": [12, 8, 8]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [12, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [12, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [12, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [12, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -4],
+            "size": [12, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -4],
+            "size": [12, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -4],
+            "size": [12, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -4],
+            "size": [12, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_south') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_east') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-4, 0, -8],
+            "size": [12, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-4, 0, -8],
+            "size": [12, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && q.block_state('[NAMESPACE]:wall_connection_type_west') == 'none'",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [12, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [12, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && q.block_state('[NAMESPACE]:wall_connection_type_north') == 'none' && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -4],
+            "size": [16, 12, 12]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -4],
+            "size": [16, 8, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:wall_post_bit') && (q.block_state('[NAMESPACE]:wall_connection_type_north') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_north') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_east') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_east') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_south') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_south') == 'tall') && (q.block_state('[NAMESPACE]:wall_connection_type_west') == 'short' || q.block_state('[NAMESPACE]:wall_connection_type_west') == 'tall')",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 12, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 8, 16]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_planks",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.planks"
+      }
+    },
+    "components": {
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": false,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      },
+      "tag:solid": {},
+      "tag:planks": {},
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "tag:injector:wood_default": {},
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:${id}_planks",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "${map_color}"
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_leavier_leaves",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "[NAMESPACE]:feature": [false, true]
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": ["minecraft:block_face"]
+        }
+      }
+    },
+    "components": {
+      "minecraft:replaceable": {},
+      "tag:nonsolid": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:geometry": "geometry.[NAMESPACE].leavier_leaves",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:${id}_leavier_leaves",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": false,
+      "minecraft:transformation": {
+        "translation": [0, 1, 0],
+        "scale": [1.5, 1.5, 1.5]
+      },
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#7EA2E9",
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 1, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["down"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, -1, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["up"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [-1, 0, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["east"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [1, 0, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["west"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 0, 1],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["north"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('[NAMESPACE]:feature') == false",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 0, -1],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["south"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, -1, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["down"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 1, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["up"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [1, 0, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["east"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [-1, 0, 0],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["west"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 0, -1],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["north"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('[NAMESPACE]:feature') == true",
+        "components": {
+          "minecraft:transformation": {
+            "translation": [0, 0, 1],
+            "scale": [1.5, 1.5, 1.5]
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["south"],
+                "block_filter": ["${parent_leaf_type}"]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "granite",
+          "sound": "stone",
+          "lang": "Granite",
+          "destroy_speed_component": "tag:injector:stone_default",
+          "map_color": "#9F6B58"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_pillar": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_pillar.name": "${lang} Pillar"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_pillar_side": {
+              "textures": "textures/sb/ob/blocks/pillar/${id}_side.png"
+            },
+            "[NAMESPACE]:${id}_pillar_top": {
+              "textures": "textures/sb/ob/blocks/pillar/${id}_top.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/pillar/${id}_log.block.json",
+          "template": "templates/pillar.block.json"
+        }
+      ]
+    }
+  ]
+}

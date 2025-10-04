@@ -1,0 +1,18 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_stairs"
+    },
+    "tags": ["crafting_table"],
+    "assume_symmetry": true,
+    "pattern": ["#  ", "## ", "###"],
+    "key": {
+      "#": "${crafting_id}:${id}"
+    },
+    "result": {
+      "item": "[NAMESPACE]:${id}_stairs",
+      "count": 4
+    }
+  }
+}

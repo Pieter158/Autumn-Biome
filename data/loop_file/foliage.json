@@ -1,0 +1,217 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "succulent",
+          "sound": "grass",
+          "lang": "Succelent",
+          "geometry": "geometry.[NAMESPACE].cross_small",
+          "placement_filter": "injector:placement_filter_component_foliage",
+          "selection_box": {
+            "origin": [-5.5, 0, -5.5],
+            "size": [11, 12, 11]
+          },
+          "menu_category": {
+            "category": "nature",
+            "group": "minecraft:itemGroup.name.grass"
+          },
+          "empty_loot": true,
+
+          "material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:succulent",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          },
+          "seperate_item_texture": false,
+          "liquid_detection": "popped",
+          "random_offset": true
+        },
+        {
+          "id": "mycelium_sprouts",
+          "sound": "grass",
+          "lang": "Mycelium Sprouts",
+
+          "geometry": "geometry.[NAMESPACE].cross_small",
+          "placement_filter": "injector:placement_filter_component_foliage",
+          "selection_box": {
+            "origin": [-7.0, 0.0, -7.0],
+            "size": [14.0, 10.0, 14.0]
+          },
+          "empty_loot": true,
+
+          "menu_category": {
+            "category": "nature",
+            "group": "minecraft:itemGroup.name.grass"
+          },
+          "material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:mycelium_sprouts",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          },
+          "seperate_item_texture": false,
+          "liquid_detection": "popped",
+          "random_offset": true
+        },
+        {
+          "id": "fungal_sprouts",
+          "sound": "grass",
+          "lang": "Fungal Sprouts",
+          "geometry": "geometry.[NAMESPACE].cross_small",
+          "placement_filter": "injector:placement_filter_stone",
+          "selection_box": {
+            "origin": [-5.5, 0, -5.5],
+            "size": [11, 5, 11]
+          },
+          "menu_category": {
+            "category": "nature",
+            "group": "minecraft:itemGroup.name.grass"
+          },
+          "material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:fungal_sprouts",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          },
+          "seperate_item_texture": false,
+          "liquid_detection": "popped",
+          "random_offset": true
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}.name": "${lang}",
+            "item.[NAMESPACE]:${id}": "${lang}"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/blocks/foliage/${id}.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_bottom": {
+              "textures": "textures/sb/ob/blocks/foliage/${id}.bottom.png"
+            },
+            "[NAMESPACE]:${id}_top": {
+              "textures": "textures/sb/ob/blocks/foliage/${id}.top.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "include": [
+            {
+              "seperate_item_texture": false
+            }
+          ],
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/blocks/foliage/${id}.top.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "include": [
+            {
+              "seperate_item_texture": true
+            }
+          ],
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/items/foliage/${id}.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/foliage/${id}.block.json",
+          "template": "templates/blocks/double_foliage.block.json"
+        },
+        {
+          "include": [
+            {
+              "empty_loot": true
+            }
+          ],
+          "output": "BP/blocks/foliage/${id}.block.json",
+          "component_modifications": {
+            "add_components": {
+              "minecraft:loot": "loot_tables/empty.json"
+            }
+          }
+        },
+        {
+          "output": "BP/items/foliage/${id}.item.json",
+          "template": "templates/items/foliage.item.json"
+        },
+        {
+          "include": [
+            {
+              "recipe": {}
+            }
+          ],
+          "output": "BP/recipes/foliage/${id}.recipe.json",
+          "template": "templates/recipes/foliage.recipe.json"
+        },
+        {
+          "output": "BP/blocks/foliage/${id}.block.json",
+          "template": "templates/blocks/double_foliage.block.json",
+          "include": [
+            {
+              "random_offset": true
+            }
+          ],
+          "component_modifications": {
+            "add_components": {
+              "minecraft:random_offset": {
+                "x": {
+                  "range": {
+                    "min": -4,
+                    "max": 4
+                  },
+                  "steps": 16
+                },
+                "y": {
+                  "range": {
+                    "min": 0,
+                    "max": 0
+                  },
+                  "steps": 16
+                },
+                "z": {
+                  "range": {
+                    "min": -4,
+                    "max": 4
+                  },
+                  "steps": 16
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

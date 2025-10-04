@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "ice_bricks",
+          "input_item": "minecraft:packed_ice",
+          "output_item": "[NAMESPACE]:ice_bricks",
+          "output_count": 1
+        }
+      ],
+      "files": [
+        {
+          "output": "BP/recipes/blocks/sc/${id}_sc.recipe.json",
+          "template": "templates/recipes/stonecutter.recipe.json"
+        }
+      ]
+    }
+  ]
+}

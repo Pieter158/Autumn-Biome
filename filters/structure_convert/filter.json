@@ -1,0 +1,12 @@
+{
+	"description": "Converts mcstructure files directly from a Java or Bedrock world",
+	"exportData": true,
+	"filters": [
+		{
+			"name": "Structure Converts",
+			"runWith": "python",
+			"script": "./main.py"
+		}
+	],
+	"version": "7b5a4d8c7e104f3b9ab12c7e14f34e1204a7691c"
+}

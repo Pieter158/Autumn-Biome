@@ -1,0 +1,98 @@
+{
+  "namespace": "[NAMESPACE]",
+  "features": [
+    {
+      "type": "custom_tree",
+      "name": "willow_tree",
+      "pass": "surface_pass",
+      "structures": [
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.1",
+          "scatter_offset": {
+            "x": -4,
+            "y": 0,
+            "z": -2
+          },
+          "weight": 1
+        },
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.2",
+          "scatter_offset": {
+            "x": -3,
+            "y": 0,
+            "z": -3
+          },
+          "weight": 1
+        },
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.3",
+          "scatter_offset": {
+            "x": -4,
+            "y": 0,
+            "z": -2
+          },
+          "weight": 1
+        },
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.4",
+          "scatter_offset": {
+            "x": -3,
+            "y": 0,
+            "z": -3
+          },
+          "weight": 1
+        },
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.5",
+          "scatter_offset": {
+            "x": -4,
+            "y": 0,
+            "z": -4
+          },
+          "weight": 1
+        },
+        {
+          "name": "[NAMESPACE]:tree/willow_tree.6",
+          "scatter_offset": {
+            "x": -4,
+            "y": 0,
+            "z": -3
+          },
+          "weight": 1
+        }
+      ],
+      "on_blocks": ["minecraft:grass_block"],
+      "block_check_block": "minecraft:short_grass",
+      "biome_filter": {
+        "any_of": [
+          { "test": "has_biome_tag", "operator": "==", "value": "swamp" }
+        ]
+      },
+      "constraints": {
+        "grounded": {},
+        "block_intersection": {
+          "block_allowlist": [
+            "minecraft:air",
+            "minecraft:grass",
+            "minecraft:short_grass",
+            "minecraft:leaves",
+            "minecraft:jungle_leaves"
+          ]
+        }
+      },
+      "rule_distribution": {
+        "iterations": 20,
+        "scatter_chance": 20,
+        "x": {
+          "distribution": "uniform",
+          "extent": [-12, 25]
+        },
+        "y": "query.heightmap(v.originx, v.originz)",
+        "z": {
+          "distribution": "uniform",
+          "extent": [-8, 15]
+        }
+      }
+    }
+  ]
+}

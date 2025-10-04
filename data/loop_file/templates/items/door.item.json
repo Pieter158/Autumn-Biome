@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_door",
+      "menu_category": {
+        "category": "construction",
+        "group": "minecraft:itemGroup.name.door"
+      }
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}_door",
+      "minecraft:block_placer": {
+        "block": "[NAMESPACE]:${id}_door",
+        "use_on": [],
+        "replace_block_item": true
+      },
+      "minecraft:fuel": {
+        "duration": 15
+      }
+    }
+  }
+}

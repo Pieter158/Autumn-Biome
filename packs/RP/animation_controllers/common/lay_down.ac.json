@@ -1,0 +1,71 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.[NAMESPACE].lay_down": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "lay_down": "query.is_laying_down"
+            }
+          ],
+          "blend_transition": 0.5
+        },
+        "lay_down": {
+          "animations": ["sit"],
+          "transitions": [
+            {
+              "idle": "!query.is_laying_down || query.has_rider"
+            }
+          ],
+          "blend_transition": 0.5
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].sit": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "sit": "query.is_sitting"
+            }
+          ],
+          "blend_transition": 1.0
+        },
+        "sit": {
+          "animations": ["sit"],
+          "transitions": [
+            {
+              "idle": "!query.is_sitting || query.has_rider"
+            }
+          ],
+          "blend_transition": 1.0
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].sit.fast": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "sit": "query.is_sitting"
+            }
+          ],
+          "blend_transition": 0.75
+        },
+        "sit": {
+          "animations": ["sit"],
+          "transitions": [
+            {
+              "idle": "!query.is_sitting || query.has_rider"
+            }
+          ],
+          "blend_transition": 0.25
+        }
+      }
+    }
+  }
+}

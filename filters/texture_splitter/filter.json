@@ -1,0 +1,14 @@
+{
+  "filter": {
+    "name": "Texture Splitter",
+    "description": "Splits box UV textures into multiple 16x16 textures for better performance",
+    "version": "1.0.0",
+    "arguments": []
+  },
+  "requires": [
+    {
+      "name": "Pillow",
+      "command": "pip install -r \"$FILTER_DIR/requirements.txt\""
+    }
+  ]
+}

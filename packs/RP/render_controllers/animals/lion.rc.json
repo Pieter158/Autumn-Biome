@@ -1,0 +1,15 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.[NAMESPACE].lion": {
+      "geometry": "Geometry.default",
+      "materials": [{ "*": "Material.default" }],
+      "textures": ["texture.default"],
+      "part_visibility": [
+        {
+          "mane": "!q.is_baby && q.variant != 0"
+        }
+      ]
+    }
+  }
+}

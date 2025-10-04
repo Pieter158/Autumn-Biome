@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:stripped_${id}_log",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.log"
+      }
+    },
+    "components": {
+      "minecraft:block_placer": {
+        "block": "[NAMESPACE]:stripped_${id}_log",
+        "use_on": [],
+        "replace_block_item": true
+      },
+      "minecraft:fuel": {
+        "duration": 15
+      }
+    }
+  }
+}

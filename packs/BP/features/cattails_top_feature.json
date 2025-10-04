@@ -1,0 +1,20 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:single_block_feature": {
+    "description": {
+      "identifier": "[NAMESPACE]:cattails_top_feature"
+    },
+    "places_block": {
+      "name": "[NAMESPACE]:cattails",
+      "states": {
+        "[NAMESPACE]:half": "top"
+      }
+    },
+    "enforce_placement_rules": true,
+    "enforce_survivability_rules": true,
+    "may_attach_to": {
+      "bottom": ["[NAMESPACE]:cattails"]
+    },
+    "may_replace": ["minecraft:air", "minecraft:water"]
+  }
+}

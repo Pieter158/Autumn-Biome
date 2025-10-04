@@ -1,0 +1,37 @@
+{
+  "format_version": "1.18.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "[NAMESPACE]:willow_hole.feature_rule",
+      "places_feature": "[NAMESPACE]:willow_hole_feature"
+    },
+    "conditions": {
+      "placement_pass": "after_surface_pass",
+      "minecraft:biome_filter": [
+        {
+          "any_of": [
+            {
+              "test": "has_biome_tag",
+              "operator": "==",
+              "value": "swamp"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "scatter_chance": 100,
+      "iterations": 100,
+      "coordinate_eval_order": "xzy",
+      "x": {
+        "distribution": "uniform",
+        "extent": [0, 5]
+      },
+      "y": "q.heightmap(v.worldx,v.worldz) + math.random_integer(0,4)",
+      "z": {
+        "distribution": "uniform",
+        "extent": [0, 5]
+      }
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_door",
+      "menu_category": {
+        "category": "construction",
+        "group": "minecraft:itemGroup.name.door"
+      },
+      "states": {
+        "[NAMESPACE]:open": [false, true],
+        "[NAMESPACE]:half": ["bottom", "top"],
+        "[NAMESPACE]:door_mirror": [false, true]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": ["minecraft:cardinal_direction"]
+        }
+      }
+    },
+    "components": {
+      "[NAMESPACE]:interact": {},
+      "tag:injector:wood_door_default": {},
+      "tag:nonsolid": {},
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      },
+      "tag:[NAMESPACE]:disable_silk_touch": {},
+      "tag:door_mirror": {},
+      "[NAMESPACE]:mirror_door": {},
+      "minecraft:collision_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 16, 3]
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 16, 3]
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].door.bottom",
+        "bone_visibility": {
+          "closed": "q.block_state('[NAMESPACE]:open') == 0",
+          "open": "q.block_state('[NAMESPACE]:open') == 1"
+        }
+      },
+      "tag:minecraft:is_axe_item_destructible": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 3,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "query.all_tags('minecraft:is_axe')"
+            },
+            "destroy_speed": 3
+          }
+        ]
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE].door_${id}_bottom",
+          "render_method": "alpha_test_single_sided"
+        }
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "${map_color}",
+      "minecraft:loot": "loot_tables/empty.json"
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('[NAMESPACE]:open') == 0",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 16, 3]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 16, 3]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:open') == 1",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [3, 16, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [3, 16, 16]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "[NAMESPACE]:mirror_door": {},
+          "[NAMESPACE]:tall_block": {},
+          "minecraft:tick": {
+            "interval_range": [1, 1],
+            "looping": false
+          },
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].door.bottom",
+            "bone_visibility": {
+              "closed": "q.block_state('[NAMESPACE]:open') == 0",
+              "open": "q.block_state('[NAMESPACE]:open') == 1"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE].door_${id}_bottom",
+              "render_method": "alpha_test_single_sided"
+            }
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].door.top",
+            "bone_visibility": {
+              "closed": "q.block_state('[NAMESPACE]:open') == 0",
+              "open": "q.block_state('[NAMESPACE]:open') == 1"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE].door_${id}_top",
+              "render_method": "alpha_test_single_sided"
+            },
+            "bottom": {
+              "render_method": "alpha_test_single_sided"
+            }
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["up"],
+                "block_filter": [
+                  {
+                    "name": "[NAMESPACE]:${id}_door"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 180, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, 0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 90, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, 0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 0, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, 0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, -90, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, 0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north' && query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 180, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, -0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east' && query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 90, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, -0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south' && query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 0, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, -0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west' && query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, -90, 0],
+            "scale": [1, 2.0, 1],
+            "scale_pivot": [0, -0.5, 0]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:door_mirror') == 1 && query.block_state('[NAMESPACE]:half') == 'bottom'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].door.bottom.mirror",
+            "bone_visibility": {
+              "closed": "q.block_state('[NAMESPACE]:open') == 0",
+              "open": "q.block_state('[NAMESPACE]:open') == 1"
+            }
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:door_mirror') == 1 && query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].door.top.mirror",
+            "bone_visibility": {
+              "closed": "q.block_state('[NAMESPACE]:open') == 0",
+              "open": "q.block_state('[NAMESPACE]:open') == 1"
+            }
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:open') == 1 && query.block_state('[NAMESPACE]:door_mirror') == 1",
+        "components": {
+          "minecraft:collision_box": {
+            "origin": [5, 0, -8],
+            "size": [3, 16, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [5, 0, -8],
+            "size": [3, 16, 16]
+          }
+        }
+      }
+    ]
+  }
+}

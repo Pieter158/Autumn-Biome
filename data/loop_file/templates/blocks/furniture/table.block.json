@@ -1,0 +1,67 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_table",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "[NAMESPACE]:leg_nw": [true, false],
+        "[NAMESPACE]:leg_ne": [true, false],
+        "[NAMESPACE]:leg_se": [true, false],
+        "[NAMESPACE]:leg_sw": [true, false]
+      }
+    },
+    "components": {
+      "tag:nonsolid": {},
+      "tag:[NAMESPACE]:table_connect": {},
+      "[NAMESPACE]:table_connect": {},
+      "minecraft:map_color": "${map_color}",
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].table",
+        "bone_visibility": {
+          "leg1": "q.block_state('[NAMESPACE]:leg_nw') == 1",
+          "leg2": "q.block_state('[NAMESPACE]:leg_ne') == 1",
+          "leg3": "q.block_state('[NAMESPACE]:leg_se') == 1",
+          "leg4": "q.block_state('[NAMESPACE]:leg_sw') == 1"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:table_${id}_sides",
+          "render_method": "opaque"
+        },
+        "top": {
+          "texture": "[NAMESPACE]:table_${id}_top",
+          "render_method": "opaque"
+        }
+      },
+      "tag:minecraft:is_axe_item_destructible": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "query.all_tags('minecraft:is_axe')"
+            },
+            "destroy_speed": 2
+          }
+        ]
+      },
+      "tag:wood": {},
+
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_fence"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["&*&", "&*&"],
+    "key": {
+      "&": {
+        "item": "[NAMESPACE]:${recipe_id}_planks"
+      },
+      "*": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "[NAMESPACE]:${id}_fence",
+      "count": 3
+    }
+  }
+}

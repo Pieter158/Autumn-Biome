@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "double_jump",
+          "lang": "Potion of Double Jump",
+          "recipe_id": "[NAMESPACE]:flamingo_feather",
+          "duration_text": "§7Double Jump (1:00)"
+        }
+      ],
+      "files": [
+        {
+          "include": [
+            {
+              "duration_text": {}
+            }
+          ],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}_potion": "Potion of ${lang} ~LINEBREAK~${duration_text}"
+          }
+        },
+        {
+          "include": [
+            {
+              "misc": {}
+            }
+          ],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}_potion": "${lang}"
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_potion": {
+              "textures": "textures/sb/ob/items/potions/${id}_potion.png"
+            }
+          }
+        },
+        {
+          "output": "BP/items/potion/${id}_potion.item.json",
+          "template": "templates/items/potion.item.json"
+        },
+        {
+          "include": [
+            {
+              "recipe_id": {}
+            }
+          ],
+          "output": "BP/recipes/potion_${id}.recipe.json",
+          "template": "templates/recipes/potion.recipe.json"
+        }
+      ]
+    }
+  ]
+}

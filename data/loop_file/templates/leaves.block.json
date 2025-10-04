@@ -1,0 +1,58 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_leaves",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.leaves"
+      },
+      "states": {
+        "[NAMESPACE]:player_placed": [false, true]
+      }
+    },
+    "components": {
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      },
+      "[NAMESPACE]:decay_block": {},
+      "tag:injector:leaves_default": {},
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].full_block",
+        "culling": "[NAMESPACE]:culling.leaves",
+        "culling_layer": "minecraft:culling_layer.leaves"
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.2,
+        "item_specific_speeds": [
+          {
+            "item": "minecraft:shears",
+            "destroy_speed": 20.0
+          }
+        ]
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:${id}_leaves",
+          "render_method": "alpha_test_to_opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:light_dampening": 12,
+      "minecraft:map_color": "${map_color_leaves}",
+      "minecraft:loot": "loot_tables/empty.json"
+    }
+  }
+}

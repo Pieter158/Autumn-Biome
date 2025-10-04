@@ -1,0 +1,27 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.[NAMESPACE].common.dance": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "blend_transition": 0.25,
+          "transitions": [
+            {
+              "dance": "q.property('[NAMESPACE]:is_dancing')"
+            }
+          ]
+        },
+        "dance": {
+          "animations": ["dance"],
+          "blend_transition": 0.25,
+          "transitions": [
+            {
+              "default": "!q.property('[NAMESPACE]:is_dancing')"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:cave_mushroom",
+      "menu_category": {
+        "category": "nature",
+        "group": "itemGroup.name.mushroom"
+      }
+    },
+    "components": {
+      "minecraft:block_placer": {
+        "block": "[NAMESPACE]:cave_mushroom",
+        "replace_block_item": true
+      },
+      "minecraft:icon": "[NAMESPACE]:cave_mushroom"
+    }
+  }
+}

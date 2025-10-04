@@ -1,0 +1,18 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_wall"
+    },
+    "tags": ["crafting_table"],
+    "assume_symmetry": true,
+    "pattern": ["###", "###"],
+    "key": {
+      "#": "${crafting_id}:${id}"
+    },
+    "result": {
+      "item": "[NAMESPACE]:${id}_wall",
+      "count": 4
+    }
+  }
+}

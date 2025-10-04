@@ -1,0 +1,70 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.[NAMESPACE].lion": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": ["idle"],
+          "transitions": [
+            {
+              "walk": "query.is_on_ground && query.is_moving && !query.has_rider"
+            },
+            {
+              "run": "query.is_on_ground && query.is_moving && query.has_rider"
+            },
+            {
+              "fly": "!query.is_on_ground"
+            }
+          ],
+          "blend_transition": 0.4
+        },
+        "fly": {
+          "animations": ["fly"],
+          "transitions": [
+            {
+              "walk": "query.is_on_ground && query.is_moving && !query.has_rider"
+            },
+            {
+              "run": "query.is_on_ground && query.is_moving && query.has_rider"
+            },
+            {
+              "idle": "query.is_on_ground && query.ground_speed <= 0"
+            }
+          ],
+          "blend_transition": 0.3
+        },
+        "walk": {
+          "animations": ["walk"],
+          "transitions": [
+            {
+              "fly": "!query.is_on_ground"
+            },
+            {
+              "run": "query.is_on_ground && query.is_moving && query.has_rider"
+            },
+            {
+              "idle": "query.is_on_ground && query.ground_speed <= 0"
+            }
+          ],
+          "blend_transition": 0.4
+        },
+        "run": {
+          "animations": ["run"],
+          "transitions": [
+            {
+              "fly": "!query.is_on_ground"
+            },
+            {
+              "walk": "query.is_on_ground && query.is_moving && !query.has_rider"
+            },
+            {
+              "idle": "query.is_on_ground && query.ground_speed <= 0"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    }
+  }
+}

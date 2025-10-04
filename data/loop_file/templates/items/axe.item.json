@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_axe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.axe"
+      }
+    },
+    "components": {
+      "[NAMESPACE]:sway": {},
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": "${axe.durability}"
+      },
+      "minecraft:damage": "${axe.damage}",
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "${axe.digger_tag}"
+            },
+            "speed": "${axe.digger_speed}"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": "${axe.tags}"
+      },
+      "minecraft:enchantable": {
+        "value": "${axe.enchantable_value}",
+        "slot": "axe"
+      },
+      "minecraft:icon": "[NAMESPACE]:${id}_axe",
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["${repair_item}"],
+            "repair_amount": "context.other->q.remaining_durability + 0.05 * context.other->q.max_durability"
+          }
+        ]
+      }
+    }
+  }
+}

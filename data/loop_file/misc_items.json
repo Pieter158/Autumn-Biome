@@ -1,0 +1,66 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "crocodile_tooth",
+          "lang": "Crocodile Tooth",
+          "menu_category": {
+            "category": "items"
+          }
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}": "${lang}"
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/items/animals/drops/${id}.png"
+            }
+          }
+        },
+        {
+          "output": "BP/items/animals/drops/${id}.item.json",
+          "template": "templates/items/misc.item.json"
+        }
+      ]
+    },
+    {
+      "var": [
+        {
+          "id": "ruby",
+          "lang": "Ruby",
+          "menu_category": {
+            "category": "items"
+          }
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}": "${lang}"
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/items/${id}.png"
+            }
+          }
+        },
+        {
+          "output": "BP/items/${id}.item.json",
+          "template": "templates/items/misc.item.json"
+        }
+      ]
+    }
+  ]
+}

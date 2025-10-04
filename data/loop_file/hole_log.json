@@ -1,0 +1,45 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "oak",
+          "prefix": "",
+          "sound": "wood",
+          "lang": "Oak",
+          "map_color": "#AF8F55"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_hole_log": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_hole_log.name": "${lang} Hole Log"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_hole_log": {
+              "textures": "textures/sb/ob/blocks/log/hole_log/${id}_hole_log.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/log/hole_log/${id}_log.block.json",
+          "template": "templates/hole_log.block.json"
+        },
+        {
+          "output": "BP/loot_tables/sb/ob/blocks/hole_log/${id}_log.loot.json",
+          "template": "templates/loot_tables/hole_log.loot.json"
+        }
+      ]
+    }
+  ]
+}

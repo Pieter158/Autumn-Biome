@@ -1,0 +1,188 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "[NAMESPACE]:count": {
+          "values": { "min": 1, "max": 4 }
+        }
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": ["minecraft:cardinal_direction"],
+          "y_rotation_offset": 0
+        }
+      }
+    },
+    "components": {
+      "tag:plant": {},
+      "tag:nonsolid": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:geometry": {
+        "identifier": "${geometry}",
+        "bone_visibility": {
+          "1": "q.block_state('[NAMESPACE]:count') > 0",
+          "2": "q.block_state('[NAMESPACE]:count') > 1",
+          "3": "q.block_state('[NAMESPACE]:count') > 2",
+          "4": "q.block_state('[NAMESPACE]:count') > 3"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:pebbles",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": ["up"],
+            "block_filter": [
+              "grass_block",
+              "dirt",
+              "podzol",
+              "dirt_with_roots",
+              "coarse_dirt",
+              "sand",
+              "sandstone",
+              "red_sand",
+              "red_sandstone",
+              "stone",
+              "deepslate",
+              "cobblestone",
+              "end_stone",
+              "cobbled_deepslate"
+            ]
+          },
+          {
+            "allowed_faces": ["side"],
+            "block_filter": [
+              {
+                "name": "[NAMESPACE]:pebbles",
+                "states": {
+                  "[NAMESPACE]:count": 1
+                }
+              },
+              {
+                "name": "[NAMESPACE]:pebbles",
+                "states": {
+                  "[NAMESPACE]:count": 2
+                }
+              },
+              {
+                "name": "[NAMESPACE]:pebbles",
+                "states": {
+                  "[NAMESPACE]:count": 3
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "minecraft:collision_box": false
+      },
+      "minecraft:selection_box": {
+        "origin": [-8, 0, -8],
+        "size": [16, 4, 16]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#AEAEAE",
+      "minecraft:loot": "loot_tables/empty.json",
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('[NAMESPACE]:count') == 1",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-7, 0, 0],
+            "size": [8, 4, 7]
+          },
+          "minecraft:collision_box": {
+            "origin": [-7, 0, 0],
+            "size": [8, 4, 7]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:count') == 2",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-7, 0, -5],
+            "size": [14, 4, 12]
+          },
+          "minecraft:collision_box": {
+            "origin": [-7, 0, -5],
+            "size": [14, 4, 12]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('[NAMESPACE]:count') == 3 || q.block_state('[NAMESPACE]:count') == 4",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-7, 0, -7],
+            "size": [14, 4, 14]
+          },
+          "minecraft:collision_box": {
+            "origin": [-7, 0, -7],
+            "size": [14, 4, 14]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:destructible_by_mining": {
+            "seconds_to_destroy": 0.05
+          },
+          "minecraft:transformation": { "rotation": [0, 0, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:destructible_by_mining": {
+            "seconds_to_destroy": 0.05
+          },
+          "minecraft:transformation": { "rotation": [0, -90, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:destructible_by_mining": {
+            "seconds_to_destroy": 0.05
+          },
+          "minecraft:transformation": { "rotation": [0, 180, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:destructible_by_mining": {
+            "seconds_to_destroy": 0.05
+          },
+          "minecraft:transformation": { "rotation": [0, 90, 0] }
+        }
+      }
+    ]
+  }
+}

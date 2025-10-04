@@ -1,0 +1,20 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "match_tool",
+          "minecraft:match_tool_filter_any": ["minecraft:is_shears"]
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "[NAMESPACE]:${id}_hanging_leaves",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

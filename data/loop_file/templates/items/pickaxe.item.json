@@ -1,0 +1,47 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_pickaxe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.pickaxe"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": "${pickaxe.durability}"
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "${pickaxe.digger_tag}"
+            },
+            "speed": "${pickaxe.digger_speed}"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": "${pickaxe.tags}"
+      },
+      "minecraft:damage": "${pickaxe.damage}",
+      "minecraft:enchantable": {
+        "value": "${pickaxe.enchantable_value}",
+        "slot": "pickaxe"
+      },
+      "minecraft:icon": "[NAMESPACE]:${id}_pickaxe",
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["${repair_item}"],
+            "repair_amount": "context.other->q.remaining_durability + 0.05 * context.other->q.max_durability"
+          }
+        ]
+      }
+    }
+  }
+}

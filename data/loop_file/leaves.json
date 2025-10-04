@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "autumn_oak",
+          "lang": "Autmn Oak",
+          "sapling_id": "autumn_oak",
+          "map_color_leaves": "#BF741F",
+          "valid_blocks": ["minecraft:oak_log"]
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_leaves": { "sound": "grass" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_leaves.name": "${lang} Leaves",
+            "item.[NAMESPACE]:${id}_leaves": "${lang} Leaves"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_leaves": {
+              "textures": "textures/sb/ob/blocks/leaves/${id}_leaves.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/leaves/${id}_leaves.block.json",
+          "template": "templates/leaves.block.json"
+        },
+        {
+          "inject": "BP/scripts/config/blocks.ts",
+          "location": "// loop file insert leaves",
+          "template": "templates/scripts/leaves.ts"
+        },
+        {
+          "exclude": [{ "sapling_id": "colored_oak" }],
+
+          "output": "BP/loot_tables/sb/ob/blocks/leaves/${sapling_id}_leaves.decay.loot.json",
+          "template": "templates/loot_tables/leaves.decay.loot.json"
+        }
+      ]
+    }
+  ]
+}

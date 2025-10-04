@@ -1,0 +1,50 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_shovel",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.shovel"
+      }
+    },
+    "components": {
+      "[NAMESPACE]:sway": {},
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": {
+              "tags": "${shovel.digger_tag}"
+            },
+            "speed": "${shovel.digger_speed}"
+          }
+        ]
+      },
+      "minecraft:tags": {
+        "tags": "${shovel.tags}"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": "${shovel.damage}"
+      },
+      "minecraft:durability": {
+        "max_durability": "${shovel.durability}"
+      },
+      "minecraft:enchantable": {
+        "value": "${shovel.enchantable_value}",
+        "slot": "shovel"
+      },
+      "minecraft:icon": "[NAMESPACE]:${id}_shovel",
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["${repair_item}"],
+            "repair_amount": "context.other->q.remaining_durability + 0.05 * context.other->q.max_durability"
+          }
+        ]
+      }
+    }
+  }
+}

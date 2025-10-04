@@ -1,0 +1,1683 @@
+{
+  "world_dir": "./data/structure_convert/worlds/overhauled_world",
+  "export_dir": "./BP/structures/[NAMESPACE]/",
+  "world_gen": true,
+  "identifier_prefix": "[NAMESPACE]",
+  "structures": {
+    "tree/willow_tree.1": {
+      "from": [-30, -60, 14],
+      "to": [-35, -53, 6],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/willow_tree.2": {
+      "from": [-42, -60, 13],
+      "to": [-49, -53, 7],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/willow_tree.3": {
+      "from": [-57, -60, 14],
+      "to": [-64, -53, 6],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/willow_tree.4": {
+      "from": [-71, -60, 14],
+      "to": [-79, -53, 6],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/willow_tree.5": {
+      "from": [-84, -60, 15],
+      "to": [-92, -51, 6],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/willow_tree.6": {
+      "from": [-98, -60, 15],
+      "to": [-106, -50, 5],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:willow_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:willow_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:willow_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/baobab_tree.1": {
+      "from": [-26, -60, -26],
+      "to": [-38, -44, -38],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/baobab_tree.2": {
+      "from": [-40, -60, -27],
+      "to": [-52, -46, -37],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/baobab_tree.3": {
+      "from": [-54, -60, -28],
+      "to": [-64, -49, -38],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/baobab_tree.4": {
+      "from": [-68, -60, -27],
+      "to": [-79, -47, -38],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/baobab_tree.5": {
+      "from": [-82, -60, -28],
+      "to": [-92, -49, -38],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/baobab_tree.6": {
+      "from": [-96, -60, -27],
+      "to": [-108, -46, -37],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:baobab_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:baobab_leaves"]
+      ]
+    },
+    "tree/frozen_pine_tree.1": {
+      "from": [-30, -60, -72],
+      "to": [-34, -45, -76],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/frozen_pine_tree.2": {
+      "from": [-44, -60, -72],
+      "to": [-48, -48, -76],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/frozen_pine_tree.3": {
+      "from": [-58, -60, -72],
+      "to": [-62, -45, -76],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/frozen_pine_tree.4": {
+      "from": [-77, -43, -77],
+      "to": [-71, -60, -71],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/frozen_pine_tree.5": {
+      "from": [-86, -60, -72],
+      "to": [-90, -44, -76],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/frozen_pine_tree.6": {
+      "from": [-100, -60, -72],
+      "to": [-104, -48, -76],
+      "world_gen": false,
+      "replace": [["minecraft:spruce_leaves", "[NAMESPACE]:snowy_leaves"]]
+    },
+    "tree/pine_tree.1": {
+      "from": [-30, -60, -72],
+      "to": [-34, -45, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/pine_tree.2": {
+      "from": [-44, -60, -72],
+      "to": [-48, -48, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/pine_tree.3": {
+      "from": [-58, -60, -72],
+      "to": [-62, -45, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/pine_tree.4": {
+      "from": [-77, -43, -77],
+      "to": [-71, -60, -71],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/pine_tree.5": {
+      "from": [-86, -60, -72],
+      "to": [-90, -44, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/pine_tree.6": {
+      "from": [-100, -60, -72],
+      "to": [-104, -48, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:pine_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:pine_log"]
+      ]
+    },
+    "tree/spruce_tree.1": {
+      "from": [-30, -60, -72],
+      "to": [-34, -45, -76],
+      "world_gen": false
+    },
+    "tree/spruce_tree.2": {
+      "from": [-44, -60, -72],
+      "to": [-48, -48, -76],
+      "world_gen": false
+    },
+    "tree/spruce_tree.3": {
+      "from": [-58, -60, -72],
+      "to": [-62, -45, -76],
+      "world_gen": false
+    },
+    "tree/spruce_tree.4": {
+      "from": [-77, -43, -77],
+      "to": [-71, -60, -71],
+      "world_gen": false
+    },
+    "tree/spruce_tree.5": {
+      "from": [-86, -60, -72],
+      "to": [-90, -44, -76],
+      "world_gen": false
+    },
+    "tree/spruce_tree.6": {
+      "from": [-100, -60, -72],
+      "to": [-104, -48, -76],
+      "world_gen": false
+    },
+    "tree/birch_tree.1": {
+      "from": [-28, -60, -16],
+      "to": [-32, -50, -20],
+      "world_gen": false,
+      "replace": []
+    },
+    "tree/birch_tree.2": {
+      "from": [-44, -60, -16],
+      "to": [-48, -52, -20],
+      "world_gen": false,
+      "replace": []
+    },
+    "tree/birch_tree.3": {
+      "from": [-58, -60, -16],
+      "to": [-62, -53, -20],
+      "world_gen": false,
+      "replace": []
+    },
+    "tree/birch_tree.4": {
+      "from": [-72, -60, -16],
+      "to": [-76, -52, -20],
+      "world_gen": false,
+      "replace": []
+    },
+    "tree/birch_tree.5": {
+      "from": [-100, -60, -16],
+      "to": [-104, -52, -20],
+      "world_gen": false,
+      "replace": []
+    },
+    "tree/birch_tree.6": {
+      "from": [-86, -60, -16],
+      "to": [-90, -53, -20],
+      "world_gen": false,
+      "replace": [["minecraft:emerald_block", "minecraft:birch_log"]]
+    },
+    "tree/autumn_oak_tree.1": {
+      "from": [-28, -60, -16],
+      "to": [-32, -50, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/autumn_oak_tree.2": {
+      "from": [-44, -60, -16],
+      "to": [-48, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/autumn_oak_tree.3": {
+      "from": [-58, -60, -16],
+      "to": [-62, -53, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/autumn_oak_tree.4": {
+      "from": [-72, -60, -16],
+      "to": [-76, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/autumn_oak_tree.5": {
+      "from": [-100, -60, -16],
+      "to": [-104, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"],
+        ["minecraft:emerald_block", "minecraft:birch_log"]
+      ]
+    },
+    "tree/autumn_oak_tree.6": {
+      "from": [-86, -60, -16],
+      "to": [-90, -53, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:autumn_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"],
+        ["minecraft:emerald_block", "minecraft:oak_log"]
+      ]
+    },
+    "tree/colored_oak_tree.1": {
+      "from": [-28, -60, -16],
+      "to": [-32, -50, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/colored_oak_tree.2": {
+      "from": [-44, -60, -16],
+      "to": [-48, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/colored_oak_tree.3": {
+      "from": [-58, -60, -16],
+      "to": [-62, -53, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/colored_oak_tree.4": {
+      "from": [-72, -60, -16],
+      "to": [-76, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"]
+      ]
+    },
+    "tree/colored_oak_tree.5": {
+      "from": [-100, -60, -16],
+      "to": [-104, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"],
+        ["minecraft:emerald_block", "minecraft:birch_log"]
+      ]
+    },
+    "tree/colored_oak_tree.6": {
+      "from": [-86, -60, -16],
+      "to": [-90, -53, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:colored_oak_leaves"],
+        ["minecraft:birch_log", "minecraft:oak_log"],
+        ["minecraft:emerald_block", "minecraft:oak_log"]
+      ]
+    },
+    "tree/yellow_birch_tree.1": {
+      "from": [-28, -60, -16],
+      "to": [-32, -50, -20],
+      "world_gen": false,
+      "replace": [["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"]]
+    },
+    "tree/yellow_birch_tree.2": {
+      "from": [-44, -60, -16],
+      "to": [-48, -52, -20],
+      "world_gen": false,
+      "replace": [["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"]]
+    },
+    "tree/yellow_birch_tree.3": {
+      "from": [-58, -60, -16],
+      "to": [-62, -53, -20],
+      "world_gen": false,
+      "replace": [["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"]]
+    },
+    "tree/yellow_birch_tree.4": {
+      "from": [-72, -60, -16],
+      "to": [-76, -52, -20],
+      "world_gen": false,
+      "replace": [["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"]]
+    },
+    "tree/yellow_birch_tree.5": {
+      "from": [-100, -60, -16],
+      "to": [-104, -52, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"],
+        ["minecraft:emerald_block", "minecraft:birch_log"]
+      ]
+    },
+    "tree/yellow_birch_tree.6": {
+      "from": [-86, -60, -16],
+      "to": [-90, -53, -20],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:birch_leaves", "[NAMESPACE]:yellow_birch_leaves"],
+        ["minecraft:emerald_block", "minecraft:birch_log"]
+      ]
+    },
+    "boulder/boulder.1": {
+      "from": [-30, -60, 25],
+      "to": [-33, -54, 22],
+      "world_gen": false
+    },
+    "boulder/boulder.2": {
+      "from": [-44, -60, 25],
+      "to": [-47, -55, 21],
+      "world_gen": false
+    },
+    "boulder/boulder.3": {
+      "from": [-58, -60, 25],
+      "to": [-60, -53, 22],
+      "world_gen": false
+    },
+    "boulder/boulder.4": {
+      "from": [-72, -60, 24],
+      "to": [-74, -56, 22],
+      "world_gen": false
+    },
+    "boulder/boulder.5": {
+      "from": [-86, -60, 25],
+      "to": [-88, -55, 23],
+      "world_gen": false
+    },
+    "boulder/boulder.6": {
+      "from": [-101, -60, 25],
+      "to": [-103, -54, 23],
+      "world_gen": false
+    },
+    "tree/maple_tree.1": {
+      "from": [-30, -60, -86],
+      "to": [-34, -51, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"]
+      ]
+    },
+    "tree/maple_tree.2": {
+      "from": [-44, -60, -86],
+      "to": [-48, -52, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"]
+      ]
+    },
+    "tree/maple_tree.3": {
+      "from": [-58, -60, -86],
+      "to": [-62, -52, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"]
+      ]
+    },
+    "tree/maple_tree.4": {
+      "from": [-72, -60, -86],
+      "to": [-76, -50, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"]
+      ]
+    },
+    "tree/maple_tree.5": {
+      "from": [-99, -60, -86],
+      "to": [-103, -50, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:maple_syrup_log[[NAMESPACE]:grow_state=4,minecraft:block_face=up]"
+        ]
+      ]
+    },
+    "tree/maple_tree.6": {
+      "from": [-86, -60, -86],
+      "to": [-90, -50, -90],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:maple_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:maple_leaves"],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:maple_syrup_log[[NAMESPACE]:grow_state=4,minecraft:block_face=up]"
+        ]
+      ]
+    },
+    "tree/rain_forest_tree.1": {
+      "from": [-71, -60, 2],
+      "to": [-77, -47, -10],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:jungle_log", "[NAMESPACE]:rain_forest_log"],
+        ["minecraft:jungle_leaves", "[NAMESPACE]:rain_forest_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/rain_forest_tree.2": {
+      "from": [-57, -60, 2],
+      "to": [-63, -46, -9],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:jungle_log", "[NAMESPACE]:rain_forest_log"],
+        ["minecraft:jungle_leaves", "[NAMESPACE]:rain_forest_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/rain_forest_tree.3": {
+      "from": [-83, -60, -1],
+      "to": [-93, -43, -7],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:jungle_log", "[NAMESPACE]:rain_forest_log"],
+        ["minecraft:jungle_leaves", "[NAMESPACE]:rain_forest_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/rain_forest_tree.4": {
+      "from": [-40, -60, -1],
+      "to": [-51, -44, -7],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:jungle_log", "[NAMESPACE]:rain_forest_log"],
+        ["minecraft:jungle_leaves", "[NAMESPACE]:rain_forest_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/rain_forest_tree.5": {
+      "from": [-29, -60, 1],
+      "to": [-35, -49, -9],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:jungle_log", "[NAMESPACE]:rain_forest_log"],
+        ["minecraft:jungle_leaves", "[NAMESPACE]:rain_forest_leaves"],
+        [
+          "minecraft:diamond_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=inner]"
+        ],
+        [
+          "minecraft:emerald_block",
+          "[NAMESPACE]:rain_forest_hanging_leaves[[NAMESPACE]:connect=end]"
+        ]
+      ]
+    },
+    "tree/palm_tree.1": {
+      "from": [-30, -60, -99],
+      "to": [-34, -53, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/palm_tree.2": {
+      "from": [-44, -60, -99],
+      "to": [-48, -54, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/palm_tree.3": {
+      "from": [-58, -60, -99],
+      "to": [-62, -54, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/palm_tree.4": {
+      "from": [-72, -60, -99],
+      "to": [-76, -55, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/palm_tree.5": {
+      "from": [-86, -60, -99],
+      "to": [-90, -52, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/palm_tree.6": {
+      "from": [-100, -60, -99],
+      "to": [-104, -53, -103],
+      "world_gen": true,
+      "replace": [
+        ["minecraft:oak_log", "[NAMESPACE]:palm_log"],
+        ["minecraft:oak_leaves", "[NAMESPACE]:palm_leaves"]
+      ]
+    },
+    "tree/redwood_tree.1": {
+      "from": [-28, -60, -111],
+      "to": [-35, -37, -118],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_tree.2": {
+      "from": [-43, -60, -110],
+      "to": [-50, -44, -117],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_tree.3": {
+      "from": [-56, -60, -109],
+      "to": [-65, -39, -118],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_tree.4": {
+      "from": [-69, -60, -109],
+      "to": [-78, -41, -118],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_tree.5": {
+      "from": [-83, -60, -109],
+      "to": [-93, -35, -118],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_tree.6": {
+      "from": [-99, -60, -110],
+      "to": [-106, -42, -117],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"],
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"]
+      ]
+    },
+    "tree/redwood_pine_tree.1": {
+      "from": [-30, -60, -72],
+      "to": [-34, -45, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "tree/redwood_pine_tree.2": {
+      "from": [-44, -60, -72],
+      "to": [-48, -48, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "tree/redwood_pine_tree.3": {
+      "from": [-58, -60, -72],
+      "to": [-62, -45, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "tree/redwood_pine_tree.4": {
+      "from": [-77, -43, -77],
+      "to": [-71, -60, -71],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "tree/redwood_pine_tree.5": {
+      "from": [-86, -60, -72],
+      "to": [-90, -44, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "tree/redwood_pine_tree.6": {
+      "from": [-100, -60, -72],
+      "to": [-104, -48, -76],
+      "world_gen": false,
+      "replace": [
+        ["minecraft:spruce_leaves", "[NAMESPACE]:redwood_leaves"],
+        ["minecraft:spruce_log", "[NAMESPACE]:redwood_log"]
+      ]
+    },
+    "taiga_abandoned": {
+      "from": [-55, -60, 40],
+      "to": [-64, -49, 51],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["taiga"],
+        "chance": 0.18,
+        "heightmap_base": 63,
+        "floor_height": 2
+      }
+    },
+    "forest_camp": {
+      "from": [-32, -59, 43],
+      "to": [-36, -53, 49],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["forest", "taiga"],
+        "chance": 1,
+        "heightmap_base": 63,
+        "floor_height": 3
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "pillager_ship": {
+      "from": [-87, -57, 50],
+      "to": [-118, -23, 38],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["deep_ocean"],
+        "chance": 0.1,
+        "heightmap_base": 62,
+        "floor_height": 4
+      },
+      "replace": [
+        ["minecraft:diamond_block", "[NAMESPACE]:oak_crate"],
+        ["minecraft:barrier", "minecraft:structure_void"]
+      ]
+    },
+    "snow_camp": {
+      "from": [-68, -60, 52],
+      "to": [-81, -48, 64],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["ice_plains", "cold_taiga"],
+        "chance": 0.18,
+        "heightmap_base": 63,
+        "floor_height": 8
+      },
+      "replace": [
+        ["minecraft:diamond_block", "[NAMESPACE]:oak_crate"],
+        ["minecraft:white_concrete", "[NAMESPACE]:snow_bricks"]
+      ]
+    },
+    "windmill": {
+      "from": [-84, -60, 54],
+      "to": [-98, -40, 64],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["sunflower_plains", "plains"],
+        "chance": 0.15,
+        "heightmap_base": 63,
+        "floor_height": 4
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "watch_tower": {
+      "from": [-59, -60, 77],
+      "to": [-65, -38, 71],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["plains", "forest", "taiga", "savanna"],
+        "chance": 0.12,
+        "heightmap_base": 63,
+        "floor_height": 4
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "abandoned_house": {
+      "from": [-55, -60, 85],
+      "to": [-65, -47, 94],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["taiga", "forest", "plains"],
+        "chance": 0.16,
+        "heightmap_base": 63,
+        "floor_height": 7
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "temple": {
+      "from": [-48, -44, 80],
+      "to": [-26, -59, 54],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["jungle"],
+        "chance": 1,
+        "heightmap_base": 63,
+        "floor_height": 6
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "deepshard_cluster_up.1": {
+      "from": [-6, -53, 35],
+      "to": [-4, -52, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_up.2": {
+      "from": [-2, -53, 35],
+      "to": [0, -51, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_up.3": {
+      "from": [2, -53, 35],
+      "to": [4, -50, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_up.4": {
+      "from": [6, -53, 35],
+      "to": [8, -49, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_up.5": {
+      "from": [10, -53, 35],
+      "to": [12, -48, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_down.1": {
+      "from": [-6, -53, 35],
+      "to": [-4, -58, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_down.2": {
+      "from": [14, -48, 35],
+      "to": [16, -53, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_down.3": {
+      "from": [18, -48, 35],
+      "to": [20, -53, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_down.4": {
+      "from": [22, -48, 35],
+      "to": [24, -53, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "deepshard_cluster_down.5": {
+      "from": [26, -48, 35],
+      "to": [28, -53, 37],
+      "world_gen": false,
+      "replace": [
+        [
+          "minecraft:magenta_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=south]"
+        ],
+        [
+          "minecraft:yellow_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=west]"
+        ],
+        [
+          "minecraft:blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=north]"
+        ],
+        [
+          "minecraft:lime_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=east]"
+        ],
+        [
+          "minecraft:white_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up]"
+        ],
+        [
+          "minecraft:gray_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down]"
+        ],
+        [
+          "minecraft:brown_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:light_blue_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:pink_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=up,[NAMESPACE]:state=top]"
+        ],
+        [
+          "minecraft:black_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=bottom]"
+        ],
+        [
+          "minecraft:green_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=merge]"
+        ],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:deepshard_crystal[minecraft:block_face=down,[NAMESPACE]:state=top]"
+        ],
+        ["minecraft:emerald_block", "[NAMESPACE]:deepshard_debris"]
+      ]
+    },
+    "sunstone_ruin": {
+      "from": [-37, -53, 83],
+      "to": [-52, -35, 98],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["desert"],
+        "chance": 1,
+        "heightmap_base": 63,
+        "floor_height": 15
+      },
+      "replace": [
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=north]",
+          "[NAMESPACE]:sunstone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=north]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=east]",
+          "[NAMESPACE]:sunstone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=east]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=south]",
+          "[NAMESPACE]:sunstone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=south]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=west]",
+          "[NAMESPACE]:sunstone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=west]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_slab",
+          "[NAMESPACE]:sunstone_slab[minecraft:vertical_half=bottom]"
+        ],
+        [
+          "minecraft:cobblestone_slab",
+          "[NAMESPACE]:sunstone_slab[minecraft:vertical_half=bottom]"
+        ],
+        [
+          "minecraft:stone_bricks_slab",
+          "[NAMESPACE]:sunstone_bricks_slab[minecraft:vertical_half=bottom]"
+        ],
+        ["minecraft:mossy_stone_bricks", "[NAMESPACE]:sunstone"],
+        ["minecraft:mossy_cobblestone", "[NAMESPACE]:sunstone"],
+        ["minecraft:stone_bricks", "[NAMESPACE]:sunstone_bricks"],
+        ["minecraft:stone_brick_slab", "[NAMESPACE]:sunstone_bricks_slab"]
+      ]
+    },
+    "ruins1": {
+      "from": [-55, -60, 85],
+      "to": [-65, -47, 94],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["jungle", "forest", "taiga", "cold_taiga"],
+        "chance": 0.08,
+        "heightmap_base": 63,
+        "floor_height": 6
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "desert_house": {
+      "from": [-74, -60, 84],
+      "to": [-84, -41, 96],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["desert"],
+        "chance": 0.15,
+        "heightmap_base": 63,
+        "floor_height": 7
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "piramid": {
+      "from": [-118, -60, 97],
+      "to": [-88, -34, 66],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["desert"],
+        "chance": 0.1,
+        "heightmap_base": 63,
+        "floor_height": 10
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "ruins2": {
+      "from": [-136, -60, 100],
+      "to": [-121, -37, 85],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["jungle", "forest", "taiga", "cold_taiga"],
+        "chance": 0.1,
+        "heightmap_base": 63,
+        "floor_height": 16
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "ruins3": {
+      "from": [-136, -60, 81],
+      "to": [-121, -40, 66],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["jungle", "forest", "taiga", "plains"],
+        "chance": 0.13,
+        "heightmap_base": 63,
+        "floor_height": 15
+      },
+      "replace": [
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=north]",
+          "[NAMESPACE]:limestone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=north]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=east]",
+          "[NAMESPACE]:limestone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=east]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=south]",
+          "[NAMESPACE]:limestone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=south]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_stairs[half=bottom,facing=west]",
+          "[NAMESPACE]:limestone_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=west]"
+        ],
+        [
+          "minecraft:stone_brick_stairs[half=bottom,facing=north]",
+          "[NAMESPACE]:limestone_bricks_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=north]"
+        ],
+        [
+          "minecraft:stone_brick_stairs[half=bottom,facing=east]",
+          "[NAMESPACE]:limestone_bricks_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=east]"
+        ],
+        [
+          "minecraft:stone_brick_stairs[half=bottom,facing=south]",
+          "[NAMESPACE]:limestone_bricks_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=south]"
+        ],
+        [
+          "minecraft:stone_brick_stairs[half=bottom,facing=west]",
+          "[NAMESPACE]:limestone_bricks_stairs[minecraft:vertical_half=bottom, minecraft:cardinal_direction=west]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_slab[type=top]",
+          "[NAMESPACE]:limestone_slab[minecraft:vertical_half=top]"
+        ],
+        [
+          "minecraft:mossy_cobblestone_slab[type=bottom]",
+          "[NAMESPACE]:limestone_slab[minecraft:vertical_half=bottom]"
+        ],
+        [
+          "minecraft:stone_brick_slab",
+          "[NAMESPACE]:limestone_bricks_slab[minecraft:vertical_half=bottom]"
+        ],
+        ["minecraft:mossy_cobblestone", "[NAMESPACE]:limestone"],
+        ["minecraft:stone_bricks", "[NAMESPACE]:limestone_bricks"]
+      ]
+    },
+    "ruins4": {
+      "from": [-154, -60, 81],
+      "to": [-139, -34, 66],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["jungle", "forest", "taiga", "cold_taiga"],
+        "chance": 0.1,
+        "heightmap_base": 63,
+        "floor_height": 16
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    },
+    "witch_hut": {
+      "from": [-142, -60, 87],
+      "to": [-150, -50, 96],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["swampland"],
+        "chance": 0.12,
+        "heightmap_base": 63,
+        "floor_height": 5
+      },
+      "replace": [
+        ["minecraft:diamond_block", "[NAMESPACE]:oak_crate"],
+        ["minecraft:stripped_oak_wood", "[NAMESPACE]:stripped_willow_wood"],
+        ["minecraft:oak_planks", "[NAMESPACE]:willow_planks"],
+        [
+          "minecraft:oak_fence",
+          "[NAMESPACE]:willow_fence[[NAMESPACE]:connect_north=true,[NAMESPACE]:connect_south=true]"
+        ],
+        [
+          "minecraft:mangrove_fence",
+          "[NAMESPACE]:willow_fence[[NAMESPACE]:connect_east=true,[NAMESPACE]:connect_west=true]"
+        ],
+        ["minecraft:oak_wood", "[NAMESPACE]:willow_wood"],
+        [
+          "minecraft:orange_stained_glass",
+          "[NAMESPACE]:willow_door[[NAMESPACE]:half=bottom,[NAMESPACE]:open=false]"
+        ]
+      ]
+    },
+    "mine": {
+      "from": [-71, -60, 81],
+      "to": [-86, -34, 66],
+      "world_gen": true,
+      "spawn_rules": {
+        "include_biomes": ["plains"],
+        "chance": 0.1,
+        "heightmap_base": 63,
+        "floor_height": 16
+      },
+      "replace": [["minecraft:diamond_block", "[NAMESPACE]:oak_crate"]]
+    }
+  },
+
+  "entities": {},
+  "replace": [["minecraft:red_stained_glass", "minecraft:structure_void"]],
+  "split_breakable": true
+}

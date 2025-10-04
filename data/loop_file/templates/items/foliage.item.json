@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": "${menu_category}"
+    },
+    "components": {
+      "minecraft:block_placer": {
+        "block": "[NAMESPACE]:${id}",
+        "use_on": [],
+        "replace_block_item": true
+      },
+      "minecraft:icon": "[NAMESPACE]:${id}"
+    }
+  }
+}

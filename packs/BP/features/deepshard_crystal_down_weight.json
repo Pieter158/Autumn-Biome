@@ -1,0 +1,15 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "[NAMESPACE]:deepshard_crystal_down_weight"
+    },
+    "features": [
+      ["[NAMESPACE]:deepshard_crystal_down_1_feature", 1],
+      ["[NAMESPACE]:deepshard_crystal_down_2_feature", 1],
+      ["[NAMESPACE]:deepshard_crystal_down_3_feature", 1],
+      ["[NAMESPACE]:deepshard_crystal_down_4_feature", 1],
+      ["[NAMESPACE]:deepshard_crystal_down_5_feature", 1]
+    ]
+  }
+}

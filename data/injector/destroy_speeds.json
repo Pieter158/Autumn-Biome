@@ -1,0 +1,202 @@
+{
+  "files": ["BP/blocks/"],
+  "injections": [
+    {
+      "key": "tag:injector:wood_default",
+      "injection": {
+        "tag:minecraft:is_axe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 2,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_axe')"
+              },
+              "destroy_speed": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:crafting_table_default",
+      "injection": {
+        "tag:minecraft:is_axe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 2.5,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_axe')"
+              },
+              "destroy_speed": 2.53333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:mushroom_default",
+      "injection": {
+        "tag:minecraft:is_axe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 0.2,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_axe')"
+              },
+              "destroy_speed": 0.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:banner_default",
+      "injection": {
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 1,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_axe')"
+              },
+              "destroy_speed": 1
+            }
+          ]
+        },
+        "tag:minecraft:is_axe_item_destructible": {}
+      }
+    },
+    {
+      "key": "tag:injector:stone_default",
+      "injection": {
+        "tag:minecraft:is_pickaxe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 5,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_pickaxe')"
+              },
+              "destroy_speed": 1.5333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:end_stone_default",
+      "injection": {
+        "tag:minecraft:is_pickaxe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 10,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_pickaxe')"
+              },
+              "destroy_speed": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:ice_default",
+      "injection": {
+        "tag:minecraft:is_pickaxe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 0.5,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_pickaxe')"
+              },
+              "destroy_speed": 0.5333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:packed_mud_default",
+      "injection": {
+        "tag:minecraft:is_pickaxe_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 1,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_pickaxe')"
+              },
+              "destroy_speed": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:dirt_default",
+      "injection": {
+        "tag:minecraft:is_shovel_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 0.5,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_shovel')"
+              },
+              "destroy_speed": 0.5333
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:wool_default",
+      "injection": {
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 1.2,
+          "item_specific_speeds": [
+            {
+              "item": "minecraft:shears",
+              "destroy_speed": 0.25
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "tag:injector:leaves_default",
+      "injection": {
+        "tag:minecraft:is_hoe_item_destructible": {},
+        "tag:minecraft:is_shears_item_destructible": {},
+        "minecraft:destructible_by_mining": {
+          "seconds_to_destroy": 0.2,
+          "item_specific_speeds": [
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_hoe')"
+              },
+              "destroy_speed": 0.2
+            },
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_sword')"
+              },
+              "destroy_speed": 0.1333333333333333
+            },
+            {
+              "item": {
+                "tags": "query.all_tags('minecraft:is_shears')"
+              },
+              "destroy_speed": 0.0333333333333333
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

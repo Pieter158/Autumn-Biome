@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_planks",
+      "menu_category": {
+        "category": "construction",
+        "group": "minecraft:itemGroup.name.planks"
+      }
+    },
+    "components": {
+      "minecraft:tags": {
+        "tags": ["minecraft:planks"]
+      },
+      "minecraft:block_placer": {
+        "block": "[NAMESPACE]:${id}_planks",
+        "use_on": [],
+        "replace_block_item": true
+      },
+      "minecraft:fuel": {
+        "duration": 15
+      }
+    }
+  }
+}

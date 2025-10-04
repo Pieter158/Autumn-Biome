@@ -1,0 +1,13 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [{ "item": "[NAMESPACE]:${id}" }],
+    "result": {
+      "item": "minecraft:${recipe.item}"
+    }
+  }
+}

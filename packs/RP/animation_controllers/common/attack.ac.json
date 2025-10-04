@@ -1,0 +1,156 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.[NAMESPACE].smash": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "smash": "query.property('[NAMESPACE]:attack_mode') == 'smash' && q.is_delayed_attacking"
+            }
+          ],
+          "blend_transition": 0
+        },
+        "smash": {
+          "animations": ["smash"],
+          "transitions": [
+            {
+              "idle": "!q.is_delayed_attacking"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].delayed_attack": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "attack": "q.has_property('[NAMESPACE]:attack_mode') ? q.property('[NAMESPACE]:attack_mode') == 'default' && query.is_delayed_attacking : query.is_delayed_attacking"
+            }
+          ],
+          "blend_transition": 0
+        },
+        "attack": {
+          "animations": ["delayed_attack"],
+          "transitions": [
+            {
+              "idle": "query.all_animations_finished"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].casting": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "attack": "query.is_casting"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "attack": {
+          "animations": ["casting"],
+          "transitions": [
+            {
+              "idle": "!query.is_casting"
+            }
+          ],
+          "blend_transition": 0.8
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].range_attack": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "transitions": [
+            {
+              "attack": "variable.attack_time > 0 && query.facing_target_to_range_attack"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "attack": {
+          "animations": ["range_attack"],
+          "transitions": [
+            {
+              "idle": "variable.attack_time == 0"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].charged_ranged_attack": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "throwing": "q.is_charged"
+            }
+          ]
+        },
+        "throwing": {
+          "animations": ["charged_ranged_attack"],
+          "transitions": [
+            {
+              "default": "q.all_animations_finished || !q.facing_target_to_range_attack"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].aim": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "blend_transition": 0.25,
+          "transitions": [
+            {
+              "aim": "q.property('[NAMESPACE]:is_aiming') == 1"
+            }
+          ]
+        },
+        "aim": {
+          "blend_transition": 0.25,
+          "animations": ["aim"],
+          "transitions": [
+            {
+              "default": "q.property('[NAMESPACE]:is_aiming') == 0"
+            }
+          ]
+        }
+      }
+    },
+    "controller.animation.[NAMESPACE].charge_clone": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "charge_clone": "q.property('[NAMESPACE]:clone_state') == 'charging'"
+            }
+          ]
+        },
+        "charge_clone": {
+          "animations": ["charge_clone"],
+          "transitions": [
+            {
+              "default": "q.property('[NAMESPACE]:clone_state') != 'charging'"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

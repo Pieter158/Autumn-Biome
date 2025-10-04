@@ -1,0 +1,145 @@
+{
+  "files": ["BP/blocks/"],
+  "injections": [
+    {
+      "key": "injector:placement_filter_component_foliage",
+      "injection": [
+        {
+          "allowed_faces": ["up"],
+          "block_filter": [
+            {
+              "tags": "q.any_tag('grass')"
+            },
+            "minecraft:mycelium",
+            "minecraft:mud",
+            "minecraft:packed_mud",
+            "[NAMESPACE]:silt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injector:placement_filter_sand",
+      "injection": [
+        {
+          "allowed_faces": ["up"],
+          "block_filter": [
+            {
+              "tags": "q.any_tag('sand')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injector:placement_filter_stone",
+      "injection": [
+        {
+          "allowed_faces": ["up"],
+          "block_filter": [
+            {
+              "tags": "q.any_tag('stone')"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injector:placement_filter_component_solid",
+      "injection": [
+        {
+          "allowed_faces": ["up"],
+          "block_filter": [
+            "minecraft:stone_bricks",
+            {
+              "tags": "query.any_tag('log', 'stone', 'wood', 'sand', 'grass', 'dirt')"
+            },
+            "minecraft:stone_bricks",
+            "minecraft:mossy_stone_bricks",
+            "minecraft:cracked_stone_bricks",
+            "minecraft:chiseled_stone_bricks",
+            "minecraft:cobblestone",
+            "minecraft:mossy_cobblestone",
+            "minecraft:andesite",
+            "minecraft:polished_andesite",
+            "minecraft:diorite",
+            "minecraft:polished_diorite",
+            "minecraft:granite",
+            "minecraft:polished_granite",
+            "minecraft:deepslate",
+            "minecraft:deepslate_bricks",
+            "minecraft:deepslate_tiles",
+            "minecraft:cobbled_deepslate",
+            "minecraft:blackstone",
+            "minecraft:polished_blackstone",
+            "minecraft:polished_blackstone_bricks",
+            "minecraft:tuff",
+            "minecraft:calcite",
+            "minecraft:brick_block",
+            "minecraft:mud_bricks",
+            "minecraft:prismarine",
+            "minecraft:prismarine_bricks",
+            "minecraft:dark_prismarine",
+            "minecraft:pale_oak_planks",
+            "minecraft:warped_planks",
+            "minecraft:warped_stem",
+            "minecraft:stripped_warped_stem",
+            "minecraft:crimson_planks",
+            "minecraft:crimson_stem",
+            "minecraft:stripped_crimson_stem",
+            "minecraft:cherry_planks",
+            "minecraft:mangrove_planks",
+            "minecraft:tuff_bricks",
+            "[NAMESPACE]:deepshard_debris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "injector:placement_filter_solid",
+      "injection": [
+        "minecraft:stone_bricks",
+        {
+          "tags": "query.any_tag('log', 'stone', 'wood', 'sand', 'grass', 'dirt')"
+        },
+        "minecraft:stone_bricks",
+        "minecraft:mossy_stone_bricks",
+        "minecraft:cracked_stone_bricks",
+        "minecraft:chiseled_stone_bricks",
+        "minecraft:cobblestone",
+        "minecraft:mossy_cobblestone",
+        "minecraft:andesite",
+        "minecraft:polished_andesite",
+        "minecraft:diorite",
+        "minecraft:polished_diorite",
+        "minecraft:granite",
+        "minecraft:polished_granite",
+        "minecraft:deepslate",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:cobbled_deepslate",
+        "minecraft:blackstone",
+        "minecraft:polished_blackstone",
+        "minecraft:polished_blackstone_bricks",
+        "minecraft:tuff",
+        "minecraft:calcite",
+        "minecraft:brick_block",
+        "minecraft:mud_bricks",
+        "minecraft:prismarine",
+        "minecraft:prismarine_bricks",
+        "minecraft:dark_prismarine",
+        "minecraft:pale_oak_planks",
+        "minecraft:warped_planks",
+        "minecraft:warped_stem",
+        "minecraft:stripped_warped_stem",
+        "minecraft:crimson_planks",
+        "minecraft:crimson_stem",
+        "minecraft:stripped_crimson_stem",
+        "minecraft:cherry_planks",
+        "minecraft:mangrove_planks",
+        "minecraft:tuff_bricks",
+        "[NAMESPACE]:deepshard_debris"
+      ]
+    }
+  ]
+}

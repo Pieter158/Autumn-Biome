@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "[NAMESPACE]:butterfly",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "geometry": {
+        "default": "geometry.[NAMESPACE].butterfly"
+      },
+      "render_controllers": ["controller.render.[NAMESPACE].variant.3"],
+      "textures": {
+        "default": "textures/sb/ob/entity/animals/butterfly/butterfly_1",
+        "variant_1": "textures/sb/ob/entity/animals/butterfly/butterfly_2",
+        "variant_2": "textures/sb/ob/entity/animals/butterfly/butterfly_3"
+      },
+      "animations": {
+        "fly": "animation.[NAMESPACE].butterfly.fly"
+      },
+      "scripts": {
+        "animate": ["fly"]
+      },
+      "spawn_egg": {
+        "texture_index": 0,
+        "texture": "[NAMESPACE]:spawn_egg_butterfly"
+      }
+    }
+  }
+}

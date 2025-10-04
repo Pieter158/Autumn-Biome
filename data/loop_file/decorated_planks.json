@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "willow_herringbone",
+          "recipe_id": "willow_planks",
+          "sound": "wood",
+          "lang": "Willow Herringbone",
+          "texture_id": "willow",
+          "map_color": "#B4BF61"
+        }
+      ],
+      "files": [
+        {
+          "output": "BP/blocks/decorated_planks/${id}_planks.block.json",
+          "template": "templates/decorated_planks.block.json"
+        },
+        {
+          "output": "BP/recipes/${id}.recipe.json",
+          "template": "templates/recipes/furniture/decorated_planks.recipe.json"
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_planks": {
+              "textures": "textures/sb/ob/blocks/decorated_planks/${texture_id}/${id}_planks.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_planks": { "sound": "${sound}" }
+          }
+        },
+
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_planks.name": "${lang} Planks"
+          }
+        }
+      ]
+    }
+  ]
+}

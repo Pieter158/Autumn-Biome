@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "regolith build feature_generator",
+			"type": "shell",
+			"command": "regolith run -f feature_generator",
+			"args": [],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

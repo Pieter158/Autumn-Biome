@@ -1,0 +1,12 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": "${menu_category}"
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_drawer_cabinet",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "[NAMESPACE]:connect": ["single", "left", "right"],
+        "[NAMESPACE]:storage_open": [false, true]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": ["minecraft:cardinal_direction"],
+          "y_rotation_offset": 180
+        }
+      }
+    },
+    "components": {
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": false,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      },
+      "minecraft:map_color": "${map_color}",
+      "[NAMESPACE]:cabinet_horizontal_connect": {},
+      "[NAMESPACE]:storage": {},
+      "tag:wood": {},
+      "tag:minecraft:is_axe_item_destructible": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "query.all_tags('minecraft:is_axe')"
+            },
+            "destroy_speed": 2
+          }
+        ]
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].drawer_cabinet",
+        "bone_visibility": {
+          "drawer": "q.block_state('[NAMESPACE]:storage_open') == 1",
+          "left": "q.block_state('[NAMESPACE]:storage_open') == 1 && q.block_state('[NAMESPACE]:connect') == 'left'",
+          "right": "q.block_state('[NAMESPACE]:storage_open') == 1 && q.block_state('[NAMESPACE]:connect') == 'right'"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:cabinet_${id}_sides",
+          "render_method": "opaque"
+        },
+        "north": {
+          "texture": "[NAMESPACE]:cabinet_${id}_drawer",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "render_method": "opaque"
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('[NAMESPACE]:connect') == 'single'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:cabinet_${id}_sides",
+              "render_method": "opaque"
+            },
+            "north": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            },
+            "drawer": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer_open",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:connect') == 'left'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:cabinet_${id}_sides",
+              "render_method": "opaque"
+            },
+            "north": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer_left",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            },
+            "drawer": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer_open_left",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:connect') == 'right'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:cabinet_${id}_sides",
+              "render_method": "opaque"
+            },
+            "north": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer_right",
+              "render_method": "opaque"
+            },
+            "up": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            },
+            "drawer": {
+              "texture": "[NAMESPACE]:cabinet_${id}_drawer_open_right",
+              "render_method": "opaque"
+            },
+            "down": {
+              "texture": "[NAMESPACE]:cabinet_${id}_top",
+              "render_method": "opaque"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 0, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, -90, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 180, 0] }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": { "rotation": [0, 90, 0] }
+        }
+      }
+    ]
+  }
+}

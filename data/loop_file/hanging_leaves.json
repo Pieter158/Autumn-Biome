@@ -1,0 +1,88 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "willow",
+          "sound": "moss_block",
+          "seperate_item_texture": true,
+          "lang": "Willow"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_hanging_leaves": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_hanging_leaves.name": "${lang} Hanging Leaves"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_hanging_leaves": {
+              "textures": "textures/sb/ob/blocks/leaves/${id}_hanging_leaves.png"
+            },
+            "[NAMESPACE]:${id}_hanging_leaves_end": {
+              "textures": "textures/sb/ob/blocks/leaves/${id}_hanging_leaves_end.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "include": [
+            {
+              "seperate_item_texture": true
+            }
+          ],
+          "content": {
+            "[NAMESPACE]:${id}_hanging_leaves": {
+              "textures": "textures/sb/ob/items/foliage/${id}_hanging_leaves.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/hanging_leaves/${id}_hanging_leaves.block.json",
+          "template": "templates/hanging_leaves.block.json"
+        },
+        {
+          "output": "BP/blocks/hanging_leaves/${id}_hanging_leaves.block.json",
+          "include": [
+            {
+              "id": "cherry_blossom"
+            }
+          ],
+          "template": "templates/hanging_leaves.block.json",
+          "component_modifications": {
+            "modify_components": {
+              "minecraft:placement_filter": {
+                "conditions": [
+                  {
+                    "allowed_faces": ["down"],
+                    "block_filter": [
+                      {
+                        "name": "[NAMESPACE]:${id}_hanging_leaves"
+                      },
+                      {
+                        "name": "minecraft:cherry_leaves"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        {
+          "output": "BP/items/foliage/${id}_hanging_leaves.item.json",
+          "template": "templates/items/hanging_leaves.item.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": {
+        "category": "${category}",
+        "group": "${item_group}"
+      }
+    },
+    "components": {
+      "${destroy_speed_component}": {},
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": "${explosion_resistance}"
+      },
+      "minecraft:material_instances": "${material_instances}",
+      "minecraft:light_dampening": "${light_dampening}",
+      "minecraft:map_color": "${map_color}"
+    }
+  }
+}

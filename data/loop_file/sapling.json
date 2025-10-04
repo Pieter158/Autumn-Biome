@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "willow",
+          "recipe_id": "willow",
+          "sound": "grass",
+          "lang": "Willow",
+          "map_color": "#60632B"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_sapling": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_sapling.name": "${lang} Sapling",
+            "item.[NAMESPACE]:${id}_sapling": "${lang} Sapling"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_sapling": {
+              "textures": "textures/sb/ob/blocks/sapling/${id}_sapling.png"
+            }
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_sapling": {
+              "textures": "textures/sb/ob/blocks/sapling/${id}_sapling.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/sapling/${id}_sapling.block.json",
+          "template": "templates/sapling.block.json"
+        },
+        {
+          "output": "BP/items/sapling/${id}_sapling.item.json",
+          "template": "templates/items/sapling.item.json"
+        }
+      ]
+    }
+  ]
+}

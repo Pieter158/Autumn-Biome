@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_counter",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": false,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:map_color": "${map_color}",
+      "minecraft:geometry": {
+        "identifier": "minecraft:geometry.full_block"
+      },
+      "tag:wood": {},
+      "tag:minecraft:is_axe_item_destructible": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "query.all_tags('minecraft:is_axe')"
+            },
+            "destroy_speed": 2
+          }
+        ]
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:cabinet_${id}_sides",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

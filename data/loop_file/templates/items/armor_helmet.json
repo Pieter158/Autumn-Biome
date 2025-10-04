@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_helmet",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.helmet"
+      }
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}_helmet",
+      "minecraft:wearable": {
+        "slot": "slot.armor.head",
+        "protection": "${protection.helmet}"
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_head",
+        "value": "${enchant_value.helmet}"
+      },
+      "minecraft:durability": {
+        "max_durability": "${durability.helmet}"
+      }
+    }
+  }
+}

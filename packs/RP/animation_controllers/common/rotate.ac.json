@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.[NAMESPACE].quadruped.rotation": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "blend_transition": 1.2,
+          "transitions": [
+            { "rotate": "q.target_y_rotation>12||q.target_y_rotation<-12" }
+          ]
+        },
+        "rotate": {
+          "blend_transition": 0.2,
+          "animations": [{ "rotate": "v.rotate_multiplier ?? 1" }],
+          "transitions": [
+            { "default": "q.target_y_rotation<5&&q.target_y_rotation>-5" }
+          ]
+        }
+      }
+    }
+  }
+}

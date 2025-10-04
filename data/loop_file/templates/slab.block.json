@@ -1,0 +1,118 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_slab",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "[NAMESPACE]:combined": [false, true]
+      },
+      "traits": {
+        "minecraft:placement_position": {
+          "enabled_states": ["minecraft:vertical_half"]
+        }
+      }
+    },
+    "components": {
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "blocking"
+          }
+        ]
+      },
+      "tag:injector:wood_default": {},
+      "[NAMESPACE]:transform_block": {},
+
+      "minecraft:collision_box": {
+        "size": [16.0, 8.0, 16.0]
+      },
+      "minecraft:selection_box": {
+        "size": [16.0, 8.0, 16.0]
+      },
+      "minecraft:geometry": {
+        "identifier": "geometry.[NAMESPACE].slab",
+        "bone_visibility": {
+          "top": false,
+          "bottom": true
+        }
+      },
+      "minecraft:item_visual": {
+        "geometry": "geometry.[NAMESPACE].slab.item_visual",
+        "material_instances": {
+          "*": {
+            "texture": "[NAMESPACE]:${id}_planks",
+            "render_method": "alpha_test"
+          }
+        }
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:${id}_slab",
+          "render_method": "opaque",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "${map_color}"
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('minecraft:vertical_half') == 'bottom'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].slab",
+            "bone_visibility": {
+              "top": false,
+              "bottom": true
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [-8, 0, -8],
+            "size": [16.0, 8.0, 16.0]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16.0, 8.0, 16.0]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('minecraft:vertical_half') == 'top'",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.[NAMESPACE].slab",
+            "bone_visibility": {
+              "top": true,
+              "bottom": false
+            }
+          },
+          "minecraft:collision_box": {
+            "origin": [-8, 8, -8],
+            "size": [16, 8, 16]
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 8, -8],
+            "size": [16, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "query.block_state('[NAMESPACE]:combined') == 1",
+        "components": {
+          "minecraft:geometry": "minecraft:geometry.full_block",
+          "minecraft:collision_box": true,
+          "minecraft:selection_box": true
+        }
+      }
+    ]
+  }
+}

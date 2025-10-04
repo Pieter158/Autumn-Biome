@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "raw_wild_meat",
+          "lang": "Raw Wild Meat",
+          "nutrition": 2,
+          "saturation": 0.2,
+          "menu_category": {
+            "category": "nature",
+            "group": "minecraft:itemGroup.name.rawFood"
+          },
+          "tags": ["minecraft:is_food", "minecraft:is_meat"]
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "item.[NAMESPACE]:${id}": "${lang}"
+          }
+        },
+        {
+          "inject": "RP/textures/item_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/items/animals/food/${id}.png"
+            }
+          }
+        },
+        {
+          "output": "BP/items/animals/food/${id}.item.json",
+          "template": "templates/items/food.item.json"
+        }
+      ]
+    }
+  ]
+}

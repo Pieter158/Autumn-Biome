@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_leggings",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/sb/ob/armor/${id}/${id}_layer_2",
+        "enchanted": "textures/misc/enchanted_actor_glint2"
+      },
+      "geometry": {
+        "default": "geometry.[NAMESPACE].player.armor.leggings"
+      },
+      "scripts": {
+        "parent_setup": "variable.chest_layer_visible = 0.0;"
+      },
+      "render_controllers": ["controller.render.[NAMESPACE].custom_armor"]
+    }
+  }
+}

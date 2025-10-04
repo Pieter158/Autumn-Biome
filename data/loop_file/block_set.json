@@ -1,0 +1,244 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "andesite_bricks",
+          "wall": true,
+          "sound": "andesite",
+          "lang": "Andesite Bricks",
+          "map_color": "#868887",
+          "category": "construction",
+          "item_group": "minecraft:itemGroup.name.stoneBrick",
+          "block": true,
+          "light_dampening": 15,
+          "explosion_resistance": 0,
+          "slab": true,
+          "slab_sound": "dig.stone",
+          "stairs": true,
+          "crafting_id": "[NAMESPACE]",
+          "destroy_speed_component": "tag:injector:stone_default",
+          "loot_table": "stone",
+          "material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:andesite_bricks",
+              "render_method": "opaque"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "include": [{ "block": true }],
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}": { "sound": "${sound}" }
+          }
+        },
+        {
+          "include": [{ "wall": true }],
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_wall": { "sound": "${sound}" }
+          }
+        },
+        {
+          "include": [
+            {
+              "stairs": true
+            }
+          ],
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_stairs": { "sound": "${sound}" }
+          }
+        },
+        {
+          "include": [
+            {
+              "slab": true
+            }
+          ],
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_slab": { "sound": "${sound}" }
+          }
+        },
+        {
+          "include": [
+            {
+              "stairs": true
+            }
+          ],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_stairs.name": "${lang} Stairs",
+            "item.[NAMESPACE]:${id}_stairs": "${lang} Stairs"
+          }
+        },
+        {
+          "include": [
+            {
+              "slab": true
+            }
+          ],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_slab.name": "${lang} Slab",
+            "item.[NAMESPACE]:${id}_slab": "${lang} Slab"
+          }
+        },
+        {
+          "include": [{ "block": true }],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}.name": "${lang}",
+            "item.[NAMESPACE]:${id}": "${lang}"
+          }
+        },
+        {
+          "include": [{ "wall": true }],
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_wall.name": "${lang} Wall",
+            "item.[NAMESPACE]:${id}_wall": "${lang} Wall"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}": {
+              "textures": "textures/sb/ob/blocks/block_set/${id}"
+            }
+          }
+        },
+        {
+          "include": [
+            {
+              "block": true
+            }
+          ],
+          "output": "BP/blocks/block_set/${id}.block.json",
+          "template": "templates/blocks/block_set/full_block.block.json",
+          "component_modifications": {
+            "add_components": {
+              "minecraft:loot": "loot_tables/sb/ob/blocks/bs/${id}.loot.json"
+            }
+          }
+        },
+        {
+          "include": [
+            {
+              "wall": true
+            }
+          ],
+          "output": "BP/blocks/block_set/${id}_wall.block.json",
+          "template": "templates/blocks/block_set/wall.block.json",
+          "component_modifications": {
+            "add_components": {
+              "minecraft:loot": "loot_tables/sb/ob/blocks/bs/${id}_wall.loot.json"
+            }
+          }
+        },
+        {
+          "include": [
+            {
+              "stairs": true
+            }
+          ],
+          "output": "BP/blocks/block_set/${id}_stairs.block.json",
+          "template": "templates/blocks/block_set/stairs.block.json",
+          "component_modifications": {
+            "add_components": {
+              "minecraft:loot": "loot_tables/sb/ob/blocks/bs/${id}_stairs.loot.json"
+            }
+          }
+        },
+        {
+          "include": [
+            {
+              "slab": true
+            }
+          ],
+          "output": "BP/blocks/block_set/${id}_slab.block.json",
+          "template": "templates/blocks/block_set/slab.block.json",
+          "component_modifications": {
+            "add_components": {
+              "minecraft:loot": "loot_tables/sb/ob/blocks/bs/${id}_slab.loot.json"
+            }
+          }
+        },
+        {
+          "inject": "BP/scripts/config/blocks.ts",
+          "location": "// loop file insert block_set",
+          "template": "templates/scripts/blockSet.ts"
+        },
+        {
+          "include": [{ "slab": true }],
+          "output": "BP/recipes/block_set/${id}_slab.recipe.json",
+          "template": "templates/recipes/block_set/slab.recipe.json"
+        },
+        {
+          "include": [{ "stairs": true }],
+          "output": "BP/recipes/block_set/${id}_stairs.recipe.json",
+          "template": "templates/recipes/block_set/stairs.recipe.json"
+        },
+        {
+          "include": [{ "wall": true }],
+          "output": "BP/recipes/block_set/${id}_wall.recipe.json",
+          "template": "templates/recipes/block_set/wall.recipe.json"
+        },
+        {
+          "include": { "loot_table": "stone", "block": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}.loot.json",
+          "template": "templates/loot_tables/stone.loot.json"
+        },
+        {
+          "include": { "loot_table": "stone", "stairs": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_stairs.loot.json",
+          "template": "templates/loot_tables/stone_stairs.loot.json"
+        },
+        {
+          "include": { "loot_table": "stone", "wall": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_wall.loot.json",
+          "template": "templates/loot_tables/stone_wall.loot.json"
+        },
+        {
+          "include": { "loot_table": "stone", "slab": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_slab.loot.json",
+          "template": "templates/loot_tables/stone_slab.loot.json"
+        },
+        {
+          "include": { "loot_table": "dirt", "block": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}.loot.json",
+          "template": "templates/loot_tables/dirt.loot.json"
+        },
+        {
+          "include": { "loot_table": "dirt", "stairs": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_stairs.loot.json",
+          "template": "templates/loot_tables/dirt_stairs.loot.json"
+        },
+        {
+          "include": { "loot_table": "dirt", "wall": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_wall.loot.json",
+          "template": "templates/loot_tables/dirt_wall.loot.json"
+        },
+        {
+          "include": { "loot_table": "dirt", "slab": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_slab.loot.json",
+          "template": "templates/loot_tables/dirt_slab.loot.json"
+        },
+        {
+          "include": { "loot_table": "stone", "slab": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_double_slab.loot.json",
+          "template": "templates/loot_tables/stone_double_slab.loot.json"
+        },
+        {
+          "include": { "loot_table": "dirt", "slab": true },
+          "output": "BP/loot_tables/sb/ob/blocks/bs/${id}_double_slab.loot.json",
+          "template": "templates/loot_tables/dirt_double_slab.loot.json"
+        }
+      ]
+    }
+  ]
+}

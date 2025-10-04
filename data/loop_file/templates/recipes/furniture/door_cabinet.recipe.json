@@ -1,0 +1,19 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_door_cabinet"
+    },
+
+    "tags": ["stonecutter"],
+    "ingredients": [
+      {
+        "item": "[NAMESPACE]:${id}_counter"
+      }
+    ],
+    "result": {
+      "item": "[NAMESPACE]:${id}_door_cabinet",
+      "count": 1
+    }
+  }
+}

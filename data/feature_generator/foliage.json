@@ -1,0 +1,240 @@
+{
+  "namespace": "[NAMESPACE]",
+  "features": [
+    {
+      "type": "vegetation_patch",
+      "name": "wall_mushrooms",
+      "pass": "final_pass",
+      "blocks": [
+        {
+          "name": "[NAMESPACE]:wall_mushrooms",
+          "states": {
+            "[NAMESPACE]:feature": true,
+            "[NAMESPACE]:count": 1
+          },
+          "may_replace": ["minecraft:air"],
+          "may_attach_to": {
+            "sides": [
+              "minecraft:birch_log",
+              "minecraft:oak_log",
+              "[NAMESPACE]:maple_log"
+            ],
+            "auto_rotate": true,
+            "min_sides_must_attach": 1
+          }
+        },
+        {
+          "name": "[NAMESPACE]:wall_mushrooms",
+          "states": {
+            "[NAMESPACE]:feature": true,
+            "[NAMESPACE]:count": 2
+          },
+          "may_replace": ["minecraft:air"],
+          "may_attach_to": {
+            "sides": [
+              "minecraft:birch_log",
+              "minecraft:oak_log",
+              "[NAMESPACE]:maple_log"
+            ],
+            "auto_rotate": true,
+            "min_sides_must_attach": 1
+          }
+        },
+        {
+          "name": "[NAMESPACE]:wall_mushrooms",
+          "states": {
+            "[NAMESPACE]:feature": true,
+            "[NAMESPACE]:count": 3
+          },
+          "may_replace": ["minecraft:air"],
+          "may_attach_to": {
+            "sides": [
+              "minecraft:birch_log",
+              "minecraft:oak_log",
+              "[NAMESPACE]:maple_log"
+            ],
+            "auto_rotate": true,
+            "min_sides_must_attach": 1
+          }
+        }
+      ],
+      "biome_filter": {
+        "any_of": [
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "forest"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "birch_forest"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "birch"
+          },
+          {
+            "test": "has_biome_tag",
+            "operator": "==",
+            "value": "birch_forest_mutated"
+          }
+        ]
+      },
+      "rule_distribution": {
+        "scatter_chance": 50,
+        "iterations": 100,
+        "x": {
+          "distribution": "uniform",
+          "extent": [0, 20]
+        },
+        "y": "q.heightmap(v.worldx,v.worldz) + math.random_integer(0,4)",
+        "z": {
+          "distribution": "uniform",
+          "extent": [0, 20]
+        }
+      },
+      "scatter_distribution": {
+        "iterations": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "type": "vine",
+      "name": "cherry_blossom_hanging_leaves",
+      "pass": "final_pass",
+      "block_check_block": "minecraft:cherry_leaves",
+      "may_attach_to": {
+        "top": ["minecraft:cherry_leaves"]
+      },
+      "biome_filter": {
+        "any_of": [
+          { "test": "has_biome_tag", "operator": "==", "value": "cherry_grove" }
+        ]
+      },
+      "rule_distribution": {
+        "iterations": 80,
+        "scatter_chance": 100.0,
+        "x": { "distribution": "triangle", "extent": [-8, 16] },
+        "y": "query.heightmap(v.originx, v.originz)",
+        "z": { "distribution": "triangle", "extent": [-8, 16] }
+      },
+      "scatter_distribution": {
+        "iterations": 20,
+        "x": { "distribution": "triangle", "extent": [-8, 8] },
+        "y": { "distribution": "triangle", "extent": [-20, 20] },
+        "z": { "distribution": "triangle", "extent": [-8, 8] }
+      },
+      "growing_plant_feature": {
+        "height_distribution": [
+          [{ "range_min": 1, "range_max": 5 }, 2],
+          [{ "range_min": 5, "range_max": 8 }, 1]
+        ],
+        "growth_direction": "DOWN",
+        "body_blocks": [
+          [
+            {
+              "name": "[NAMESPACE]:cherry_blossom_hanging_leaves",
+              "states": { "[NAMESPACE]:connect": "inner" }
+            },
+            1
+          ]
+        ],
+        "head_blocks": [
+          [
+            {
+              "name": "[NAMESPACE]:cherry_blossom_hanging_leaves",
+              "states": { "[NAMESPACE]:connect": "end" }
+            },
+            1
+          ]
+        ],
+        "allow_water": false
+      }
+    },
+    {
+      "type": "biome_patch",
+      "name": "plains_oat_grass",
+      "size": 5,
+      "chance": 0.25,
+      "y": "q.heightmap(v.originx, v.originz)",
+      "blocks": [
+        {
+          "name": "[NAMESPACE]:oat_grass",
+          "may_attach_to": {
+            "bottom": ["minecraft:grass_block", "minecraft:packed_mud"]
+          },
+          "may_replace": ["minecraft:air"]
+        },
+        {
+          "feature": "[NAMESPACE]:air_feature",
+          "weight": 3
+        }
+      ],
+      "biome_filter": {
+        "any_of": [
+          {
+            "test": "has_biome_tag",
+            "value": "plains",
+            "operator": "=="
+          }
+        ]
+      }
+    },
+    {
+      "type": "vegetation_patch",
+      "name": "lupines_red",
+      "pass": "final_pass",
+      "blocks": [
+        {
+          "name": "[NAMESPACE]:lupines_red",
+          "may_replace": ["minecraft:air"],
+          "may_attach_to": {
+            "bottom": [
+              "minecraft:grass_block",
+              "minecraft:dirt",
+              "minecraft:podzol",
+              "minecraft:coarse_dirt"
+            ]
+          }
+        }
+      ],
+      "biome_filter": {
+        "any_of": [
+          { "test": "has_biome_tag", "operator": "==", "value": "taiga" }
+        ]
+      },
+      "rule_distribution": {
+        "iterations": 3,
+        "scatter_chance": 30.0,
+        "x": {
+          "distribution": "uniform",
+          "extent": [-10, 10]
+        },
+        "y": "query.heightmap(v.originx, v.originz)",
+        "z": {
+          "distribution": "uniform",
+          "extent": [-10, 10]
+        }
+      },
+      "scatter_distribution": {
+        "iterations": 10,
+        "x": {
+          "distribution": "uniform",
+          "extent": [-5, 5]
+        },
+        "y": {
+          "distribution": "uniform",
+          "extent": [-5, 5]
+        },
+        "z": {
+          "distribution": "uniform",
+          "extent": [-5, 5]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "namespace": "[NAMESPACE]",
+  "features": [
+    {
+      "type": "biome_patch",
+      "name": "clear_leaf_litter",
+      "pass": "final_pass",
+      "size": 35,
+      "y": "q.heightmap(v.originx, v.originz) + 1",
+      "chance": 2.0,
+      "block": {
+        "name": "minecraft:air",
+        "may_replace": ["minecraft:leaf_litter"]
+      },
+      "biome_filter": {
+        "all_of": [
+          {
+            "test": "has_biome_tag",
+            "value": "overworld",
+            "operator": "=="
+          }
+        ]
+      }
+    }
+  ]
+}

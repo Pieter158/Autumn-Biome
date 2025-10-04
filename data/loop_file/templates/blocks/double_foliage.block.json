@@ -1,0 +1,106 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:block": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": "${menu_category}",
+      "states": {
+        "[NAMESPACE]:half": ["bottom", "top"]
+      }
+    },
+    "components": {
+      "[NAMESPACE]:tall_block": {},
+      "minecraft:tick": {
+        "interval_range": [1, 1],
+        "looping": false
+      },
+      "tag:plant": {},
+      "tag:nonsolid": {},
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0
+      },
+      "minecraft:geometry": "geometry.[NAMESPACE].double_cross.bottom",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "[NAMESPACE]:${id}_bottom",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [-4, 0, -4],
+        "size": [8, 16, 8]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": ["up"],
+            "block_filter": [
+              "grass_block",
+              "dirt",
+              "mud",
+              "podzol",
+              "dirt_with_roots",
+              "coarse_dirt",
+              "sand",
+              "red_sand",
+              "gravel"
+            ]
+          }
+        ]
+      },
+      "minecraft:transformation": {
+        "scale": [1.0, 2.0, 1.0],
+        "scale_pivot": [0, -0.5, 0]
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "can_contain_liquid": true,
+            "liquid_type": "water",
+            "on_liquid_touches": "no_reaction"
+          }
+        ]
+      },
+      "minecraft:loot": "loot_tables/empty.json"
+    },
+    "permutations": [
+      {
+        "condition": "query.block_state('[NAMESPACE]:half') == 'top'",
+        "components": {
+          "minecraft:geometry": "geometry.[NAMESPACE].double_cross.top",
+          "minecraft:transformation": {
+            "scale": [1.0, 2.0, 1.0],
+            "scale_pivot": [0, 0.5, 0]
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "[NAMESPACE]:${id}_top",
+              "render_method": "alpha_test",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:placement_filter": {
+            "conditions": [
+              {
+                "allowed_faces": ["up"],
+                "block_filter": [
+                  {
+                    "name": "[NAMESPACE]:${id}"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

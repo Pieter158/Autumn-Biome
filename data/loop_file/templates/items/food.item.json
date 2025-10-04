@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}",
+      "menu_category": "${menu_category}"
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}",
+      "minecraft:food": {
+        "nutrition": "${nutrition}",
+        "saturation_modifier": "${saturation}"
+      },
+      "minecraft:tags": {
+        "tags": "${tags}"
+      },
+      "minecraft:use_animation": "eat",
+      "minecraft:use_modifiers": {
+        "use_duration": 1.6,
+        "movement_modifier": 0.33
+      }
+    }
+  }
+}

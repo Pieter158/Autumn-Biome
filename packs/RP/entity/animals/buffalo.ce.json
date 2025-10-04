@@ -1,0 +1,75 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "[NAMESPACE]:buffalo",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "geometry": {
+        "default": "geometry.[NAMESPACE].buffalo"
+      },
+      "render_controllers": ["controller.render.default"],
+      "textures": {
+        "default": "textures/sb/ob/entity/animals/buffalo"
+      },
+      "scripts": {
+        "initialize": [
+          "v.relative_run_speed = 0.6;",
+          "v.pitch = 0;",
+          "v.roll = 0;",
+          "v.max_leg_rot = 30;",
+          "v.max_leg_pos_h = 2;",
+          "v.max_leg_pos_v = 3;",
+          "v.body_bump = 1;",
+          "v.body_rot = 5;",
+          "v.head_bump = 1;",
+          "v.playback_multiplier = 0.8;",
+          "v.run_playback_multiplier = 1;",
+          "v.run_max_leg_rot = 50;",
+          "v.run_max_leg_pos_v =10;",
+          "v.run_max_leg_pos_h = 3;",
+          "v.run_body_rot = 11;",
+          "v.run_head_bump = 2;",
+          "v.run_body_bump = 1;"
+        ],
+        "pre_animation": [
+          "v.pitch = ((math.clamp(q.is_on_ground ? 0 : q.body_x_rotation, -20, 20) - (math.clamp(q.vertical_speed * 1, -90, 5)) + ( 3 * v.pitch)) / 4);",
+          "v.roll = ((q.is_on_ground ? 0 : (-q.yaw_speed) / 4) + (4 * v.roll)) / 5;"
+        ],
+        "animate": [
+          "root",
+          "move_controller",
+          "tail",
+          "attack_controller",
+          "lay_down_controller",
+          "look_at_target",
+          { "baby_transform": "query.is_baby" }
+        ]
+      },
+      "animations": {
+        "move_controller": "controller.animation.[NAMESPACE].move",
+        "attack_controller": "controller.animation.[NAMESPACE].delayed_attack",
+        "lay_down_controller": "controller.animation.[NAMESPACE].lay_down",
+
+        "look_at_target": "animation.common.look_at_target",
+        "baby_transform": "animation.[NAMESPACE].baby_transform.half",
+        "root": "animation.[NAMESPACE].common.root",
+        "idle": "animation.[NAMESPACE].common.idle",
+        "walk": "animation.[NAMESPACE].quadruped.walk",
+        "fly": "animation.[NAMESPACE].quadruped.walk",
+        "run": "animation.[NAMESPACE].quadruped.run",
+        "tail": "animation.[NAMESPACE].common.tail",
+        "swim": "animation.[NAMESPACE].quadruped.walk",
+        "swim_idle": "animation.[NAMESPACE].quadruped.walk",
+        "swim_run": "animation.[NAMESPACE].quadruped.walk",
+        "sit": "animation.[NAMESPACE].buffalo.sit",
+        "delayed_attack": "animation.[NAMESPACE].buffalo.attack"
+      },
+      "spawn_egg": {
+        "texture_index": 0,
+        "texture": "[NAMESPACE]:spawn_egg_buffalo"
+      }
+    }
+  }
+}

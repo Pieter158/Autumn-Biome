@@ -1,0 +1,16 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "[NAMESPACE]:fog_desert"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0,
+        "fog_end": 450,
+        "fog_color": "#ffe2a7",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

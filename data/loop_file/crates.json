@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "var": [
+        {
+          "id": "oak",
+          "sound": "wood",
+          "lang": "Oak",
+          "map_color": "#AF8F55"
+        }
+      ],
+      "files": [
+        {
+          "inject": "RP/blocks.json",
+          "content": {
+            "[NAMESPACE]:${id}_crate": { "sound": "${sound}" }
+          }
+        },
+        {
+          "inject": "RP/texts/en_US.lang",
+          "content": {
+            "tile.[NAMESPACE]:${id}_crate.name": "${lang} Crate"
+          }
+        },
+        {
+          "inject": "RP/textures/terrain_texture.json",
+          "content": {
+            "[NAMESPACE]:${id}_crate": {
+              "textures": "textures/sb/ob/blocks/crate/crate_${id}.png"
+            }
+          }
+        },
+        {
+          "output": "BP/blocks/crates/${id}_crate.json",
+          "template": "templates/crate.block.json"
+        }
+      ]
+    }
+  ]
+}

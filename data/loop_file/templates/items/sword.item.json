@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_sword",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": "${sword.durability}"
+      },
+      "minecraft:damage": "${sword.damage}",
+      "minecraft:enchantable": {
+        "value": "${sword.enchantable_value}",
+        "slot": "sword"
+      },
+      "minecraft:tags": {
+        "tags": "${sword.tags}"
+      },
+      "minecraft:icon": "[NAMESPACE]:${id}_sword",
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["${repair_item}"],
+            "repair_amount": "context.other->q.remaining_durability + 0.05 * context.other->q.max_durability"
+          }
+        ]
+      }
+    }
+  }
+}

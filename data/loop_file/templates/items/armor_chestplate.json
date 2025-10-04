@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "[NAMESPACE]:${id}_chestplate",
+      "menu_category": {
+        "category": "equipment",
+        "group": "minecraft:itemGroup.name.chestplate"
+      }
+    },
+    "components": {
+      "minecraft:icon": "[NAMESPACE]:${id}_chestplate",
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest",
+        "protection": "${protection.chestplate}"
+      },
+      "minecraft:enchantable": {
+        "slot": "armor_torso",
+        "value": "${enchant_value.chestplate}"
+      },
+      "minecraft:durability": {
+        "max_durability": "${durability.chestplate}"
+      }
+    }
+  }
+}
