@@ -268,11 +268,9 @@ class DebugCommandHandler extends CommandHandler {
         maxDistance: 10,
       })[0];
       if (entity) {
-        const attackMode = entity.entity.getProperty("[NAMESPACE]:attack_mode");
-        const attackRange = entity.entity.getProperty(
-          "[NAMESPACE]:attack_range"
-        );
-        const cooldown = entity.entity.getProperty("[NAMESPACE]:has_cooldown");
+        const attackMode = entity.entity.getProperty("sb_ab:attack_mode");
+        const attackRange = entity.entity.getProperty("sb_ab:attack_range");
+        const cooldown = entity.entity.getProperty("sb_ab:has_cooldown");
         player.runCommand(
           `title @s actionbar ${entity.entity.typeId}, ${attackMode}, ${attackRange}, ${cooldown}`
         );

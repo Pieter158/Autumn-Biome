@@ -2,12 +2,12 @@
   "format_version": "1.10.0",
   "minecraft:client_entity": {
     "description": {
-      "identifier": "[NAMESPACE]:buffalo",
+      "identifier": "sb_ab:buffalo",
       "materials": {
         "default": "entity_alphatest"
       },
       "geometry": {
-        "default": "geometry.[NAMESPACE].buffalo"
+        "default": "geometry.sb_ab.buffalo"
       },
       "render_controllers": ["controller.render.default"],
       "textures": {
@@ -48,27 +48,27 @@
         ]
       },
       "animations": {
-        "move_controller": "controller.animation.[NAMESPACE].move",
-        "attack_controller": "controller.animation.[NAMESPACE].delayed_attack",
-        "lay_down_controller": "controller.animation.[NAMESPACE].lay_down",
+        "move_controller": "controller.animation.sb_ab.move",
+        "attack_controller": "controller.animation.sb_ab.delayed_attack",
+        "lay_down_controller": "controller.animation.sb_ab.lay_down",
 
         "look_at_target": "animation.common.look_at_target",
-        "baby_transform": "animation.[NAMESPACE].baby_transform.half",
-        "root": "animation.[NAMESPACE].common.root",
-        "idle": "animation.[NAMESPACE].common.idle",
-        "walk": "animation.[NAMESPACE].quadruped.walk",
-        "fly": "animation.[NAMESPACE].quadruped.walk",
-        "run": "animation.[NAMESPACE].quadruped.run",
-        "tail": "animation.[NAMESPACE].common.tail",
-        "swim": "animation.[NAMESPACE].quadruped.walk",
-        "swim_idle": "animation.[NAMESPACE].quadruped.walk",
-        "swim_run": "animation.[NAMESPACE].quadruped.walk",
-        "sit": "animation.[NAMESPACE].buffalo.sit",
-        "delayed_attack": "animation.[NAMESPACE].buffalo.attack"
+        "baby_transform": "animation.sb_ab.baby_transform.half",
+        "root": "animation.sb_ab.common.root",
+        "idle": "animation.sb_ab.common.idle",
+        "walk": "animation.sb_ab.quadruped.walk",
+        "fly": "animation.sb_ab.quadruped.walk",
+        "run": "animation.sb_ab.quadruped.run",
+        "tail": "animation.sb_ab.common.tail",
+        "swim": "animation.sb_ab.quadruped.walk",
+        "swim_idle": "animation.sb_ab.quadruped.walk",
+        "swim_run": "animation.sb_ab.quadruped.walk",
+        "sit": "animation.sb_ab.buffalo.sit",
+        "delayed_attack": "animation.sb_ab.buffalo.attack"
       },
       "spawn_egg": {
         "texture_index": 0,
-        "texture": "[NAMESPACE]:spawn_egg_buffalo"
+        "texture": "sb_ab:spawn_egg_buffalo"
       }
     }
   }

@@ -10,7 +10,7 @@
         },
         {
           "type": "item",
-          "name": "[NAMESPACE]:${sapling_id}_sapling",
+          "name": "sb_ab:${sapling_id}_sapling",
           "weight": 1
         }
       ]

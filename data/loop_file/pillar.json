@@ -14,22 +14,22 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_pillar": { "sound": "${sound}" }
+            "sb_ab:${id}_pillar": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_pillar.name": "${lang} Pillar"
+            "tile.sb_ab:${id}_pillar.name": "${lang} Pillar"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_pillar_side": {
+            "sb_ab:${id}_pillar_side": {
               "textures": "textures/sb/ob/blocks/pillar/${id}_side.png"
             },
-            "[NAMESPACE]:${id}_pillar_top": {
+            "sb_ab:${id}_pillar_top": {
               "textures": "textures/sb/ob/blocks/pillar/${id}_top.png"
             }
           }

@@ -2,16 +2,16 @@
   "format_version": "1.17.0",
   "minecraft:ore_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:sunstone_feature"
+      "identifier": "sb_ab:sunstone_feature"
     },
     "count": 20,
     "replace_rules": [
       {
-        "places_block": "[NAMESPACE]:sunstone",
+        "places_block": "sb_ab:sunstone",
         "may_replace": ["minecraft:stone"]
       },
       {
-        "places_block": "[NAMESPACE]:sunstone",
+        "places_block": "sb_ab:sunstone",
         "may_replace": ["minecraft:deepslate"]
       }
     ]

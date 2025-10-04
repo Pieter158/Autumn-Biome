@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_counter",
+      "identifier": "sb_ab:${id}_counter",
       "menu_category": {
         "category": "construction"
       }
@@ -37,15 +37,15 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:cabinet_${id}_sides",
+          "texture": "sb_ab:cabinet_${id}_sides",
           "render_method": "opaque"
         },
         "up": {
-          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "texture": "sb_ab:cabinet_${id}_top",
           "render_method": "opaque"
         },
         "down": {
-          "texture": "[NAMESPACE]:cabinet_${id}_top",
+          "texture": "sb_ab:cabinet_${id}_top",
           "render_method": "opaque"
         }
       }

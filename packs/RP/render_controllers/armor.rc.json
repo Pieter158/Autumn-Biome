@@ -1,7 +1,7 @@
 {
   "format_version": "1.8.0",
   "render_controllers": {
-    "controller.render.[NAMESPACE].custom_armor": {
+    "controller.render.sb_ab.custom_armor": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -10,7 +10,7 @@
       ],
       "textures": ["Texture.default", "Texture.enchanted"]
     },
-    "controller.render.[NAMESPACE].custom_geo_armor": {
+    "controller.render.sb_ab.custom_geo_armor": {
       "geometry": "Geometry.custom_geo",
       "materials": [
         {

@@ -18,13 +18,13 @@
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "item.[NAMESPACE]:${id}": "${lang}"
+            "item.sb_ab:${id}": "${lang}"
           }
         },
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}": {
+            "sb_ab:${id}": {
               "textures": "textures/sb/ob/items/animals/food/${id}.png"
             }
           }

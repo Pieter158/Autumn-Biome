@@ -1,6 +1,6 @@
 //@ts-nocheck
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_leaves",
+  id: "sb_ab:${id}_leaves",
   decay: {
     lootTable: `sb/ob/blocks/leaves/${id}_leaves.decay.loot`,
     validBlocks: `${valid_blocks}`,
@@ -8,7 +8,7 @@ BlockBehavior.register({
   loot: {
     lootTable: [
       {
-        dropItemId: "[NAMESPACE]:${id}_leaves",
+        dropItemId: "sb_ab:${id}_leaves",
         items: {
           include: {
             tags: ["minecraft:is_shears"],
@@ -24,7 +24,7 @@ BlockBehavior.register({
         },
         dropItemId: [
           {
-            id: "[NAMESPACE]:${id}_sapling",
+            id: "sb_ab:${id}_sapling",
             weight: 1,
             count: 1,
           },

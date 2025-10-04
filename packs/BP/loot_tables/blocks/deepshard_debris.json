@@ -22,7 +22,7 @@
       "entries": [
         {
           "type": "item",
-          "name": "[NAMESPACE]:deepshard_scrap",
+          "name": "sb_ab:deepshard_scrap",
           "functions": [
             {
               "function": "set_count",

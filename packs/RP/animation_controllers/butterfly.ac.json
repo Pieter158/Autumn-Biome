@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].butterfly": {
+    "controller.animation.sb_ab.butterfly": {
       "initial_state": "fly",
       "states": {
         "fly": {

@@ -2,18 +2,18 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_fence_gate"
+      "identifier": "sb_ab:${id}_fence_gate"
     },
     "tags": ["crafting_table"],
     "pattern": ["&*&", "&*&"],
     "key": {
       "*": {
-        "item": "[NAMESPACE]:${recipe_id}_planks"
+        "item": "sb_ab:${recipe_id}_planks"
       },
       "&": {
         "item": "minecraft:stick"
       }
     },
-    "result": "[NAMESPACE]:${id}_fence_gate"
+    "result": "sb_ab:${id}_fence_gate"
   }
 }

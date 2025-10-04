@@ -2,16 +2,16 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_hanging_leaves",
+      "identifier": "sb_ab:${id}_hanging_leaves",
       "menu_category": {
         "category": "nature"
       },
       "states": {
-        "[NAMESPACE]:connect": ["end", "inner"]
+        "sb_ab:connect": ["end", "inner"]
       }
     },
     "components": {
-      "[NAMESPACE]:vine": {},
+      "sb_ab:vine": {},
       "tag:plant": {},
       "tag:vine": {},
       "tag:nonsolid": {},
@@ -20,10 +20,10 @@
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": 0
       },
-      "minecraft:geometry": "geometry.[NAMESPACE].cross_vines",
+      "minecraft:geometry": "geometry.sb_ab.cross_vines",
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_hanging_leaves",
+          "texture": "sb_ab:${id}_hanging_leaves",
           "render_method": "alpha_test",
           "ambient_occlusion": false,
           "face_dimming": false
@@ -50,10 +50,10 @@
             "allowed_faces": ["down"],
             "block_filter": [
               {
-                "name": "[NAMESPACE]:${id}_hanging_leaves"
+                "name": "sb_ab:${id}_hanging_leaves"
               },
               {
-                "name": "[NAMESPACE]:${id}_leaves"
+                "name": "sb_ab:${id}_leaves"
               }
             ]
           }
@@ -62,11 +62,11 @@
     },
     "permutations": [
       {
-        "condition": "q.block_state('[NAMESPACE]:connect') == 'inner'",
+        "condition": "q.block_state('sb_ab:connect') == 'inner'",
         "components": {
           "minecraft:material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:${id}_hanging_leaves",
+              "texture": "sb_ab:${id}_hanging_leaves",
               "render_method": "alpha_test",
               "ambient_occlusion": false,
               "face_dimming": false
@@ -79,11 +79,11 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect') == 'end'",
+        "condition": "q.block_state('sb_ab:connect') == 'end'",
         "components": {
           "minecraft:material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:${id}_hanging_leaves_end",
+              "texture": "sb_ab:${id}_hanging_leaves_end",
               "render_method": "alpha_test",
               "ambient_occlusion": false,
               "face_dimming": false

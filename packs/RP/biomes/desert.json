@@ -6,7 +6,7 @@
     },
     "components": {
       "minecraft:fog_appearance": {
-        "fog_identifier": "[NAMESPACE]:fog_desert"
+        "fog_identifier": "sb_ab:fog_desert"
       }
     }
   }

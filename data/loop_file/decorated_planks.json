@@ -23,7 +23,7 @@
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_planks": {
+            "sb_ab:${id}_planks": {
               "textures": "textures/sb/ob/blocks/decorated_planks/${texture_id}/${id}_planks.png"
             }
           }
@@ -31,14 +31,14 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_planks": { "sound": "${sound}" }
+            "sb_ab:${id}_planks": { "sound": "${sound}" }
           }
         },
 
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_planks.name": "${lang} Planks"
+            "tile.sb_ab:${id}_planks.name": "${lang} Planks"
           }
         }
       ]

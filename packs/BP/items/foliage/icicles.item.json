@@ -2,17 +2,17 @@
   "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:icicles",
+      "identifier": "sb_ab:icicles",
       "menu_category": {
         "category": "nature"
       }
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:icicles",
+        "block": "sb_ab:icicles",
         "replace_block_item": true
       },
-      "minecraft:icon": "[NAMESPACE]:icicles",
+      "minecraft:icon": "sb_ab:icicles",
       "minecraft:liquid_clipped": true
     }
   }

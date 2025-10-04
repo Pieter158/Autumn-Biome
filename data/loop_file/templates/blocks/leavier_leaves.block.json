@@ -2,12 +2,12 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_leavier_leaves",
+      "identifier": "sb_ab:${id}_leavier_leaves",
       "menu_category": {
         "category": "none"
       },
       "states": {
-        "[NAMESPACE]:feature": [false, true]
+        "sb_ab:feature": [false, true]
       },
       "traits": {
         "minecraft:placement_position": {
@@ -24,10 +24,10 @@
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": 0
       },
-      "minecraft:geometry": "geometry.[NAMESPACE].leavier_leaves",
+      "minecraft:geometry": "geometry.sb_ab.leavier_leaves",
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_leavier_leaves",
+          "texture": "sb_ab:${id}_leavier_leaves",
           "render_method": "alpha_test",
           "ambient_occlusion": false,
           "face_dimming": false
@@ -54,7 +54,7 @@
     },
     "permutations": [
       {
-        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 1, 0],
@@ -71,7 +71,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -1, 0],
@@ -88,7 +88,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [-1, 0, 0],
@@ -105,7 +105,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [1, 0, 0],
@@ -122,7 +122,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 0, 1],
@@ -139,7 +139,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('[NAMESPACE]:feature') == false",
+        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('sb_ab:feature') == false",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 0, -1],
@@ -156,7 +156,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'down' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -1, 0],
@@ -173,7 +173,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'up' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 1, 0],
@@ -190,7 +190,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'east' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [1, 0, 0],
@@ -207,7 +207,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'west' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [-1, 0, 0],
@@ -224,7 +224,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'north' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 0, -1],
@@ -241,7 +241,7 @@
         }
       },
       {
-        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('[NAMESPACE]:feature') == true",
+        "condition": "query.block_state('minecraft:block_face') == 'south' && query.block_state('sb_ab:feature') == true",
         "components": {
           "minecraft:transformation": {
             "translation": [0, 0, 1],

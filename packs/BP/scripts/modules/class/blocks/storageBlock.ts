@@ -40,7 +40,7 @@ export class StorageBlock {
     });
 
     system.afterEvents.scriptEventReceive.subscribe((event) => {
-      if (event.id === "[NAMESPACE]:save") {
+      if (event.id === "sb_ab:save") {
         const source = event.sourceEntity as Entity;
         const block = source.dimension.getBlock(source.location);
         if (!block) return;

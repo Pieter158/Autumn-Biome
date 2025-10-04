@@ -5,7 +5,7 @@
         {
           "id": "ice_bricks",
           "input_item": "minecraft:packed_ice",
-          "output_item": "[NAMESPACE]:ice_bricks",
+          "output_item": "sb_ab:ice_bricks",
           "output_count": 1
         }
       ],

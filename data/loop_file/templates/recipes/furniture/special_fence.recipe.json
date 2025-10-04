@@ -2,7 +2,7 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_special_fence"
+      "identifier": "sb_ab:${id}_special_fence"
     },
     "tags": ["sb_bf:furniture_table", "crafting_table"],
     "pattern": ["&&&"],
@@ -10,7 +10,7 @@
       "&": "${prefix}${id}_fence"
     },
     "result": {
-      "item": "[NAMESPACE]:${id}_special_fence",
+      "item": "sb_ab:${id}_special_fence",
       "count": 3
     }
   }

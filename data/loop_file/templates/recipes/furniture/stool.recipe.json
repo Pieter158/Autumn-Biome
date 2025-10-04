@@ -2,7 +2,7 @@
   "format_version": "1.12.0",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_stool"
+      "identifier": "sb_ab:${id}_stool"
     },
     "assume_symmetry": true,
     "tags": ["sb_bf:furniture_table", "crafting_table"],
@@ -15,6 +15,6 @@
         "item": "${prefix}${id}_slab"
       }
     },
-    "result": "[NAMESPACE]:${id}_stool"
+    "result": "sb_ab:${id}_stool"
   }
 }

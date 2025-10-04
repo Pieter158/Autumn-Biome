@@ -2,18 +2,18 @@
   "format_version": "1.13.0",
   "minecraft:single_block_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:reed_top_feature"
+      "identifier": "sb_ab:reed_top_feature"
     },
     "places_block": {
-      "name": "[NAMESPACE]:reed",
+      "name": "sb_ab:reed",
       "states": {
-        "[NAMESPACE]:half": "top"
+        "sb_ab:half": "top"
       }
     },
     "enforce_placement_rules": true,
     "enforce_survivability_rules": true,
     "may_attach_to": {
-      "bottom": ["[NAMESPACE]:reed"]
+      "bottom": ["sb_ab:reed"]
     },
     "may_replace": ["minecraft:air", "minecraft:water"]
   }

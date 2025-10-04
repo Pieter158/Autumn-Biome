@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].graze": {
+    "controller.animation.sb_ab.graze": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "graze": "query.property('[NAMESPACE]:graze') == 1 || q.is_grazing"
+              "graze": "query.property('sb_ab:graze') == 1 || q.is_grazing"
             }
           ],
           "blend_transition": 0.5
@@ -16,7 +16,7 @@
           "animations": ["graze"],
           "transitions": [
             {
-              "idle": "query.property('[NAMESPACE]:graze') == 0 && !q.is_grazing"
+              "idle": "query.property('sb_ab:graze') == 0 && !q.is_grazing"
             }
           ],
           "blend_transition": 0.5

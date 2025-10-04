@@ -2,13 +2,13 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_leaves",
+      "identifier": "sb_ab:${id}_leaves",
       "menu_category": {
         "category": "nature",
         "group": "minecraft:itemGroup.name.leaves"
       },
       "states": {
-        "[NAMESPACE]:player_placed": [false, true]
+        "sb_ab:player_placed": [false, true]
       }
     },
     "components": {
@@ -21,13 +21,13 @@
           }
         ]
       },
-      "[NAMESPACE]:decay_block": {},
+      "sb_ab:decay_block": {},
       "tag:injector:leaves_default": {},
       "minecraft:collision_box": true,
       "minecraft:selection_box": true,
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].full_block",
-        "culling": "[NAMESPACE]:culling.leaves",
+        "identifier": "geometry.sb_ab.full_block",
+        "culling": "sb_ab:culling.leaves",
         "culling_layer": "minecraft:culling_layer.leaves"
       },
       "minecraft:destructible_by_mining": {
@@ -44,7 +44,7 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_leaves",
+          "texture": "sb_ab:${id}_leaves",
           "render_method": "alpha_test_to_opaque",
           "face_dimming": true,
           "ambient_occlusion": true

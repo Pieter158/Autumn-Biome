@@ -2,7 +2,7 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_axe"
+      "identifier": "sb_ab:${id}_axe"
     },
     "tags": ["crafting_table"],
     "pattern": ["**", "*& ", " & "],
@@ -15,7 +15,7 @@
       }
     },
     "result": {
-      "item": "[NAMESPACE]:${id}_axe"
+      "item": "sb_ab:${id}_axe"
     }
   }
 }

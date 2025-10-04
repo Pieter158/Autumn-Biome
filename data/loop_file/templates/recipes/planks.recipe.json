@@ -2,17 +2,17 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_planks"
+      "identifier": "sb_ab:${id}_planks"
     },
     "tags": ["crafting_table"],
     "pattern": ["*"],
     "key": {
       "*": {
-        "item": "[NAMESPACE]:${recipe_log}"
+        "item": "sb_ab:${recipe_log}"
       }
     },
     "result": {
-      "item": "[NAMESPACE]:${id}_planks",
+      "item": "sb_ab:${id}_planks",
       "count": 4
     }
   }

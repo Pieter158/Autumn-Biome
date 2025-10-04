@@ -1,5 +1,5 @@
 {
-  "namespace": "[NAMESPACE]",
+  "namespace": "sb_ab",
   "features": [
     {
       "type": "vegetation_patch",
@@ -7,51 +7,51 @@
       "pass": "final_pass",
       "blocks": [
         {
-          "name": "[NAMESPACE]:wall_mushrooms",
+          "name": "sb_ab:wall_mushrooms",
           "states": {
-            "[NAMESPACE]:feature": true,
-            "[NAMESPACE]:count": 1
+            "sb_ab:feature": true,
+            "sb_ab:count": 1
           },
           "may_replace": ["minecraft:air"],
           "may_attach_to": {
             "sides": [
               "minecraft:birch_log",
               "minecraft:oak_log",
-              "[NAMESPACE]:maple_log"
+              "sb_ab:maple_log"
             ],
             "auto_rotate": true,
             "min_sides_must_attach": 1
           }
         },
         {
-          "name": "[NAMESPACE]:wall_mushrooms",
+          "name": "sb_ab:wall_mushrooms",
           "states": {
-            "[NAMESPACE]:feature": true,
-            "[NAMESPACE]:count": 2
+            "sb_ab:feature": true,
+            "sb_ab:count": 2
           },
           "may_replace": ["minecraft:air"],
           "may_attach_to": {
             "sides": [
               "minecraft:birch_log",
               "minecraft:oak_log",
-              "[NAMESPACE]:maple_log"
+              "sb_ab:maple_log"
             ],
             "auto_rotate": true,
             "min_sides_must_attach": 1
           }
         },
         {
-          "name": "[NAMESPACE]:wall_mushrooms",
+          "name": "sb_ab:wall_mushrooms",
           "states": {
-            "[NAMESPACE]:feature": true,
-            "[NAMESPACE]:count": 3
+            "sb_ab:feature": true,
+            "sb_ab:count": 3
           },
           "may_replace": ["minecraft:air"],
           "may_attach_to": {
             "sides": [
               "minecraft:birch_log",
               "minecraft:oak_log",
-              "[NAMESPACE]:maple_log"
+              "sb_ab:maple_log"
             ],
             "auto_rotate": true,
             "min_sides_must_attach": 1
@@ -137,8 +137,8 @@
         "body_blocks": [
           [
             {
-              "name": "[NAMESPACE]:cherry_blossom_hanging_leaves",
-              "states": { "[NAMESPACE]:connect": "inner" }
+              "name": "sb_ab:cherry_blossom_hanging_leaves",
+              "states": { "sb_ab:connect": "inner" }
             },
             1
           ]
@@ -146,8 +146,8 @@
         "head_blocks": [
           [
             {
-              "name": "[NAMESPACE]:cherry_blossom_hanging_leaves",
-              "states": { "[NAMESPACE]:connect": "end" }
+              "name": "sb_ab:cherry_blossom_hanging_leaves",
+              "states": { "sb_ab:connect": "end" }
             },
             1
           ]
@@ -163,14 +163,14 @@
       "y": "q.heightmap(v.originx, v.originz)",
       "blocks": [
         {
-          "name": "[NAMESPACE]:oat_grass",
+          "name": "sb_ab:oat_grass",
           "may_attach_to": {
             "bottom": ["minecraft:grass_block", "minecraft:packed_mud"]
           },
           "may_replace": ["minecraft:air"]
         },
         {
-          "feature": "[NAMESPACE]:air_feature",
+          "feature": "sb_ab:air_feature",
           "weight": 3
         }
       ],
@@ -190,7 +190,7 @@
       "pass": "final_pass",
       "blocks": [
         {
-          "name": "[NAMESPACE]:lupines_red",
+          "name": "sb_ab:lupines_red",
           "may_replace": ["minecraft:air"],
           "may_attach_to": {
             "bottom": [

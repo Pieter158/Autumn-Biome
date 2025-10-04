@@ -71,7 +71,7 @@ export class LootConditonBlock {
         "minecraft:enchantable"
       ) as ItemEnchantableComponent;
       const blockStateCount = block.permutation.getState(
-        "[NAMESPACE]:count"
+        "sb_ab:count"
       ) as number;
 
       if (enchantment) {

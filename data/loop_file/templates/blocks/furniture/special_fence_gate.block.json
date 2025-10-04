@@ -2,13 +2,13 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_special_fence_gate",
+      "identifier": "sb_ab:${id}_special_fence_gate",
       "menu_category": {
         "category": "construction"
       },
       "states": {
-        "[NAMESPACE]:open": [false, true],
-        "[NAMESPACE]:low": [false, true]
+        "sb_ab:open": [false, true],
+        "sb_ab:low": [false, true]
       },
       "traits": {
         "minecraft:placement_direction": {
@@ -18,24 +18,24 @@
     },
     "components": {
       "minecraft:item_visual": {
-        "geometry": "geometry.[NAMESPACE].special_fence_gate.item",
+        "geometry": "geometry.sb_ab.special_fence_gate.item",
         "material_instances": {
           "*": {
-            "texture": "[NAMESPACE]:${id}_special_fence_gate",
+            "texture": "sb_ab:${id}_special_fence_gate",
             "render_method": "alpha_test"
           },
           "fence": {
-            "texture": "[NAMESPACE]:${id}_special_fence",
+            "texture": "sb_ab:${id}_special_fence",
             "render_method": "alpha_test"
           },
           "gate": {
-            "texture": "[NAMESPACE]:${id}_special_fence_gate",
+            "texture": "sb_ab:${id}_special_fence_gate",
             "render_method": "alpha_test"
           }
         }
       },
-      "tag:[NAMESPACE]:fence_gate_connect": {},
-      "[NAMESPACE]:transform_block": {},
+      "tag:sb_ab:fence_gate_connect": {},
+      "sb_ab:transform_block": {},
       "minecraft:collision_box": {
         "origin": [-8, 0, -2],
         "size": [16, 16, 4]
@@ -45,7 +45,7 @@
         "size": [16, 10.8, 4]
       },
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].special_fence_gate",
+        "identifier": "geometry.sb_ab.special_fence_gate",
         "bone_visibility": {
           "closed": true,
           "open": false
@@ -69,15 +69,15 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_special_fence_gate",
+          "texture": "sb_ab:${id}_special_fence_gate",
           "render_method": "alpha_test"
         },
         "fence": {
-          "texture": "[NAMESPACE]:${id}_special_fence",
+          "texture": "sb_ab:${id}_special_fence",
           "render_method": "alpha_test"
         },
         "gate": {
-          "texture": "[NAMESPACE]:${id}_special_fence_gate",
+          "texture": "sb_ab:${id}_special_fence_gate",
           "render_method": "alpha_test"
         }
       },
@@ -95,7 +95,7 @@
     },
     "permutations": [
       {
-        "condition": "query.block_state('[NAMESPACE]:open') == 1",
+        "condition": "query.block_state('sb_ab:open') == 1",
         "components": {
           "minecraft:collision_box": false
         }
@@ -109,11 +109,11 @@
             "scale_pivot": [0, -0.5, 0]
           },
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].special_fence_gate",
+            "identifier": "geometry.sb_ab.special_fence_gate",
             "bone_visibility": {
-              "closed": "q.block_state('[NAMESPACE]:open') == false",
+              "closed": "q.block_state('sb_ab:open') == false",
               "open_north": false,
-              "open_south": "q.block_state('[NAMESPACE]:open') == true"
+              "open_south": "q.block_state('sb_ab:open') == true"
             }
           }
         }
@@ -127,10 +127,10 @@
             "scale_pivot": [0, -0.5, 0]
           },
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].special_fence_gate",
+            "identifier": "geometry.sb_ab.special_fence_gate",
             "bone_visibility": {
-              "closed": "q.block_state('[NAMESPACE]:open') == false",
-              "open_north": "q.block_state('[NAMESPACE]:open') == true",
+              "closed": "q.block_state('sb_ab:open') == false",
+              "open_north": "q.block_state('sb_ab:open') == true",
               "open_south": false
             }
           }
@@ -145,10 +145,10 @@
             "scale_pivot": [0, -0.5, 0]
           },
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].special_fence_gate",
+            "identifier": "geometry.sb_ab.special_fence_gate",
             "bone_visibility": {
-              "closed": "q.block_state('[NAMESPACE]:open') == false",
-              "open_north": "q.block_state('[NAMESPACE]:open') == true",
+              "closed": "q.block_state('sb_ab:open') == false",
+              "open_north": "q.block_state('sb_ab:open') == true",
               "open_south": false
             }
           }
@@ -163,11 +163,11 @@
             "scale_pivot": [0, -0.5, 0]
           },
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].special_fence_gate",
+            "identifier": "geometry.sb_ab.special_fence_gate",
             "bone_visibility": {
-              "closed": "q.block_state('[NAMESPACE]:open') == false",
+              "closed": "q.block_state('sb_ab:open') == false",
               "open_north": false,
-              "open_south": "q.block_state('[NAMESPACE]:open') == true"
+              "open_south": "q.block_state('sb_ab:open') == true"
             }
           }
         }

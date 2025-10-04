@@ -1,7 +1,7 @@
 {
   "format_version": "1.8.0",
   "render_controllers": {
-    "controller.render.[NAMESPACE].lion": {
+    "controller.render.sb_ab.lion": {
       "geometry": "Geometry.default",
       "materials": [{ "*": "Material.default" }],
       "textures": ["texture.default"],

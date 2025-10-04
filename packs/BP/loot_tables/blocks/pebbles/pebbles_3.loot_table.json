@@ -5,7 +5,7 @@
       "entries": [
         {
           "type": "item",
-          "name": "[NAMESPACE]:pebbles",
+          "name": "sb_ab:pebbles",
           "functions": [
             {
               "function": "set_count",

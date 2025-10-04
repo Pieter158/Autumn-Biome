@@ -2,14 +2,14 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}",
+      "identifier": "sb_ab:${id}",
       "menu_category": "${menu_category}",
       "states": {
-        "[NAMESPACE]:half": ["bottom", "top"]
+        "sb_ab:half": ["bottom", "top"]
       }
     },
     "components": {
-      "[NAMESPACE]:tall_block": {},
+      "sb_ab:tall_block": {},
       "minecraft:tick": {
         "interval_range": [1, 1],
         "looping": false
@@ -22,10 +22,10 @@
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": 0
       },
-      "minecraft:geometry": "geometry.[NAMESPACE].double_cross.bottom",
+      "minecraft:geometry": "geometry.sb_ab.double_cross.bottom",
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_bottom",
+          "texture": "sb_ab:${id}_bottom",
           "render_method": "alpha_test",
           "ambient_occlusion": false,
           "face_dimming": false
@@ -72,16 +72,16 @@
     },
     "permutations": [
       {
-        "condition": "query.block_state('[NAMESPACE]:half') == 'top'",
+        "condition": "query.block_state('sb_ab:half') == 'top'",
         "components": {
-          "minecraft:geometry": "geometry.[NAMESPACE].double_cross.top",
+          "minecraft:geometry": "geometry.sb_ab.double_cross.top",
           "minecraft:transformation": {
             "scale": [1.0, 2.0, 1.0],
             "scale_pivot": [0, 0.5, 0]
           },
           "minecraft:material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:${id}_top",
+              "texture": "sb_ab:${id}_top",
               "render_method": "alpha_test",
               "ambient_occlusion": false,
               "face_dimming": false
@@ -93,7 +93,7 @@
                 "allowed_faces": ["up"],
                 "block_filter": [
                   {
-                    "name": "[NAMESPACE]:${id}"
+                    "name": "sb_ab:${id}"
                   }
                 ]
               }

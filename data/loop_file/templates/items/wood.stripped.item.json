@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:stripped_${id}_wood",
+      "identifier": "sb_ab:stripped_${id}_wood",
       "menu_category": {
         "category": "nature",
         "group": "minecraft:itemGroup.name.wood"
@@ -10,7 +10,7 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:stripped_${id}_wood",
+        "block": "sb_ab:stripped_${id}_wood",
         "use_on": [],
         "replace_block_item": true
       },

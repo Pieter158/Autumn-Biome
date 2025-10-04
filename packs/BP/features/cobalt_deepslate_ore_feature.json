@@ -2,16 +2,16 @@
   "format_version": "1.17.0",
   "minecraft:ore_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:cobalt_deepslate_ore_feature"
+      "identifier": "sb_ab:cobalt_deepslate_ore_feature"
     },
     "count": 4,
     "replace_rules": [
       {
-        "places_block": "[NAMESPACE]:cobalt_ore",
+        "places_block": "sb_ab:cobalt_ore",
         "may_replace": ["minecraft:stone"]
       },
       {
-        "places_block": "[NAMESPACE]:cobalt_deepslate_ore",
+        "places_block": "sb_ab:cobalt_deepslate_ore",
         "may_replace": ["minecraft:deepslate"]
       }
     ]

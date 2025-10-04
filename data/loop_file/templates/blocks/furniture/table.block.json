@@ -2,38 +2,38 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_table",
+      "identifier": "sb_ab:${id}_table",
       "menu_category": {
         "category": "construction"
       },
       "states": {
-        "[NAMESPACE]:leg_nw": [true, false],
-        "[NAMESPACE]:leg_ne": [true, false],
-        "[NAMESPACE]:leg_se": [true, false],
-        "[NAMESPACE]:leg_sw": [true, false]
+        "sb_ab:leg_nw": [true, false],
+        "sb_ab:leg_ne": [true, false],
+        "sb_ab:leg_se": [true, false],
+        "sb_ab:leg_sw": [true, false]
       }
     },
     "components": {
       "tag:nonsolid": {},
-      "tag:[NAMESPACE]:table_connect": {},
-      "[NAMESPACE]:table_connect": {},
+      "tag:sb_ab:table_connect": {},
+      "sb_ab:table_connect": {},
       "minecraft:map_color": "${map_color}",
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].table",
+        "identifier": "geometry.sb_ab.table",
         "bone_visibility": {
-          "leg1": "q.block_state('[NAMESPACE]:leg_nw') == 1",
-          "leg2": "q.block_state('[NAMESPACE]:leg_ne') == 1",
-          "leg3": "q.block_state('[NAMESPACE]:leg_se') == 1",
-          "leg4": "q.block_state('[NAMESPACE]:leg_sw') == 1"
+          "leg1": "q.block_state('sb_ab:leg_nw') == 1",
+          "leg2": "q.block_state('sb_ab:leg_ne') == 1",
+          "leg3": "q.block_state('sb_ab:leg_se') == 1",
+          "leg4": "q.block_state('sb_ab:leg_sw') == 1"
         }
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:table_${id}_sides",
+          "texture": "sb_ab:table_${id}_sides",
           "render_method": "opaque"
         },
         "top": {
-          "texture": "[NAMESPACE]:table_${id}_top",
+          "texture": "sb_ab:table_${id}_top",
           "render_method": "opaque"
         }
       },

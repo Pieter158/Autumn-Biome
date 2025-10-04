@@ -1,6 +1,6 @@
 //@ts-nocheck
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_slab",
+  id: "sb_ab:${id}_slab",
   transform: {
     transforms: [
       {
@@ -10,7 +10,7 @@ BlockBehavior.register({
             value: "bottom",
           },
           {
-            state: "[NAMESPACE]:combined",
+            state: "sb_ab:combined",
             value: false,
           },
         ],
@@ -21,12 +21,12 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: true,
             },
           ],
         },
-        item: "[NAMESPACE]:${id}_slab",
+        item: "sb_ab:${id}_slab",
         sound: "dig.wood",
       },
       {
@@ -36,7 +36,7 @@ BlockBehavior.register({
             value: "top",
           },
           {
-            state: "[NAMESPACE]:combined",
+            state: "sb_ab:combined",
             value: false,
           },
         ],
@@ -47,12 +47,12 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: true,
             },
           ],
         },
-        item: "[NAMESPACE]:${id}_slab",
+        item: "sb_ab:${id}_slab",
         sound: "dig.wood",
       },
     ],
@@ -60,13 +60,13 @@ BlockBehavior.register({
 });
 
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_fence_gate",
+  id: "sb_ab:${id}_fence_gate",
   transform: {
     transforms: [
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
@@ -79,7 +79,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
             {
@@ -94,7 +94,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
@@ -107,7 +107,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
             {
@@ -122,7 +122,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
@@ -135,7 +135,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
             {
@@ -150,7 +150,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
@@ -163,7 +163,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
             {
@@ -178,7 +178,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
@@ -191,7 +191,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
             {
@@ -206,7 +206,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
@@ -219,7 +219,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
             {
@@ -234,7 +234,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
@@ -247,7 +247,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
             {
@@ -262,7 +262,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
@@ -275,7 +275,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
             {
@@ -292,24 +292,24 @@ BlockBehavior.register({
 });
 
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_door",
+  id: "sb_ab:${id}_door",
   transform: {
     transforms: [
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
-            state: "[NAMESPACE]:half",
+            state: "sb_ab:half",
             value: "bottom",
           },
         ],
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
           ],
@@ -321,18 +321,18 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
           {
-            state: "[NAMESPACE]:half",
+            state: "sb_ab:half",
             value: "top",
           },
         ],
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
           ],
@@ -344,18 +344,18 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
-            state: "[NAMESPACE]:half",
+            state: "sb_ab:half",
             value: "bottom",
           },
         ],
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
           ],
@@ -367,18 +367,18 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
           {
-            state: "[NAMESPACE]:half",
+            state: "sb_ab:half",
             value: "top",
           },
         ],
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
           ],
@@ -392,7 +392,7 @@ BlockBehavior.register({
   loot: {
     lootTable: [
       {
-        dropItemId: "[NAMESPACE]:${id}_door",
+        dropItemId: "sb_ab:${id}_door",
         count: 1,
       },
     ],
@@ -400,13 +400,13 @@ BlockBehavior.register({
 });
 
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_trapdoor",
+  id: "sb_ab:${id}_trapdoor",
   transform: {
     transforms: [
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: false,
           },
         ],
@@ -414,7 +414,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: true,
             },
           ],
@@ -425,7 +425,7 @@ BlockBehavior.register({
       {
         states: [
           {
-            state: "[NAMESPACE]:open",
+            state: "sb_ab:open",
             value: true,
           },
         ],
@@ -433,7 +433,7 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:open",
+              state: "sb_ab:open",
               value: false,
             },
           ],
@@ -446,12 +446,12 @@ BlockBehavior.register({
 });
 
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_log",
+  id: "sb_ab:${id}_log",
   transform: {
     transforms: [
       {
         transformTo: {
-          id: formatStrippedLogId("[NAMESPACE]:${id}_log"),
+          id: formatStrippedLogId("sb_ab:${id}_log"),
         },
         item: {
           tags: ["minecraft:is_axe"],
@@ -466,12 +466,12 @@ BlockBehavior.register({
 });
 
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_wood",
+  id: "sb_ab:${id}_wood",
   transform: {
     transforms: [
       {
         transformTo: {
-          id: formatStrippedLogId("[NAMESPACE]:${id}_wood"),
+          id: formatStrippedLogId("sb_ab:${id}_wood"),
         },
         item: {
           tags: ["minecraft:is_axe"],

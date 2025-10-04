@@ -1,6 +1,6 @@
 //@ts-nocheck
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}",
+  id: "sb_ab:${id}",
   multiPlacement: {
     sound: "${multiplacement.sound}",
     states: "${multiplacement.count}",
@@ -8,7 +8,7 @@ BlockBehavior.register({
   loot: {
     lootTable: [
       {
-        dropItemId: "[NAMESPACE]:${id}",
+        dropItemId: "sb_ab:${id}",
         count: 1,
       },
     ],

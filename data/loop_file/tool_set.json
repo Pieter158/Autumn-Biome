@@ -5,8 +5,8 @@
         {
           "id": "deepshard",
           "lang": "Deepshard",
-          "recipe_id": "[NAMESPACE]:deepshard_ingot",
-          "repair_item": "[NAMESPACE]:deepshard_ingot",
+          "recipe_id": "sb_ab:deepshard_ingot",
+          "repair_item": "sb_ab:deepshard_ingot",
           "axe": {
             "digger_tag": "q.any_tag('minecraft:is_axe_item_destructible')",
             "digger_speed": 9,
@@ -74,29 +74,29 @@
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "item.[NAMESPACE]:${id}_axe": "${lang} Axe",
-            "item.[NAMESPACE]:${id}_hoe": "${lang} Hoe",
-            "item.[NAMESPACE]:${id}_pickaxe": "${lang} Pickaxe",
-            "item.[NAMESPACE]:${id}_sword": "${lang} Sword",
-            "item.[NAMESPACE]:${id}_shovel": "${lang} Shovel"
+            "item.sb_ab:${id}_axe": "${lang} Axe",
+            "item.sb_ab:${id}_hoe": "${lang} Hoe",
+            "item.sb_ab:${id}_pickaxe": "${lang} Pickaxe",
+            "item.sb_ab:${id}_sword": "${lang} Sword",
+            "item.sb_ab:${id}_shovel": "${lang} Shovel"
           }
         },
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_axe": {
+            "sb_ab:${id}_axe": {
               "textures": "textures/sb/ob/items/tools/${id}_axe.png"
             },
-            "[NAMESPACE]:${id}_hoe": {
+            "sb_ab:${id}_hoe": {
               "textures": "textures/sb/ob/items/tools/${id}_hoe.png"
             },
-            "[NAMESPACE]:${id}_pickaxe": {
+            "sb_ab:${id}_pickaxe": {
               "textures": "textures/sb/ob/items/tools/${id}_pickaxe.png"
             },
-            "[NAMESPACE]:${id}_sword": {
+            "sb_ab:${id}_sword": {
               "textures": "textures/sb/ob/items/tools/${id}_sword.png"
             },
-            "[NAMESPACE]:${id}_shovel": {
+            "sb_ab:${id}_shovel": {
               "textures": "textures/sb/ob/items/tools/${id}_shovel.png"
             }
           }

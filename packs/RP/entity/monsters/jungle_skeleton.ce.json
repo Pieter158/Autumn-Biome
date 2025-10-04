@@ -2,7 +2,7 @@
   "format_version": "1.8.0",
   "minecraft:client_entity": {
     "description": {
-      "identifier": "[NAMESPACE]:jungle_skeleton",
+      "identifier": "sb_ab:jungle_skeleton",
       "min_engine_version": "1.8.0",
       "materials": {
         "default": "entity_alphatest"
@@ -11,11 +11,11 @@
         "default": "textures/sb/ob/entity/monsters/jungle_skeleton"
       },
       "geometry": {
-        "default": "geometry.[NAMESPACE].jungle_skeleton"
+        "default": "geometry.sb_ab.jungle_skeleton"
       },
       "spawn_egg": {
         "texture_index": 0,
-        "texture": "[NAMESPACE]:spawn_egg_jungle_skeleton"
+        "texture": "sb_ab:spawn_egg_jungle_skeleton"
       },
       "scripts": {
         "pre_animation": [

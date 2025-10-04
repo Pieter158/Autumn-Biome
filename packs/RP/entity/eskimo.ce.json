@@ -2,7 +2,7 @@
   "format_version": "1.10.0",
   "minecraft:client_entity": {
     "description": {
-      "identifier": "[NAMESPACE]:eskimo",
+      "identifier": "sb_ab:eskimo",
       "materials": {
         "default": "entity_alphatest"
       },
@@ -10,12 +10,12 @@
         "default": "textures/sb/ob/entity/npc/snow"
       },
       "geometry": {
-        "default": "geometry.[NAMESPACE].npc_snow"
+        "default": "geometry.sb_ab.npc_snow"
       },
       "render_controllers": ["controller.render.default"],
       "spawn_egg": {
         "texture_index": 0,
-        "texture": "[NAMESPACE]:spawn_egg_npc_snow"
+        "texture": "sb_ab:spawn_egg_npc_snow"
       },
       "scripts": {
         "pre_animation": [

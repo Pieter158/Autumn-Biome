@@ -1,14 +1,14 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].common.dance": {
+    "controller.animation.sb_ab.common.dance": {
       "initial_state": "default",
       "states": {
         "default": {
           "blend_transition": 0.25,
           "transitions": [
             {
-              "dance": "q.property('[NAMESPACE]:is_dancing')"
+              "dance": "q.property('sb_ab:is_dancing')"
             }
           ]
         },
@@ -17,7 +17,7 @@
           "blend_transition": 0.25,
           "transitions": [
             {
-              "default": "!q.property('[NAMESPACE]:is_dancing')"
+              "default": "!q.property('sb_ab:is_dancing')"
             }
           ]
         }

@@ -2,14 +2,14 @@
   "format_version": "1.21.90",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_hoe",
+      "identifier": "sb_ab:${id}_hoe",
       "menu_category": {
         "category": "equipment",
         "group": "minecraft:itemGroup.name.hoe"
       }
     },
     "components": {
-      "[NAMESPACE]:sway": {},
+      "sb_ab:sway": {},
       "minecraft:digger": {
         "use_efficiency": true,
         "destroy_speeds": [
@@ -34,7 +34,7 @@
         "value": "${hoe.enchantable_value}",
         "slot": "hoe"
       },
-      "minecraft:icon": "[NAMESPACE]:${id}_hoe",
+      "minecraft:icon": "sb_ab:${id}_hoe",
       "minecraft:repairable": {
         "repair_items": [
           {

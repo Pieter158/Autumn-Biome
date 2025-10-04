@@ -2,14 +2,14 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_fence_gate",
+      "identifier": "sb_ab:${id}_fence_gate",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.fenceGate"
       },
       "states": {
-        "[NAMESPACE]:open": [false, true],
-        "[NAMESPACE]:low": [false, true]
+        "sb_ab:open": [false, true],
+        "sb_ab:low": [false, true]
       },
       "traits": {
         "minecraft:placement_direction": {
@@ -18,10 +18,10 @@
       }
     },
     "components": {
-      "[NAMESPACE]:interact": {},
+      "sb_ab:interact": {},
       "tag:injector:wood_default": {},
-      "tag:[NAMESPACE]:fence_gate_connect": {},
-      "[NAMESPACE]:transform_block": {},
+      "tag:sb_ab:fence_gate_connect": {},
+      "sb_ab:transform_block": {},
 
       "minecraft:collision_box": {
         "origin": [-8, 3, -2],
@@ -32,17 +32,17 @@
         "size": [16, 13, 4]
       },
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].fence_gate",
+        "identifier": "geometry.sb_ab.fence_gate",
         "bone_visibility": {
           "closed": true,
           "open": false
         }
       },
       "minecraft:item_visual": {
-        "geometry": "geometry.[NAMESPACE].fence_gate.item_visual",
+        "geometry": "geometry.sb_ab.fence_gate.item_visual",
         "material_instances": {
           "*": {
-            "texture": "[NAMESPACE]:${id}_planks",
+            "texture": "sb_ab:${id}_planks",
             "render_method": "alpha_test"
           }
         }
@@ -55,7 +55,7 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_planks",
+          "texture": "sb_ab:${id}_planks",
           "render_method": "alpha_test",
           "face_dimming": true,
           "ambient_occlusion": true
@@ -66,10 +66,10 @@
     },
     "permutations": [
       {
-        "condition": "query.block_state('[NAMESPACE]:open') == 0",
+        "condition": "query.block_state('sb_ab:open') == 0",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].fence_gate",
+            "identifier": "geometry.sb_ab.fence_gate",
             "bone_visibility": {
               "closed": true,
               "open": false
@@ -78,10 +78,10 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:open') == 1",
+        "condition": "query.block_state('sb_ab:open') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].fence_gate",
+            "identifier": "geometry.sb_ab.fence_gate",
             "bone_visibility": {
               "closed": false,
               "open": true
@@ -123,7 +123,7 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'north'",
+        "condition": "query.block_state('sb_ab:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'north'",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -0.1875, 0],
@@ -132,7 +132,7 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'east'",
+        "condition": "query.block_state('sb_ab:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'east'",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -0.1875, 0],
@@ -141,7 +141,7 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'south'",
+        "condition": "query.block_state('sb_ab:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'south'",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -0.1875, 0],
@@ -150,7 +150,7 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'west'",
+        "condition": "query.block_state('sb_ab:low') == 1 && q.block_state('minecraft:cardinal_direction') == 'west'",
         "components": {
           "minecraft:transformation": {
             "translation": [0, -0.1875, 0],

@@ -14,20 +14,20 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_leaves": { "sound": "grass" }
+            "sb_ab:${id}_leaves": { "sound": "grass" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_leaves.name": "${lang} Leaves",
-            "item.[NAMESPACE]:${id}_leaves": "${lang} Leaves"
+            "tile.sb_ab:${id}_leaves.name": "${lang} Leaves",
+            "item.sb_ab:${id}_leaves": "${lang} Leaves"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_leaves": {
+            "sb_ab:${id}_leaves": {
               "textures": "textures/sb/ob/blocks/leaves/${id}_leaves.png"
             }
           }

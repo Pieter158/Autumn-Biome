@@ -2,12 +2,9 @@
   "format_version": "1.13.0",
   "minecraft:aggregate_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:cattails_sequence"
+      "identifier": "sb_ab:cattails_sequence"
     },
     "early_out": "first_failure",
-    "features": [
-      "[NAMESPACE]:cattails_bottom_feature",
-      "[NAMESPACE]:cattails_top_scatter"
-    ]
+    "features": ["sb_ab:cattails_bottom_feature", "sb_ab:cattails_top_scatter"]
   }
 }

@@ -2,7 +2,7 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shapeless": {
     "description": {
-      "identifier": "[NAMESPACE]:overhauled_guide"
+      "identifier": "sb_ab:overhauled_guide"
     },
     "tags": ["crafting_table"],
     "ingredients": [
@@ -10,7 +10,7 @@
       { "item": "minecraft:paper" }
     ],
     "result": {
-      "item": "[NAMESPACE]:overhauled_guide",
+      "item": "sb_ab:overhauled_guide",
       "count": 1
     }
   }

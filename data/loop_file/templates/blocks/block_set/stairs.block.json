@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_stairs",
+      "identifier": "sb_ab:${id}_stairs",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.stairs"
@@ -16,16 +16,16 @@
         }
       },
       "states": {
-        "[NAMESPACE]:type": [1, 2, 3, 4, 5]
+        "sb_ab:type": [1, 2, 3, 4, 5]
       }
     },
     "components": {
       "${destroy_speed_component}": {},
-      "[NAMESPACE]:stairs": {},
+      "sb_ab:stairs": {},
       "minecraft:selection_box": true,
       "minecraft:item_visual": {
         "geometry": {
-          "identifier": "geometry.[NAMESPACE].stair",
+          "identifier": "geometry.sb_ab.stair",
           "bone_visibility": {
             "bot_ne": true,
             "bot_nw": true,
@@ -40,7 +40,7 @@
         "material_instances": "${material_instances}"
       },
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].stair",
+        "identifier": "geometry.sb_ab.stair",
         "bone_visibility": {
           "bot_ne": true,
           "bot_nw": true,
@@ -53,7 +53,7 @@
         }
       },
       "minecraft:material_instances": "${material_instances}",
-      "tag:[NAMESPACE]:stairs": {},
+      "tag:sb_ab:stairs": {},
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": "${explosion_resistance}"
       }
@@ -79,10 +79,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -106,10 +106,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -133,10 +133,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -160,10 +160,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -188,10 +188,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -215,10 +215,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -242,10 +242,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -269,10 +269,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -297,10 +297,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -324,10 +324,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -351,10 +351,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -378,10 +378,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -406,10 +406,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -433,10 +433,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -460,10 +460,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -487,10 +487,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -515,10 +515,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -542,10 +542,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -569,10 +569,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -596,10 +596,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -624,10 +624,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -651,10 +651,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": false,
@@ -678,10 +678,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": false,
@@ -705,10 +705,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 1",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 1",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": true,
@@ -733,10 +733,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -760,10 +760,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": false,
@@ -787,10 +787,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -814,10 +814,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 2",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 2",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": true,
@@ -842,10 +842,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -869,10 +869,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": true,
@@ -896,10 +896,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": false,
@@ -923,10 +923,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 3",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 3",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": true,
@@ -951,10 +951,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": true,
@@ -978,10 +978,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": false,
@@ -1005,10 +1005,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": false,
@@ -1032,10 +1032,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 4",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 4",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": false,
@@ -1060,10 +1060,10 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'north' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": false,
@@ -1087,10 +1087,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'south' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": false,
@@ -1114,10 +1114,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'east' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": true,
               "bot_nw": false,
@@ -1141,10 +1141,10 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('[NAMESPACE]:type') == 5",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('minecraft:cardinal_direction') == 'west' && q.block_state('sb_ab:type') == 5",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].stair",
+            "identifier": "geometry.sb_ab.stair",
             "bone_visibility": {
               "bot_ne": false,
               "bot_nw": true,

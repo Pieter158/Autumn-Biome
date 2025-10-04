@@ -27,7 +27,7 @@ declare module "../../blockModule" {
 
 export interface CropBlockOptions {
   id: string; // The block's unique identifier
-  states: number; // The total number of growth states in ([NAMESPACE]:grow_state)
+  states: number; // The total number of growth states in (sb_ab:grow_state)
   growthRateMultiplier: number; // The rate at which the crop grows
   fertilizer: string | string[]; // The item(s) that can fertilize the crop
   interact?: InteractOption[]; // Interaction options for harvesting or progressing crop states

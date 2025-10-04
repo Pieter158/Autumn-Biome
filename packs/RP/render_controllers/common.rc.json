@@ -1,7 +1,7 @@
 {
   "format_version": "1.20.30",
   "render_controllers": {
-    "controller.render.[NAMESPACE].common": {
+    "controller.render.sb_ab.common": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -16,7 +16,7 @@
         { "renderProjectile*": false }
       ]
     },
-    "controller.render.[NAMESPACE].dye": {
+    "controller.render.sb_ab.dye": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -25,7 +25,7 @@
       ],
       "textures": ["texture.dye"]
     },
-    "controller.render.[NAMESPACE].projectile": {
+    "controller.render.sb_ab.projectile": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -35,7 +35,7 @@
       "textures": ["texture.projectile"],
       "part_visibility": [{ "*": false }, { "renderProjectile*": true }]
     },
-    "controller.render.[NAMESPACE].chested": {
+    "controller.render.sb_ab.chested": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -45,7 +45,7 @@
       "textures": ["texture.chested"],
       "part_visibility": [{ "*": false }, { "renderChest*": "q.is_chested" }]
     },
-    "controller.render.[NAMESPACE].saddled": {
+    "controller.render.sb_ab.saddled": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -55,7 +55,7 @@
       "textures": ["texture.saddled"],
       "part_visibility": [{ "*": false }, { "renderSaddle*": "q.is_saddled" }]
     },
-    "controller.render.[NAMESPACE].has_rider": {
+    "controller.render.sb_ab.has_rider": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -65,7 +65,7 @@
       "textures": ["texture.has_rider"],
       "part_visibility": [{ "*": false }, { "renderRider*": "q.has_rider" }]
     },
-    "controller.render.[NAMESPACE].ignore_lighting": {
+    "controller.render.sb_ab.ignore_lighting": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -75,7 +75,7 @@
       "textures": ["texture.default"],
       "ignore_lighting": true
     },
-    "controller.render.[NAMESPACE].variant.3": {
+    "controller.render.sb_ab.variant.3": {
       "geometry": "Geometry.default",
       "arrays": {
         "textures": {
@@ -95,7 +95,7 @@
         "Array.textures[q.has_property('sb:variant') == 1 ? q.property('sb:variant') : q.variant]"
       ]
     },
-    "controller.render.[NAMESPACE].variant.4": {
+    "controller.render.sb_ab.variant.4": {
       "geometry": "Geometry.default",
       "arrays": {
         "textures": {
@@ -116,7 +116,7 @@
         "Array.textures[q.has_property('sb:variant') == 1 ? q.property('sb:variant') : q.variant]"
       ]
     },
-    "controller.render.[NAMESPACE].variant.5": {
+    "controller.render.sb_ab.variant.5": {
       "geometry": "Geometry.default",
       "arrays": {
         "textures": {
@@ -138,7 +138,7 @@
         "Array.textures[q.has_property('sb:variant') == 1 ? q.property('sb:variant') : q.variant]"
       ]
     },
-    "controller.render.[NAMESPACE].variant.6": {
+    "controller.render.sb_ab.variant.6": {
       "geometry": "Geometry.default",
       "arrays": {
         "textures": {
@@ -161,7 +161,7 @@
         "Array.textures[q.has_property('sb:variant') == 1 ? q.property('sb:variant') : q.variant]"
       ]
     },
-    "controller.render.[NAMESPACE].emissive": {
+    "controller.render.sb_ab.emissive": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -171,13 +171,13 @@
       "textures": ["Texture.emissive"],
       "part_visibility": [{ "*": false }, { "emissive": true }]
     },
-    "controller.render.[NAMESPACE].baby_adult": {
+    "controller.render.sb_ab.baby_adult": {
       "geometry": "q.is_baby ? Geometry.baby : Geometry.default",
       "materials": [{ "*": "Material.default" }],
       "textures": ["q.is_baby ? Texture.baby : Texture.default"]
     },
 
-    "controller.render.[NAMESPACE].armor.detail": {
+    "controller.render.sb_ab.armor.detail": {
       "geometry": "Geometry.detail",
       "materials": [
         {
@@ -186,7 +186,7 @@
       ],
       "textures": ["texture.detail"]
     },
-    "controller.render.[NAMESPACE].no_death_color": {
+    "controller.render.sb_ab.no_death_color": {
       "geometry": "Geometry.default",
       "materials": [
         {
@@ -223,7 +223,7 @@
       "light_color_multiplier": 0.2, //This number is essentially just the alpha value, or "opacity."
       "ignore_lighting": false //I would leave this the way it is, 'true' looks really bad. But you can use another variable here if you really want.
     },
-    "controller.render.[NAMESPACE].color_overlay": {
+    "controller.render.sb_ab.color_overlay": {
       "geometry": "Geometry.default",
       "materials": [
         {

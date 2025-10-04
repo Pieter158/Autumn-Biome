@@ -2,7 +2,7 @@
   "format_version": "1.20.30",
   "minecraft:single_block_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:deepshard_crystal_down_check"
+      "identifier": "sb_ab:deepshard_crystal_down_check"
     },
     "places_block": "minecraft:gold_block",
     "enforce_placement_rules": true,

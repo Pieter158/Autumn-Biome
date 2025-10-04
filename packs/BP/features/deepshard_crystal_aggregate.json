@@ -2,8 +2,8 @@
   "format_version": "1.13.0",
   "minecraft:aggregate_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:deepshard_crystal_aggregate"
+      "identifier": "sb_ab:deepshard_crystal_aggregate"
     },
-    "features": ["[NAMESPACE]:deepshard_crystal_search_weight"]
+    "features": ["sb_ab:deepshard_crystal_search_weight"]
   }
 }

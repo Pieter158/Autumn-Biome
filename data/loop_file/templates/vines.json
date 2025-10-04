@@ -16,22 +16,22 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_hanging_leaves": { "sound": "${leaves_sound}" }
+            "sb_ab:${id}_hanging_leaves": { "sound": "${leaves_sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_hanging_leaves.name": "${lang} Hanging Leaves"
+            "tile.sb_ab:${id}_hanging_leaves.name": "${lang} Hanging Leaves"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_hanging_leaves": {
+            "sb_ab:${id}_hanging_leaves": {
               "textures": "textures/sb/ob/blocks/leaves/${id}_hanging_leaves.png"
             },
-            "[NAMESPACE]:${id}_hanging_leaves_end": {
+            "sb_ab:${id}_hanging_leaves_end": {
               "textures": "textures/sb/ob/blocks/leaves/${id}_hanging_leaves_end.png"
             }
           }

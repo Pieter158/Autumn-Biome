@@ -16,7 +16,7 @@ declare module "../../blockModule" {
 export interface LeavierLeafBlockOptions {
   id: string;
   parentLeafType: string; // The leaf block type that should have leavier leaves attached (e.g., "minecraft:oak_leaves")
-  leavierLeafType: string; // The leavier leaf block type to place (e.g., "[NAMESPACE]:leavier_leaves")
+  leavierLeafType: string; // The leavier leaf block type to place (e.g., "sb_ab:leavier_leaves")
 }
 
 export class LeavierLeafBlock {
@@ -85,7 +85,7 @@ export class LeavierLeafBlock {
           direction.block.setPermutation(
             BlockPermutation.resolve(config.leavierLeafType, {
               "minecraft:block_face": direction.face,
-              "[NAMESPACE]:feature": false,
+              "sb_ab:feature": false,
             })
           );
           return; // Only place one leavier leaf per parent leaf block

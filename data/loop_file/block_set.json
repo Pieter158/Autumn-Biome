@@ -16,12 +16,12 @@
           "slab": true,
           "slab_sound": "dig.stone",
           "stairs": true,
-          "crafting_id": "[NAMESPACE]",
+          "crafting_id": "sb_ab",
           "destroy_speed_component": "tag:injector:stone_default",
           "loot_table": "stone",
           "material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:andesite_bricks",
+              "texture": "sb_ab:andesite_bricks",
               "render_method": "opaque"
             }
           }
@@ -32,14 +32,14 @@
           "include": [{ "block": true }],
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}": { "sound": "${sound}" }
+            "sb_ab:${id}": { "sound": "${sound}" }
           }
         },
         {
           "include": [{ "wall": true }],
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_wall": { "sound": "${sound}" }
+            "sb_ab:${id}_wall": { "sound": "${sound}" }
           }
         },
         {
@@ -50,7 +50,7 @@
           ],
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_stairs": { "sound": "${sound}" }
+            "sb_ab:${id}_stairs": { "sound": "${sound}" }
           }
         },
         {
@@ -61,7 +61,7 @@
           ],
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_slab": { "sound": "${sound}" }
+            "sb_ab:${id}_slab": { "sound": "${sound}" }
           }
         },
         {
@@ -72,8 +72,8 @@
           ],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_stairs.name": "${lang} Stairs",
-            "item.[NAMESPACE]:${id}_stairs": "${lang} Stairs"
+            "tile.sb_ab:${id}_stairs.name": "${lang} Stairs",
+            "item.sb_ab:${id}_stairs": "${lang} Stairs"
           }
         },
         {
@@ -84,30 +84,30 @@
           ],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_slab.name": "${lang} Slab",
-            "item.[NAMESPACE]:${id}_slab": "${lang} Slab"
+            "tile.sb_ab:${id}_slab.name": "${lang} Slab",
+            "item.sb_ab:${id}_slab": "${lang} Slab"
           }
         },
         {
           "include": [{ "block": true }],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}.name": "${lang}",
-            "item.[NAMESPACE]:${id}": "${lang}"
+            "tile.sb_ab:${id}.name": "${lang}",
+            "item.sb_ab:${id}": "${lang}"
           }
         },
         {
           "include": [{ "wall": true }],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_wall.name": "${lang} Wall",
-            "item.[NAMESPACE]:${id}_wall": "${lang} Wall"
+            "tile.sb_ab:${id}_wall.name": "${lang} Wall",
+            "item.sb_ab:${id}_wall": "${lang} Wall"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}": {
+            "sb_ab:${id}": {
               "textures": "textures/sb/ob/blocks/block_set/${id}"
             }
           }

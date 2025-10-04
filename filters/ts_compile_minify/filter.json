@@ -3,7 +3,7 @@
     {
       "runWith": "nodejs",
       "script": "./index.js",
-      "name": "[NAMESPACE]:ts_transpiler_minify"
+      "name": "sb_ab:ts_transpiler_minify"
     }
   ]
 }

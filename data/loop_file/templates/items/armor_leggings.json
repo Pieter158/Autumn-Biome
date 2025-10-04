@@ -2,14 +2,14 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_leggings",
+      "identifier": "sb_ab:${id}_leggings",
       "menu_category": {
         "category": "equipment",
         "group": "minecraft:itemGroup.name.leggings"
       }
     },
     "components": {
-      "minecraft:icon": "[NAMESPACE]:${id}_leggings",
+      "minecraft:icon": "sb_ab:${id}_leggings",
       "minecraft:wearable": {
         "slot": "slot.armor.legs",
         "protection": "${protection.leggings}"

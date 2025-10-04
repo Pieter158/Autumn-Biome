@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_log",
+      "identifier": "sb_ab:${id}_log",
       "menu_category": {
         "category": "nature",
         "group": "minecraft:itemGroup.name.log"
@@ -10,7 +10,7 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:${id}_log",
+        "block": "sb_ab:${id}_log",
         "use_on": [],
         "replace_block_item": true
       },

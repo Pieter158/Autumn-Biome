@@ -66,7 +66,7 @@ Use the registry pattern for all behaviors:
 // In config files
 BlockBehavior.registerSubclass("transform", TransformBlock);
 BlockBehavior.register({
-  id: "[NAMESPACE]:custom_block",
+  id: "sb_ab:custom_block",
   transform: {
     /* config */
   },
@@ -90,7 +90,7 @@ BlockBehavior.register({
 
 ### Script Structure Rules
 
-- **Namespace**: All identifiers use `[NAMESPACE]` prefix (defined in `config/_config.ts`)
+- **Namespace**: All identifiers use `sb_ab` prefix (defined in `config/_config.ts`)
 - **Modules**: Extend `ScriptingModule`, implement `onInitialize()`
 - **Imports**: Use relative paths, avoid circular dependencies
 
@@ -106,12 +106,12 @@ BlockBehavior.register({
 ### Naming Conventions
 
 - TypeScript: `camelCase` for variables, `PascalCase` for classes
-- JSON IDs: `snake_case` with `[NAMESPACE]:` namespace prefix
+- JSON IDs: `snake_case` with `sb_ab:` namespace prefix
 - Files: Match class names, use descriptive paths
 
 ### State Management
 
-- Block states: Use `[NAMESPACE]:` prefixed custom states
+- Block states: Use `sb_ab:` prefixed custom states
 - Effect intervals: Always specify for performance-critical effects
 - Module initialization: Register all behaviors in config files, not classes
 

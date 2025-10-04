@@ -14,19 +14,19 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_hole_log": { "sound": "${sound}" }
+            "sb_ab:${id}_hole_log": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_hole_log.name": "${lang} Hole Log"
+            "tile.sb_ab:${id}_hole_log.name": "${lang} Hole Log"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_hole_log": {
+            "sb_ab:${id}_hole_log": {
               "textures": "textures/sb/ob/blocks/log/hole_log/${id}_hole_log.png"
             }
           }

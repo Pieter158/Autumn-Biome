@@ -1,14 +1,14 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].eat": {
+    "controller.animation.sb_ab.eat": {
       "initial_state": "default",
       "states": {
         "default": {
           "blend_transition": 0.5,
           "transitions": [
             {
-              "eat": "q.property('[NAMESPACE]:is_eating')"
+              "eat": "q.property('sb_ab:is_eating')"
             }
           ]
         },
@@ -17,7 +17,7 @@
           "blend_transition": 0.5,
           "transitions": [
             {
-              "default": "!q.property('[NAMESPACE]:is_eating')"
+              "default": "!q.property('sb_ab:is_eating')"
             }
           ]
         }

@@ -1,10 +1,10 @@
 //@ts-nocheck
 ItemBehavior.register({
-  id: "[NAMESPACE]:${id}_sword",
+  id: "sb_ab:${id}_sword",
   durability: {},
 });
 ItemBehavior.register({
-  id: "[NAMESPACE]:${id}_axe",
+  id: "sb_ab:${id}_axe",
   durability: {},
   events: {
     onUseOnBlockBefore: (event) => {
@@ -15,11 +15,11 @@ ItemBehavior.register({
   },
 });
 ItemBehavior.register({
-  id: "[NAMESPACE]:${id}_pickaxe",
+  id: "sb_ab:${id}_pickaxe",
   durability: {},
 });
 ItemBehavior.register({
-  id: "[NAMESPACE]:${id}_shovel",
+  id: "sb_ab:${id}_shovel",
   durability: {},
   events: {
     onUseOnBlockBefore: (event) => {
@@ -33,7 +33,7 @@ ItemBehavior.register({
   },
 });
 ItemBehavior.register({
-  id: "[NAMESPACE]:${id}_hoe",
+  id: "sb_ab:${id}_hoe",
   durability: {},
   events: {
     onUseOnBlockBefore: (event) => {

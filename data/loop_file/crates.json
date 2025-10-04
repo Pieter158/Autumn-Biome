@@ -13,19 +13,19 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_crate": { "sound": "${sound}" }
+            "sb_ab:${id}_crate": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_crate.name": "${lang} Crate"
+            "tile.sb_ab:${id}_crate.name": "${lang} Crate"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_crate": {
+            "sb_ab:${id}_crate": {
               "textures": "textures/sb/ob/blocks/crate/crate_${id}.png"
             }
           }

@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].grid_snap": {
+    "controller.animation.sb_ab.grid_snap": {
       "initial_state": "none",
       "states": {
         "none": {

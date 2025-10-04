@@ -94,10 +94,9 @@ export function plantGrowth(
           }
         }
 
-        // Check for custom crop growth state ([NAMESPACE]:grow_state)
-        const customGrowthState = block.permutation.getState(
-          "[NAMESPACE]:grow_state"
-        );
+        // Check for custom crop growth state (sb_ab:grow_state)
+        const customGrowthState =
+          block.permutation.getState("sb_ab:grow_state");
         if (customGrowthState !== undefined) {
           const currentGrowth = customGrowthState as number;
           // For custom crops, we need to determine max growth differently
@@ -112,10 +111,7 @@ export function plantGrowth(
 
           if (currentGrowth < maxGrowth) {
             block.setPermutation(
-              block.permutation.withState(
-                "[NAMESPACE]:grow_state",
-                currentGrowth + 1
-              )
+              block.permutation.withState("sb_ab:grow_state", currentGrowth + 1)
             );
             block.dimension.spawnParticle(
               "minecraft:crop_growth_emitter",

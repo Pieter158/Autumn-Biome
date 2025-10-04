@@ -30,25 +30,25 @@
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "item.[NAMESPACE]:${id}_helmet": "${lang} Helmet",
-            "item.[NAMESPACE]:${id}_chestplate": "${lang} Chestplate",
-            "item.[NAMESPACE]:${id}_leggings": "${lang} Leggings",
-            "item.[NAMESPACE]:${id}_boots": "${lang} Boots"
+            "item.sb_ab:${id}_helmet": "${lang} Helmet",
+            "item.sb_ab:${id}_chestplate": "${lang} Chestplate",
+            "item.sb_ab:${id}_leggings": "${lang} Leggings",
+            "item.sb_ab:${id}_boots": "${lang} Boots"
           }
         },
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_helmet": {
+            "sb_ab:${id}_helmet": {
               "textures": "textures/sb/ob/items/armor/${id}/${id}_helmet.png"
             },
-            "[NAMESPACE]:${id}_chestplate": {
+            "sb_ab:${id}_chestplate": {
               "textures": "textures/sb/ob/items/armor/${id}/${id}_chestplate.png"
             },
-            "[NAMESPACE]:${id}_leggings": {
+            "sb_ab:${id}_leggings": {
               "textures": "textures/sb/ob/items/armor/${id}/${id}_leggings.png"
             },
-            "[NAMESPACE]:${id}_boots": {
+            "sb_ab:${id}_boots": {
               "textures": "textures/sb/ob/items/armor/${id}/${id}_boots.png"
             }
           }

@@ -3,7 +3,7 @@ import { BlockBehavior } from "../../modules/blockModule";
 export function registerSaplingBlocks() {
   // Pine Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:pine_sapling",
+    id: "sb_ab:pine_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -12,32 +12,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/pine_tree.1",
+          name: "sb_ab:tree/pine_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/pine_tree.2",
+          name: "sb_ab:tree/pine_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/pine_tree.3",
+          name: "sb_ab:tree/pine_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/pine_tree.4",
+          name: "sb_ab:tree/pine_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/pine_tree.5",
+          name: "sb_ab:tree/pine_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/pine_tree.6",
+          name: "sb_ab:tree/pine_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -47,7 +47,7 @@ export function registerSaplingBlocks() {
 
   // Frozen Pine Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:frozen_pine_sapling",
+    id: "sb_ab:frozen_pine_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -56,32 +56,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.1",
+          name: "sb_ab:tree/frozen_pine_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.2",
+          name: "sb_ab:tree/frozen_pine_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.3",
+          name: "sb_ab:tree/frozen_pine_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.4",
+          name: "sb_ab:tree/frozen_pine_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.5",
+          name: "sb_ab:tree/frozen_pine_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/frozen_pine_tree.6",
+          name: "sb_ab:tree/frozen_pine_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -91,7 +91,7 @@ export function registerSaplingBlocks() {
 
   // Yellow Birch Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:yellow_birch_sapling",
+    id: "sb_ab:yellow_birch_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -100,32 +100,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.1",
+          name: "sb_ab:tree/yellow_birch_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.2",
+          name: "sb_ab:tree/yellow_birch_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.3",
+          name: "sb_ab:tree/yellow_birch_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.4",
+          name: "sb_ab:tree/yellow_birch_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.5",
+          name: "sb_ab:tree/yellow_birch_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/yellow_birch_tree.6",
+          name: "sb_ab:tree/yellow_birch_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -135,7 +135,7 @@ export function registerSaplingBlocks() {
 
   // Autumn Oak Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:autumn_oak_sapling",
+    id: "sb_ab:autumn_oak_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -144,32 +144,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.1",
+          name: "sb_ab:tree/autumn_oak_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.2",
+          name: "sb_ab:tree/autumn_oak_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.3",
+          name: "sb_ab:tree/autumn_oak_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.4",
+          name: "sb_ab:tree/autumn_oak_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.5",
+          name: "sb_ab:tree/autumn_oak_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/autumn_oak_tree.6",
+          name: "sb_ab:tree/autumn_oak_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -179,7 +179,7 @@ export function registerSaplingBlocks() {
 
   // Maple Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:maple_sapling",
+    id: "sb_ab:maple_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -188,32 +188,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/maple_tree.1",
+          name: "sb_ab:tree/maple_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/maple_tree.2",
+          name: "sb_ab:tree/maple_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/maple_tree.3",
+          name: "sb_ab:tree/maple_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/maple_tree.4",
+          name: "sb_ab:tree/maple_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/maple_tree.5",
+          name: "sb_ab:tree/maple_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/maple_tree.6",
+          name: "sb_ab:tree/maple_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -223,7 +223,7 @@ export function registerSaplingBlocks() {
 
   // Willow Sapling (larger tree)
   BlockBehavior.register({
-    id: "[NAMESPACE]:willow_sapling",
+    id: "sb_ab:willow_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.03,
@@ -232,32 +232,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/willow_tree.1",
+          name: "sb_ab:tree/willow_tree.1",
           centerOffset: { x: 3, y: 0, z: 4 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/willow_tree.2",
+          name: "sb_ab:tree/willow_tree.2",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/willow_tree.3",
+          name: "sb_ab:tree/willow_tree.3",
           centerOffset: { x: 4, y: 0, z: 4 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/willow_tree.4",
+          name: "sb_ab:tree/willow_tree.4",
           centerOffset: { x: 4, y: 0, z: 4 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/willow_tree.5",
+          name: "sb_ab:tree/willow_tree.5",
           centerOffset: { x: 3, y: 0, z: 4 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/willow_tree.6",
+          name: "sb_ab:tree/willow_tree.6",
           centerOffset: { x: 4, y: 0, z: 5 },
           size: "2x2",
         },
@@ -267,7 +267,7 @@ export function registerSaplingBlocks() {
 
   // Baobab Sapling (very large tree)
   BlockBehavior.register({
-    id: "[NAMESPACE]:baobab_sapling",
+    id: "sb_ab:baobab_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.02,
@@ -276,32 +276,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/baobab_tree.1",
+          name: "sb_ab:tree/baobab_tree.1",
           centerOffset: { x: 5, y: 0, z: 5 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/baobab_tree.2",
+          name: "sb_ab:tree/baobab_tree.2",
           centerOffset: { x: 4, y: 0, z: 5 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/baobab_tree.3",
+          name: "sb_ab:tree/baobab_tree.3",
           centerOffset: { x: 4, y: 0, z: 6 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/baobab_tree.4",
+          name: "sb_ab:tree/baobab_tree.4",
           centerOffset: { x: 5, y: 0, z: 6 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/baobab_tree.5",
+          name: "sb_ab:tree/baobab_tree.5",
           centerOffset: { x: 4, y: 0, z: 6 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/baobab_tree.6",
+          name: "sb_ab:tree/baobab_tree.6",
           centerOffset: { x: 5, y: 0, z: 5 },
           size: "2x2",
         },
@@ -311,7 +311,7 @@ export function registerSaplingBlocks() {
 
   // Redwood Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:redwood_sapling",
+    id: "sb_ab:redwood_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.015,
@@ -320,62 +320,62 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/redwood_tree.1",
+          name: "sb_ab:tree/redwood_tree.1",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_tree.2",
+          name: "sb_ab:tree/redwood_tree.2",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_tree.3",
+          name: "sb_ab:tree/redwood_tree.3",
           centerOffset: { x: 4, y: 0, z: 4 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_tree.4",
+          name: "sb_ab:tree/redwood_tree.4",
           centerOffset: { x: 4, y: 0, z: 4 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_tree.5",
+          name: "sb_ab:tree/redwood_tree.5",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_tree.6",
+          name: "sb_ab:tree/redwood_tree.6",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "2x2",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.1",
+          name: "sb_ab:tree/redwood_pine_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.2",
+          name: "sb_ab:tree/redwood_pine_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.3",
+          name: "sb_ab:tree/redwood_pine_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.4",
+          name: "sb_ab:tree/redwood_pine_tree.4",
           centerOffset: { x: 3, y: 0, z: 3 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.5",
+          name: "sb_ab:tree/redwood_pine_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/redwood_pine_tree.6",
+          name: "sb_ab:tree/redwood_pine_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -385,7 +385,7 @@ export function registerSaplingBlocks() {
 
   // Palm Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:palm_sapling",
+    id: "sb_ab:palm_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -394,32 +394,32 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/palm_tree.1",
+          name: "sb_ab:tree/palm_tree.1",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/palm_tree.2",
+          name: "sb_ab:tree/palm_tree.2",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/palm_tree.3",
+          name: "sb_ab:tree/palm_tree.3",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/palm_tree.4",
+          name: "sb_ab:tree/palm_tree.4",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/palm_tree.5",
+          name: "sb_ab:tree/palm_tree.5",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/palm_tree.6",
+          name: "sb_ab:tree/palm_tree.6",
           centerOffset: { x: 2, y: 0, z: 2 },
           size: "1x1",
         },
@@ -429,7 +429,7 @@ export function registerSaplingBlocks() {
 
   // Rain Forest Sapling
   BlockBehavior.register({
-    id: "[NAMESPACE]:rain_forest_sapling",
+    id: "sb_ab:rain_forest_sapling",
     crop: {
       states: 4,
       growthRateMultiplier: 0.035,
@@ -438,27 +438,27 @@ export function registerSaplingBlocks() {
     sapling: {
       structures: [
         {
-          name: "[NAMESPACE]:tree/rain_forest_tree.1",
+          name: "sb_ab:tree/rain_forest_tree.1",
           centerOffset: { x: 3, y: 0, z: 6 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/rain_forest_tree.2",
+          name: "sb_ab:tree/rain_forest_tree.2",
           centerOffset: { x: 3, y: 0, z: 5 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/rain_forest_tree.3",
+          name: "sb_ab:tree/rain_forest_tree.3",
           centerOffset: { x: 4, y: 0, z: 3 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/rain_forest_tree.4",
+          name: "sb_ab:tree/rain_forest_tree.4",
           centerOffset: { x: 5, y: 0, z: 3 },
           size: "1x1",
         },
         {
-          name: "[NAMESPACE]:tree/rain_forest_tree.5",
+          name: "sb_ab:tree/rain_forest_tree.5",
           centerOffset: { x: 3, y: 0, z: 6 },
           size: "1x1",
         },

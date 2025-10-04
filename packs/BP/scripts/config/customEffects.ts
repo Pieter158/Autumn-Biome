@@ -93,12 +93,12 @@ export const freezeEffect: EffectOptions = {
   ],
   visualEffects: {
     onStart: {
-      sounds: ["[NAMESPACE]:freeze.hit"],
+      sounds: ["sb_ab:freeze.hit"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:freeze.hit",
+          id: "sb_ab:freeze.hit",
           interval: 2,
         },
       ],
@@ -112,12 +112,12 @@ export const fireEffect: EffectOptions = {
   duration: 5,
   visualEffects: {
     onStart: {
-      sounds: ["[NAMESPACE]:fire.hit"],
+      sounds: ["sb_ab:fire.hit"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:fire.hit",
+          id: "sb_ab:fire.hit",
           interval: 2,
         },
       ],
@@ -141,7 +141,7 @@ export const pullEntitiesEffect: EffectOptions = {
       ],
       sounds: [
         {
-          id: "[NAMESPACE]:magnetism",
+          id: "sb_ab:magnetism",
           interval: 10,
         },
       ],
@@ -163,13 +163,13 @@ export const plantGrowthEffect: EffectOptions = {
   duration: 30,
   visualEffects: {
     onStart: {
-      particles: ["[NAMESPACE]:plant_growth_start"],
-      sounds: ["[NAMESPACE]:plant_growth.start"],
+      particles: ["sb_ab:plant_growth_start"],
+      sounds: ["sb_ab:plant_growth.start"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:plant_growth_interval",
+          id: "sb_ab:plant_growth_interval",
           interval: 3,
         },
       ],
@@ -192,13 +192,13 @@ export const rapidPlantGrowthEffect: EffectOptions = {
   duration: 15,
   visualEffects: {
     onStart: {
-      particles: ["[NAMESPACE]:rapid_plant_growth_start"],
-      sounds: ["[NAMESPACE]:rapid_plant_growth.start"],
+      particles: ["sb_ab:rapid_plant_growth_start"],
+      sounds: ["sb_ab:rapid_plant_growth.start"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:rapid_plant_growth_interval",
+          id: "sb_ab:rapid_plant_growth_interval",
           interval: 1,
         },
       ],
@@ -219,13 +219,13 @@ export const freezeEntityOnHitEffect: EffectOptions = {
   duration: 10,
   visualEffects: {
     onStart: {
-      particles: ["[NAMESPACE]:freeze_ability_start"],
-      sounds: ["[NAMESPACE]:freeze_ability.start"],
+      particles: ["sb_ab:freeze_ability_start"],
+      sounds: ["sb_ab:freeze_ability.start"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:freeze_ability_interval",
+          id: "sb_ab:freeze_ability_interval",
           interval: 1,
         },
       ],
@@ -246,13 +246,13 @@ export const fireEntityOnHitEffect: EffectOptions = {
   duration: 10,
   visualEffects: {
     onStart: {
-      particles: ["[NAMESPACE]:fire_ability_start"],
-      sounds: ["[NAMESPACE]:fire_ability.start"],
+      particles: ["sb_ab:fire_ability_start"],
+      sounds: ["sb_ab:fire_ability.start"],
     },
     onInterval: {
       particles: [
         {
-          id: "[NAMESPACE]:fire_ability_interval",
+          id: "sb_ab:fire_ability_interval",
           interval: 1,
         },
       ],

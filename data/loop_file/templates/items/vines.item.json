@@ -2,19 +2,19 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_vines",
+      "identifier": "sb_ab:${id}_vines",
       "menu_category": {
         "category": "nature",
-        "group": "[NAMESPACE]:itemGroup.name.hanging_plant"
+        "group": "sb_ab:itemGroup.name.hanging_plant"
       }
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:${id}_vines",
+        "block": "sb_ab:${id}_vines",
         "use_on": [],
         "replace_block_item": true
       },
-      "minecraft:icon": "[NAMESPACE]:${id}_vines"
+      "minecraft:icon": "sb_ab:${id}_vines"
     }
   }
 }

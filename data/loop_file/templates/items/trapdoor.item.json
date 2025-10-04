@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_trapdoor",
+      "identifier": "sb_ab:${id}_trapdoor",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.trapdoor"
@@ -10,7 +10,7 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:${id}_trapdoor",
+        "block": "sb_ab:${id}_trapdoor",
         "use_on": [],
         "replace_block_item": true
       },

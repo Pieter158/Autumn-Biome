@@ -1,26 +1,26 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].hunger.particle": {
+    "controller.animation.sb_ab.hunger.particle": {
       "initial_state": "default",
       "states": {
         "default": {
           "transitions": [
             {
-              "hunger_1": "q.property('[NAMESPACE]:hunger_state') == 1"
+              "hunger_1": "q.property('sb_ab:hunger_state') == 1"
             },
             {
-              "hunger_2": "q.property('[NAMESPACE]:hunger_state') == 2"
+              "hunger_2": "q.property('sb_ab:hunger_state') == 2"
             }
           ]
         },
         "hunger_1": {
           "transitions": [
             {
-              "default": "q.property('[NAMESPACE]:hunger_state') == 0"
+              "default": "q.property('sb_ab:hunger_state') == 0"
             },
             {
-              "hunger_2": "q.property('[NAMESPACE]:hunger_state') == 2"
+              "hunger_2": "q.property('sb_ab:hunger_state') == 2"
             }
           ],
           "particle_effects": [
@@ -33,10 +33,10 @@
         "hunger_2": {
           "transitions": [
             {
-              "default": "q.property('[NAMESPACE]:hunger_state') == 0"
+              "default": "q.property('sb_ab:hunger_state') == 0"
             },
             {
-              "hunger_1": "q.property('[NAMESPACE]:hunger_state') == 1"
+              "hunger_1": "q.property('sb_ab:hunger_state') == 1"
             }
           ],
           "particle_effects": [

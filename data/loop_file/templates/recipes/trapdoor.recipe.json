@@ -2,17 +2,17 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_trapdoor"
+      "identifier": "sb_ab:${id}_trapdoor"
     },
     "tags": ["crafting_table"],
     "pattern": ["***", "***"],
     "key": {
       "*": {
-        "item": "[NAMESPACE]:${recipe_id}_planks"
+        "item": "sb_ab:${recipe_id}_planks"
       }
     },
     "result": {
-      "item": "[NAMESPACE]:${id}_trapdoor",
+      "item": "sb_ab:${id}_trapdoor",
       "count": 2
     }
   }

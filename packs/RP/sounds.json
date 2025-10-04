@@ -1,7 +1,7 @@
 {
   "entity_sounds": {
     "entities": {
-      "[NAMESPACE]:bear": {
+      "sb_ab:bear": {
         "events": {
           "ambient": "mob.polarbear.idle",
           "ambient.baby": "mob.polarbear_baby.idle",

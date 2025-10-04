@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_planks",
+      "identifier": "sb_ab:${id}_planks",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.planks"
@@ -13,7 +13,7 @@
         "tags": ["minecraft:planks"]
       },
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:${id}_planks",
+        "block": "sb_ab:${id}_planks",
         "use_on": [],
         "replace_block_item": true
       },

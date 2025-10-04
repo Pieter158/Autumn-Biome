@@ -2,7 +2,7 @@
   "resource_pack_name": "pack.name",
   "texture_name": "atlas.items",
   "texture_data": {
-    "[NAMESPACE]:item": {
+    "sb_ab:item": {
       "textures": "textures/sb/ob/items/animals/spawn_eggs/item.png"
     }
   }

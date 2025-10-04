@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].lay_down": {
+    "controller.animation.sb_ab.lay_down": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -23,7 +23,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].sit": {
+    "controller.animation.sb_ab.sit": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -45,7 +45,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].sit.fast": {
+    "controller.animation.sb_ab.sit.fast": {
       "initial_state": "idle",
       "states": {
         "idle": {

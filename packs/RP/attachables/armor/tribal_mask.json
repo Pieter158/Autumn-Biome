@@ -2,7 +2,7 @@
   "format_version": "1.10.0",
   "minecraft:attachable": {
     "description": {
-      "identifier": "[NAMESPACE]:tribal_mask",
+      "identifier": "sb_ab:tribal_mask",
       "materials": {
         "default": "armor",
         "enchanted": "armor_enchanted"
@@ -12,12 +12,12 @@
         "enchanted": "textures/misc/enchanted_actor_glint2"
       },
       "geometry": {
-        "default": "geometry.[NAMESPACE].tribal_mask"
+        "default": "geometry.sb_ab.tribal_mask"
       },
       "scripts": {
         "parent_setup": "v.chest_layer_visible = 0.0;"
       },
-      "render_controllers": ["controller.render.[NAMESPACE].custom_armor"]
+      "render_controllers": ["controller.render.sb_ab.custom_armor"]
     }
   }
 }

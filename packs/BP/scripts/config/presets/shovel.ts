@@ -1,7 +1,7 @@
 import { ItemBehavior } from "../../modules/itemModule";
 
 export function registerShovelItems() {
-  const shovels = ["[NAMESPACE]:deepshard_shovel"];
+  const shovels = ["sb_ab:deepshard_shovel"];
 
   shovels.forEach((shovel) => {
     ItemBehavior.register({

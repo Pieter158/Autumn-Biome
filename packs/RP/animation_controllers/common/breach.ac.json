@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].breach": {
+    "controller.animation.sb_ab.breach": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "breach": "query.property('[NAMESPACE]:is_breaching') == 1"
+              "breach": "query.property('sb_ab:is_breaching') == 1"
             }
           ],
           "blend_transition": 1.0
@@ -16,7 +16,7 @@
           "animations": ["breach"],
           "transitions": [
             {
-              "idle": "query.property('[NAMESPACE]:is_breaching') == 0 && q.all_animations_finished"
+              "idle": "query.property('sb_ab:is_breaching') == 0 && q.all_animations_finished"
             }
           ],
           "blend_transition": 3.0

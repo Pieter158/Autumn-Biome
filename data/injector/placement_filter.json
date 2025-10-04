@@ -13,7 +13,7 @@
             "minecraft:mycelium",
             "minecraft:mud",
             "minecraft:packed_mud",
-            "[NAMESPACE]:silt"
+            "sb_ab:silt"
           ]
         }
       ]
@@ -90,7 +90,7 @@
             "minecraft:cherry_planks",
             "minecraft:mangrove_planks",
             "minecraft:tuff_bricks",
-            "[NAMESPACE]:deepshard_debris"
+            "sb_ab:deepshard_debris"
           ]
         }
       ]
@@ -138,7 +138,7 @@
         "minecraft:cherry_planks",
         "minecraft:mangrove_planks",
         "minecraft:tuff_bricks",
-        "[NAMESPACE]:deepshard_debris"
+        "sb_ab:deepshard_debris"
       ]
     }
   ]

@@ -2,13 +2,13 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_slab",
+      "identifier": "sb_ab:${id}_slab",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.slab"
       },
       "states": {
-        "[NAMESPACE]:combined": [false, true]
+        "sb_ab:combined": [false, true]
       },
       "traits": {
         "minecraft:placement_position": {
@@ -18,7 +18,7 @@
     },
     "components": {
       "${destroy_speed_component}": {},
-      "[NAMESPACE]:transform_block": {},
+      "sb_ab:transform_block": {},
 
       "minecraft:collision_box": {
         "size": [16.0, 8.0, 16.0]
@@ -27,14 +27,14 @@
         "size": [16.0, 8.0, 16.0]
       },
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].slab",
+        "identifier": "geometry.sb_ab.slab",
         "bone_visibility": {
           "top": false,
           "bottom": true
         }
       },
       "minecraft:item_visual": {
-        "geometry": "geometry.[NAMESPACE].slab.item_visual",
+        "geometry": "geometry.sb_ab.slab.item_visual",
         "material_instances": "${material_instances}"
       },
       "minecraft:destructible_by_explosion": {
@@ -58,7 +58,7 @@
         "condition": "query.block_state('minecraft:vertical_half') == 'bottom'",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].slab",
+            "identifier": "geometry.sb_ab.slab",
             "bone_visibility": {
               "top": false,
               "bottom": true
@@ -78,7 +78,7 @@
         "condition": "query.block_state('minecraft:vertical_half') == 'top'",
         "components": {
           "minecraft:geometry": {
-            "identifier": "geometry.[NAMESPACE].slab",
+            "identifier": "geometry.sb_ab.slab",
             "bone_visibility": {
               "top": true,
               "bottom": false
@@ -95,7 +95,7 @@
         }
       },
       {
-        "condition": "query.block_state('[NAMESPACE]:combined') == 1",
+        "condition": "query.block_state('sb_ab:combined') == 1",
         "components": {
           "minecraft:geometry": "minecraft:geometry.full_block",
           "minecraft:collision_box": true,

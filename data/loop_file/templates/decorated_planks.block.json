@@ -2,7 +2,7 @@
   "format_version": "1.21.60",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_planks",
+      "identifier": "sb_ab:${id}_planks",
       "menu_category": {
         "category": "construction"
       }
@@ -39,7 +39,7 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_planks",
+          "texture": "sb_ab:${id}_planks",
           "render_method": "opaque"
         }
       },

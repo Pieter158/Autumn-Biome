@@ -2,18 +2,18 @@
   "format_version": "1.21.40",
   "minecraft:single_block_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:willow_hole_feature"
+      "identifier": "sb_ab:willow_hole_feature"
     },
-    "places_block": "[NAMESPACE]:willow_hole_log",
+    "places_block": "sb_ab:willow_hole_log",
     "enforce_placement_rules": false,
-    "may_replace": ["[NAMESPACE]:willow_log"],
+    "may_replace": ["sb_ab:willow_log"],
     "enforce_survivability_rules": false,
     "randomize_rotation": true,
     "may_not_attach_to": {
       "all": ["minecraft:leaves"]
     },
     "may_attach_to": {
-      "bottom": ["[NAMESPACE]:willow_log"]
+      "bottom": ["sb_ab:willow_log"]
     }
   }
 }

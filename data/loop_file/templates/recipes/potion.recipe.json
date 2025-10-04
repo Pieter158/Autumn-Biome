@@ -2,11 +2,11 @@
   "format_version": "1.20.10",
   "minecraft:recipe_brewing_mix": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_potion_brewing"
+      "identifier": "sb_ab:${id}_potion_brewing"
     },
     "tags": ["brewing_stand"],
-    "input": "[NAMESPACE]:maple_syrup_potion",
+    "input": "sb_ab:maple_syrup_potion",
     "reagent": "${recipe_id}",
-    "output": "[NAMESPACE]:${id}_potion"
+    "output": "sb_ab:${id}_potion"
   }
 }

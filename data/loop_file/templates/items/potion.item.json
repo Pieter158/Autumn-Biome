@@ -2,14 +2,14 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_potion",
+      "identifier": "sb_ab:${id}_potion",
       "menu_category": {
         "category": "equipment",
         "group": "minecraft:itemGroup.name.potion"
       }
     },
     "components": {
-      "minecraft:icon": "[NAMESPACE]:${id}_potion",
+      "minecraft:icon": "sb_ab:${id}_potion",
       "minecraft:food": {
         "can_always_eat": true,
         "nutrition": 0,

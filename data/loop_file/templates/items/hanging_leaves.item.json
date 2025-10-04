@@ -2,18 +2,18 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_hanging_leaves",
+      "identifier": "sb_ab:${id}_hanging_leaves",
       "menu_category": {
         "category": "nature"
       }
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:${id}_hanging_leaves",
+        "block": "sb_ab:${id}_hanging_leaves",
         "use_on": [],
         "replace_block_item": true
       },
-      "minecraft:icon": "[NAMESPACE]:${id}_hanging_leaves"
+      "minecraft:icon": "sb_ab:${id}_hanging_leaves"
     }
   }
 }

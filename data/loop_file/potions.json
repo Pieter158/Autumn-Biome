@@ -5,7 +5,7 @@
         {
           "id": "double_jump",
           "lang": "Potion of Double Jump",
-          "recipe_id": "[NAMESPACE]:flamingo_feather",
+          "recipe_id": "sb_ab:flamingo_feather",
           "duration_text": "§7Double Jump (1:00)"
         }
       ],
@@ -18,7 +18,7 @@
           ],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "item.[NAMESPACE]:${id}_potion": "Potion of ${lang} ~LINEBREAK~${duration_text}"
+            "item.sb_ab:${id}_potion": "Potion of ${lang} ~LINEBREAK~${duration_text}"
           }
         },
         {
@@ -29,13 +29,13 @@
           ],
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "item.[NAMESPACE]:${id}_potion": "${lang}"
+            "item.sb_ab:${id}_potion": "${lang}"
           }
         },
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_potion": {
+            "sb_ab:${id}_potion": {
               "textures": "textures/sb/ob/items/potions/${id}_potion.png"
             }
           }

@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_log",
+      "identifier": "sb_ab:${id}_log",
       "menu_category": {
         "category": "construction"
       },
@@ -33,19 +33,19 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_log_side",
+          "texture": "sb_ab:${id}_log_side",
           "render_method": "opaque",
           "face_dimming": true,
           "ambient_occlusion": true
         },
         "up": {
-          "texture": "[NAMESPACE]:${id}_log_top",
+          "texture": "sb_ab:${id}_log_top",
           "render_method": "opaque",
           "face_dimming": true,
           "ambient_occlusion": true
         },
         "down": {
-          "texture": "[NAMESPACE]:${id}_log_top",
+          "texture": "sb_ab:${id}_log_top",
           "render_method": "opaque",
           "face_dimming": true,
           "ambient_occlusion": true

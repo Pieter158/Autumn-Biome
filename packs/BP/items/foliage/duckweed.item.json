@@ -2,7 +2,7 @@
   "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:duckweed",
+      "identifier": "sb_ab:duckweed",
       "menu_category": {
         "category": "nature",
         "group": "itemGroup.name.grass"
@@ -10,11 +10,11 @@
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:duckweed",
+        "block": "sb_ab:duckweed",
         "use_on": ["water"],
         "replace_block_item": true
       },
-      "minecraft:icon": "[NAMESPACE]:duckweed",
+      "minecraft:icon": "sb_ab:duckweed",
       "minecraft:liquid_clipped": true
     }
   }

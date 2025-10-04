@@ -1,5 +1,5 @@
 {
-  "namespace": "[NAMESPACE]",
+  "namespace": "sb_ab",
   "features": [
     {
       "type": "biome_patch",

@@ -2,13 +2,13 @@
   "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:magnet",
+      "identifier": "sb_ab:magnet",
       "menu_category": {
         "category": "equipment"
       }
     },
     "components": {
-      "minecraft:icon": "[NAMESPACE]:magnet",
+      "minecraft:icon": "sb_ab:magnet",
       "minecraft:durability": {
         "max_durability": 250
       },

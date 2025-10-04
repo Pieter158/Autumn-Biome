@@ -2,14 +2,14 @@
   "format_version": "1.21.100",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_shovel",
+      "identifier": "sb_ab:${id}_shovel",
       "menu_category": {
         "category": "equipment",
         "group": "minecraft:itemGroup.name.shovel"
       }
     },
     "components": {
-      "[NAMESPACE]:sway": {},
+      "sb_ab:sway": {},
       "minecraft:digger": {
         "use_efficiency": true,
         "destroy_speeds": [
@@ -36,7 +36,7 @@
         "value": "${shovel.enchantable_value}",
         "slot": "shovel"
       },
-      "minecraft:icon": "[NAMESPACE]:${id}_shovel",
+      "minecraft:icon": "sb_ab:${id}_shovel",
       "minecraft:repairable": {
         "repair_items": [
           {

@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].smash": {
+    "controller.animation.sb_ab.smash": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "smash": "query.property('[NAMESPACE]:attack_mode') == 'smash' && q.is_delayed_attacking"
+              "smash": "query.property('sb_ab:attack_mode') == 'smash' && q.is_delayed_attacking"
             }
           ],
           "blend_transition": 0
@@ -23,13 +23,13 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].delayed_attack": {
+    "controller.animation.sb_ab.delayed_attack": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "attack": "q.has_property('[NAMESPACE]:attack_mode') ? q.property('[NAMESPACE]:attack_mode') == 'default' && query.is_delayed_attacking : query.is_delayed_attacking"
+              "attack": "q.has_property('sb_ab:attack_mode') ? q.property('sb_ab:attack_mode') == 'default' && query.is_delayed_attacking : query.is_delayed_attacking"
             }
           ],
           "blend_transition": 0
@@ -45,7 +45,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].casting": {
+    "controller.animation.sb_ab.casting": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -67,7 +67,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].range_attack": {
+    "controller.animation.sb_ab.range_attack": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -89,7 +89,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].charged_ranged_attack": {
+    "controller.animation.sb_ab.charged_ranged_attack": {
       "initial_state": "default",
       "states": {
         "default": {
@@ -110,14 +110,14 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].aim": {
+    "controller.animation.sb_ab.aim": {
       "initial_state": "default",
       "states": {
         "default": {
           "blend_transition": 0.25,
           "transitions": [
             {
-              "aim": "q.property('[NAMESPACE]:is_aiming') == 1"
+              "aim": "q.property('sb_ab:is_aiming') == 1"
             }
           ]
         },
@@ -126,19 +126,19 @@
           "animations": ["aim"],
           "transitions": [
             {
-              "default": "q.property('[NAMESPACE]:is_aiming') == 0"
+              "default": "q.property('sb_ab:is_aiming') == 0"
             }
           ]
         }
       }
     },
-    "controller.animation.[NAMESPACE].charge_clone": {
+    "controller.animation.sb_ab.charge_clone": {
       "initial_state": "default",
       "states": {
         "default": {
           "transitions": [
             {
-              "charge_clone": "q.property('[NAMESPACE]:clone_state') == 'charging'"
+              "charge_clone": "q.property('sb_ab:clone_state') == 'charging'"
             }
           ]
         },
@@ -146,7 +146,7 @@
           "animations": ["charge_clone"],
           "transitions": [
             {
-              "default": "q.property('[NAMESPACE]:clone_state') != 'charging'"
+              "default": "q.property('sb_ab:clone_state') != 'charging'"
             }
           ]
         }

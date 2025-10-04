@@ -2,18 +2,18 @@
   "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:deepshard_crystal",
+      "identifier": "sb_ab:deepshard_crystal",
       "menu_category": {
         "category": "nature"
       }
     },
     "components": {
       "minecraft:block_placer": {
-        "block": "[NAMESPACE]:deepshard_crystal",
+        "block": "sb_ab:deepshard_crystal",
         "replace_block_item": true
       },
 
-      "minecraft:icon": "[NAMESPACE]:deepshard_crystal"
+      "minecraft:icon": "sb_ab:deepshard_crystal"
     }
   }
 }

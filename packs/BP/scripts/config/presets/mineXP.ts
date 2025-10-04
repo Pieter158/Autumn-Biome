@@ -4,11 +4,11 @@ import { BlockBehavior } from "../../modules/blockModule";
 export function registerMineXP() {
   const oreMineXP = [
     {
-      id: "[NAMESPACE]:ruby_ore",
+      id: "sb_ab:ruby_ore",
       xp: [3, 6],
     },
     {
-      id: "[NAMESPACE]:deepshard_ore",
+      id: "sb_ab:deepshard_ore",
       xp: [0, 2],
     },
   ];

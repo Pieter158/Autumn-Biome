@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].move": {
+    "controller.animation.sb_ab.move": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -156,7 +156,7 @@
       }
     },
 
-    "controller.animation.[NAMESPACE].move.2": {
+    "controller.animation.sb_ab.move.2": {
       "initial_state": "walk",
       "states": {
         "walk": {
@@ -249,7 +249,7 @@
       }
     },
 
-    "controller.animation.[NAMESPACE].swim": {
+    "controller.animation.sb_ab.swim": {
       "initial_state": "idle",
       "states": {
         "idle": {

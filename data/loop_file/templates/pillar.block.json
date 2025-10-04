@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_pillar",
+      "identifier": "sb_ab:${id}_pillar",
       "menu_category": {
         "category": "construction",
         "group": "minecraft:itemGroup.name.stoneBrick"
@@ -34,15 +34,15 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_pillar_side",
+          "texture": "sb_ab:${id}_pillar_side",
           "render_method": "opaque"
         },
         "up": {
-          "texture": "[NAMESPACE]:${id}_pillar_top",
+          "texture": "sb_ab:${id}_pillar_top",
           "render_method": "opaque"
         },
         "down": {
-          "texture": "[NAMESPACE]:${id}_pillar_top",
+          "texture": "sb_ab:${id}_pillar_top",
           "render_method": "opaque"
         }
       },

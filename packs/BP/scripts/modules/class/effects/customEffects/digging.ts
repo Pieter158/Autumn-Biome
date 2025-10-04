@@ -29,8 +29,8 @@ const shovelTypes = [
   "minecraft:golden_shovel",
   "minecraft:diamond_shovel",
   "minecraft:netherite_shovel",
-  "[NAMESPACE]:deepshard_shovel",
-  "[NAMESPACE]:deepshard_shovel",
+  "sb_ab:deepshard_shovel",
+  "sb_ab:deepshard_shovel",
 ];
 
 /**

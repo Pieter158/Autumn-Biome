@@ -2,7 +2,7 @@
   "format_version": "1.20.30",
   "minecraft:scatter_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:deepshard_crystal_scatter"
+      "identifier": "sb_ab:deepshard_crystal_scatter"
     },
     "iterations": 200,
     "scatter_chance": 100,
@@ -16,6 +16,6 @@
       "extent": [-16, 32]
     },
     "coordinate_eval_order": "zyx",
-    "places_feature": "[NAMESPACE]:deepshard_crystal_search_weight"
+    "places_feature": "sb_ab:deepshard_crystal_search_weight"
   }
 }

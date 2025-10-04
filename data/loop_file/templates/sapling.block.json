@@ -2,12 +2,12 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_sapling",
+      "identifier": "sb_ab:${id}_sapling",
       "menu_category": {
         "category": "none"
       },
       "states": {
-        "[NAMESPACE]:grow_state": [1, 2, 3, 4]
+        "sb_ab:grow_state": [1, 2, 3, 4]
       }
     },
     "components": {
@@ -19,10 +19,10 @@
       "minecraft:destructible_by_explosion": {
         "explosion_resistance": 0
       },
-      "minecraft:geometry": "geometry.[NAMESPACE].cross_small",
+      "minecraft:geometry": "geometry.sb_ab.cross_small",
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_sapling",
+          "texture": "sb_ab:${id}_sapling",
           "render_method": "alpha_test",
           "ambient_occlusion": false,
           "face_dimming": false
@@ -56,7 +56,7 @@
         "looping": false,
         "interval_range": [1, 5]
       },
-      "[NAMESPACE]:crop_grow": {},
+      "sb_ab:crop_grow": {},
       "minecraft:liquid_detection": {
         "detection_rules": [
           {
@@ -69,12 +69,12 @@
     },
     "permutations": [
       {
-        "condition": "query.block_state('[NAMESPACE]:grow_state') == 4",
+        "condition": "query.block_state('sb_ab:grow_state') == 4",
         "components": {
-          "[NAMESPACE]:sapling": {},
+          "sb_ab:sapling": {},
           "minecraft:material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:${id}_sapling",
+              "texture": "sb_ab:${id}_sapling",
               "render_method": "alpha_test",
               "ambient_occlusion": false,
               "face_dimming": false

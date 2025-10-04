@@ -6,7 +6,7 @@
           "id": "succulent",
           "sound": "grass",
           "lang": "Succelent",
-          "geometry": "geometry.[NAMESPACE].cross_small",
+          "geometry": "geometry.sb_ab.cross_small",
           "placement_filter": "injector:placement_filter_component_foliage",
           "selection_box": {
             "origin": [-5.5, 0, -5.5],
@@ -20,7 +20,7 @@
 
           "material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:succulent",
+              "texture": "sb_ab:succulent",
               "render_method": "alpha_test",
               "face_dimming": false,
               "ambient_occlusion": false
@@ -35,7 +35,7 @@
           "sound": "grass",
           "lang": "Mycelium Sprouts",
 
-          "geometry": "geometry.[NAMESPACE].cross_small",
+          "geometry": "geometry.sb_ab.cross_small",
           "placement_filter": "injector:placement_filter_component_foliage",
           "selection_box": {
             "origin": [-7.0, 0.0, -7.0],
@@ -49,7 +49,7 @@
           },
           "material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:mycelium_sprouts",
+              "texture": "sb_ab:mycelium_sprouts",
               "render_method": "alpha_test",
               "face_dimming": false,
               "ambient_occlusion": false
@@ -63,7 +63,7 @@
           "id": "fungal_sprouts",
           "sound": "grass",
           "lang": "Fungal Sprouts",
-          "geometry": "geometry.[NAMESPACE].cross_small",
+          "geometry": "geometry.sb_ab.cross_small",
           "placement_filter": "injector:placement_filter_stone",
           "selection_box": {
             "origin": [-5.5, 0, -5.5],
@@ -75,7 +75,7 @@
           },
           "material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:fungal_sprouts",
+              "texture": "sb_ab:fungal_sprouts",
               "render_method": "alpha_test",
               "face_dimming": false,
               "ambient_occlusion": false
@@ -90,20 +90,20 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}": { "sound": "${sound}" }
+            "sb_ab:${id}": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}.name": "${lang}",
-            "item.[NAMESPACE]:${id}": "${lang}"
+            "tile.sb_ab:${id}.name": "${lang}",
+            "item.sb_ab:${id}": "${lang}"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}": {
+            "sb_ab:${id}": {
               "textures": "textures/sb/ob/blocks/foliage/${id}.png"
             }
           }
@@ -111,10 +111,10 @@
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_bottom": {
+            "sb_ab:${id}_bottom": {
               "textures": "textures/sb/ob/blocks/foliage/${id}.bottom.png"
             },
-            "[NAMESPACE]:${id}_top": {
+            "sb_ab:${id}_top": {
               "textures": "textures/sb/ob/blocks/foliage/${id}.top.png"
             }
           }
@@ -127,7 +127,7 @@
             }
           ],
           "content": {
-            "[NAMESPACE]:${id}": {
+            "sb_ab:${id}": {
               "textures": "textures/sb/ob/blocks/foliage/${id}.top.png"
             }
           }
@@ -140,7 +140,7 @@
             }
           ],
           "content": {
-            "[NAMESPACE]:${id}": {
+            "sb_ab:${id}": {
               "textures": "textures/sb/ob/items/foliage/${id}.png"
             }
           }

@@ -11,7 +11,7 @@
       "entries": [
         {
           "type": "item",
-          "name": "[NAMESPACE]:${id}_hanging_leaves",
+          "name": "sb_ab:${id}_hanging_leaves",
           "weight": 1
         }
       ]

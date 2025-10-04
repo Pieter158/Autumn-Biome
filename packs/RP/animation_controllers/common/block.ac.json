@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].block": {
+    "controller.animation.sb_ab.block": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "block": "query.property('[NAMESPACE]:is_blocking') == 1"
+              "block": "query.property('sb_ab:is_blocking') == 1"
             }
           ],
           "blend_transition": 0.2
@@ -16,7 +16,7 @@
           "animations": ["block"],
           "transitions": [
             {
-              "idle": "query.property('[NAMESPACE]:is_blocking') == 0"
+              "idle": "query.property('sb_ab:is_blocking') == 0"
             }
           ],
           "blend_transition": 0.2

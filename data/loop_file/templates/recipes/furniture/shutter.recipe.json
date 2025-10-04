@@ -2,7 +2,7 @@
   "format_version": "1.12",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_shutter"
+      "identifier": "sb_ab:${id}_shutter"
     },
     "tags": ["sb_bf:furniture_table", "crafting_table"],
     "pattern": ["&&", "&&", "&&"],
@@ -12,7 +12,7 @@
       }
     },
     "result": {
-      "item": "[NAMESPACE]:${id}_shutter",
+      "item": "sb_ab:${id}_shutter",
       "count": 2
     }
   }

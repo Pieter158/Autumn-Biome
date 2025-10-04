@@ -18,7 +18,7 @@
       "entries": [
         {
           "type": "item",
-          "name": "[NAMESPACE]:sunstone",
+          "name": "sb_ab:sunstone",
           "functions": [
             {
               "function": "set_count",
@@ -32,7 +32,7 @@
         },
         {
           "type": "item",
-          "name": "[NAMESPACE]:palm_sapling",
+          "name": "sb_ab:palm_sapling",
           "functions": [
             {
               "function": "set_count",

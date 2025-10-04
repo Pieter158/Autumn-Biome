@@ -41,9 +41,9 @@ export class CurtainConnectBlock {
     const isOpen = block.permutation.getState(`${namespace}:open`) as boolean;
     const newOpenState = !isOpen;
     if (isOpen) {
-      block.dimension.playSound("[NAMESPACE]:curtain.open", block.location);
+      block.dimension.playSound("sb_ab:curtain.open", block.location);
     } else {
-      block.dimension.playSound("[NAMESPACE]:curtain.close", block.location);
+      block.dimension.playSound("sb_ab:curtain.close", block.location);
     }
 
     // Use a Set of string coordinates instead of Block objects to save memory

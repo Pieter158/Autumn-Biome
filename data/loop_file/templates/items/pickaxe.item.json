@@ -2,7 +2,7 @@
   "format_version": "1.21.90",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_pickaxe",
+      "identifier": "sb_ab:${id}_pickaxe",
       "menu_category": {
         "category": "equipment",
         "group": "minecraft:itemGroup.name.pickaxe"
@@ -33,7 +33,7 @@
         "value": "${pickaxe.enchantable_value}",
         "slot": "pickaxe"
       },
-      "minecraft:icon": "[NAMESPACE]:${id}_pickaxe",
+      "minecraft:icon": "sb_ab:${id}_pickaxe",
       "minecraft:repairable": {
         "repair_items": [
           {

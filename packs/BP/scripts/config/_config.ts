@@ -1,6 +1,6 @@
-export const namespace = "[NAMESPACE]";
+export const namespace = "sb_ab";
 
-export const startItems = ["[NAMESPACE]:guide"];
+export const startItems = ["sb_ab:guide"];
 export const startSound = "random.orb";
 
 // Global Lore

@@ -2,11 +2,11 @@
   "format_version": "1.13.0",
   "minecraft:sequence_feature": {
     "description": {
-      "identifier": "[NAMESPACE]:deepshard_crystal_down_sequence"
+      "identifier": "sb_ab:deepshard_crystal_down_sequence"
     },
     "features": [
-      "[NAMESPACE]:deepshard_crystal_down_check",
-      "[NAMESPACE]:deepshard_crystal_down_offset"
+      "sb_ab:deepshard_crystal_down_check",
+      "sb_ab:deepshard_crystal_down_offset"
     ]
   }
 }

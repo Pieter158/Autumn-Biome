@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_crate",
+      "identifier": "sb_ab:${id}_crate",
       "traits": {
         "minecraft:placement_direction": {
           "enabled_states": ["minecraft:facing_direction"],
@@ -33,7 +33,7 @@
       "tag:minecraft:is_axe_item_destructible": {},
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_crate",
+          "texture": "sb_ab:${id}_crate",
           "render_method": "opaque",
           "face_dimming": true,
           "ambient_occlusion": true

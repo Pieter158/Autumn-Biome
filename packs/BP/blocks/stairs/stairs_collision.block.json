@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:stairs_collision",
+      "identifier": "sb_ab:stairs_collision",
       "menu_category": {
         "category": "none",
         "is_hidden_in_commands": false
@@ -16,11 +16,11 @@
         }
       },
       "states": {
-        "[NAMESPACE]:corner": [false, true]
+        "sb_ab:corner": [false, true]
       }
     },
     "components": {
-      "[NAMESPACE]:stairs": {},
+      "sb_ab:stairs": {},
       "minecraft:movable": {
         "movement_type": "popped"
       },
@@ -36,12 +36,12 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:empty",
+          "texture": "sb_ab:empty",
           "render_method": "alpha_test"
         }
       },
       "minecraft:destruction_particles": {
-        "texture": "[NAMESPACE]:empty"
+        "texture": "sb_ab:empty"
       },
       "minecraft:loot": "loot_tables/empty.json",
       "minecraft:selection_box": false,
@@ -81,7 +81,7 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && !q.block_state('[NAMESPACE]:corner')",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && !q.block_state('sb_ab:corner')",
         "components": {
           "minecraft:collision_box": {
             "origin": [-8, 0, -8],
@@ -90,7 +90,7 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('[NAMESPACE]:corner')",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('sb_ab:corner')",
         "components": {
           "minecraft:collision_box": {
             "origin": [-8, 15.999, -8],
@@ -100,7 +100,7 @@
       },
 
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('[NAMESPACE]:corner')",
+        "condition": "q.block_state('minecraft:vertical_half') == 'bottom' && q.block_state('sb_ab:corner')",
         "components": {
           "minecraft:collision_box": {
             "origin": [-8, 0, -8],
@@ -109,7 +109,7 @@
         }
       },
       {
-        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('[NAMESPACE]:corner')",
+        "condition": "q.block_state('minecraft:vertical_half') == 'top' && q.block_state('sb_ab:corner')",
         "components": {
           "minecraft:collision_box": {
             "origin": [-8, 15.999, -8],

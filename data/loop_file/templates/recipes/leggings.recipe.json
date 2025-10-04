@@ -2,7 +2,7 @@
   "format_version": "1.17.41",
   "minecraft:recipe_shaped": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_leggings"
+      "identifier": "sb_ab:${id}_leggings"
     },
     "tags": ["crafting_table"],
     "pattern": ["***", "* *", "* *"],
@@ -11,6 +11,6 @@
         "item": "${recipe_id}"
       }
     },
-    "result": "[NAMESPACE]:${id}_leggings"
+    "result": "sb_ab:${id}_leggings"
   }
 }

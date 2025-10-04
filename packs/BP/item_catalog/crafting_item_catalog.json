@@ -7,29 +7,29 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "[NAMESPACE]:oak_crate",
-              "name": "[NAMESPACE]:itemGroup.name.crates"
+              "icon": "sb_ab:oak_crate",
+              "name": "sb_ab:itemGroup.name.crates"
             },
             "items": [
-              "[NAMESPACE]:oak_crate",
-              "[NAMESPACE]:spruce_crate",
-              "[NAMESPACE]:birch_crate",
-              "[NAMESPACE]:jungle_crate",
-              "[NAMESPACE]:acacia_crate",
-              "[NAMESPACE]:dark_oak_crate",
-              "[NAMESPACE]:mangrove_crate",
-              "[NAMESPACE]:cherry_crate",
-              "[NAMESPACE]:bamboo_crate",
-              "[NAMESPACE]:crimson_crate",
-              "[NAMESPACE]:warped_crate",
-              "[NAMESPACE]:pale_oak_crate",
-              "[NAMESPACE]:palm_crate",
-              "[NAMESPACE]:maple_crate",
-              "[NAMESPACE]:pine_crate",
-              "[NAMESPACE]:baobab_crate",
-              "[NAMESPACE]:willow_crate",
-              "[NAMESPACE]:rain_forest_crate",
-              "[NAMESPACE]:redwood_crate"
+              "sb_ab:oak_crate",
+              "sb_ab:spruce_crate",
+              "sb_ab:birch_crate",
+              "sb_ab:jungle_crate",
+              "sb_ab:acacia_crate",
+              "sb_ab:dark_oak_crate",
+              "sb_ab:mangrove_crate",
+              "sb_ab:cherry_crate",
+              "sb_ab:bamboo_crate",
+              "sb_ab:crimson_crate",
+              "sb_ab:warped_crate",
+              "sb_ab:pale_oak_crate",
+              "sb_ab:palm_crate",
+              "sb_ab:maple_crate",
+              "sb_ab:pine_crate",
+              "sb_ab:baobab_crate",
+              "sb_ab:willow_crate",
+              "sb_ab:rain_forest_crate",
+              "sb_ab:redwood_crate"
             ]
           }
         ]

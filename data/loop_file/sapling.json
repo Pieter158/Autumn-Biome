@@ -14,20 +14,20 @@
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_sapling": { "sound": "${sound}" }
+            "sb_ab:${id}_sapling": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_sapling.name": "${lang} Sapling",
-            "item.[NAMESPACE]:${id}_sapling": "${lang} Sapling"
+            "tile.sb_ab:${id}_sapling.name": "${lang} Sapling",
+            "item.sb_ab:${id}_sapling": "${lang} Sapling"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_sapling": {
+            "sb_ab:${id}_sapling": {
               "textures": "textures/sb/ob/blocks/sapling/${id}_sapling.png"
             }
           }
@@ -35,7 +35,7 @@
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_sapling": {
+            "sb_ab:${id}_sapling": {
               "textures": "textures/sb/ob/blocks/sapling/${id}_sapling.png"
             }
           }

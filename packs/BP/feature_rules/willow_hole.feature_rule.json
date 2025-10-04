@@ -2,8 +2,8 @@
   "format_version": "1.18.0",
   "minecraft:feature_rules": {
     "description": {
-      "identifier": "[NAMESPACE]:willow_hole.feature_rule",
-      "places_feature": "[NAMESPACE]:willow_hole_feature"
+      "identifier": "sb_ab:willow_hole.feature_rule",
+      "places_feature": "sb_ab:willow_hole_feature"
     },
     "conditions": {
       "placement_pass": "after_surface_pass",

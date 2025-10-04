@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}",
+      "identifier": "sb_ab:${id}",
       "menu_category": {
         "category": "${category}",
         "group": "${item_group}"

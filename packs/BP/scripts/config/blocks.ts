@@ -82,7 +82,7 @@ export function registerBlocks() {
   registerMineXP();
 
   BlockBehavior.register({
-    id: "[NAMESPACE]:maple_syrup_log",
+    id: "sb_ab:maple_syrup_log",
     crop: {
       states: 4,
       growthRateMultiplier: 0.04,
@@ -91,7 +91,7 @@ export function registerBlocks() {
         {
           triggerState: 4,
           item: "minecraft:glass_bottle",
-          transformItem: "[NAMESPACE]:maple_syrup_potion",
+          transformItem: "sb_ab:maple_syrup_potion",
           nextState: 1,
           effects: {
             sound: "use.honey_block",
@@ -102,7 +102,7 @@ export function registerBlocks() {
   });
 
   BlockBehavior.register({
-    id: "[NAMESPACE]:wall_mushrooms",
+    id: "sb_ab:wall_mushrooms",
     multiPlacement: {
       sound: "dig.fungus",
       states: 3,
@@ -110,10 +110,10 @@ export function registerBlocks() {
   });
 
   BlockBehavior.register({
-    id: "[NAMESPACE]:icicles",
+    id: "sb_ab:icicles",
     gravity: {
       entity: {
-        id: "[NAMESPACE]:fallen_icicles",
+        id: "sb_ab:fallen_icicles",
       },
       trigger: {
         projectileHit: true,
@@ -131,7 +131,7 @@ export function registerBlocks() {
   });
 
   BlockBehavior.register({
-    id: "[NAMESPACE]:thin_ice",
+    id: "sb_ab:thin_ice",
     stepOn: {
       code: (event) => {
         const location = event.block.location;
@@ -151,7 +151,7 @@ export function registerBlocks() {
               value: "bottom",
             },
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: false,
             },
           ],
@@ -162,7 +162,7 @@ export function registerBlocks() {
           transformTo: {
             id: "minecraft:ice",
           },
-          item: "[NAMESPACE]:thin_ice",
+          item: "sb_ab:thin_ice",
           sound: "random.glass",
         },
         {
@@ -172,7 +172,7 @@ export function registerBlocks() {
               value: "top",
             },
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: false,
             },
           ],
@@ -183,7 +183,7 @@ export function registerBlocks() {
           transformTo: {
             id: "minecraft:ice",
           },
-          item: "[NAMESPACE]:thin_ice",
+          item: "sb_ab:thin_ice",
           sound: "random.glass",
         },
       ],

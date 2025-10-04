@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].casting": {
+    "controller.animation.sb_ab.casting": {
       "initial_state": "default",
       "states": {
         "default": {

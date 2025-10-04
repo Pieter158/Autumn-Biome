@@ -21,7 +21,7 @@
         }
       ]
     },
-    "[NAMESPACE]:magnetism": {
+    "sb_ab:magnetism": {
       "category": "neutral",
       "sounds": [
         {

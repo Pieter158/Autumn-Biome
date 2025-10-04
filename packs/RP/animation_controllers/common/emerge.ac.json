@@ -1,13 +1,13 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].emerge": {
+    "controller.animation.sb_ab.emerge": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "emerge": "query.property('[NAMESPACE]:is_emerging') == 1"
+              "emerge": "query.property('sb_ab:is_emerging') == 1"
             }
           ],
           "blend_transition": 0.1
@@ -16,20 +16,20 @@
           "animations": ["emerge"],
           "transitions": [
             {
-              "idle": "query.property('[NAMESPACE]:is_emerging') == 0 && q.all_animations_finished"
+              "idle": "query.property('sb_ab:is_emerging') == 0 && q.all_animations_finished"
             }
           ],
           "blend_transition": 0.1
         }
       }
     },
-    "controller.animation.[NAMESPACE].vanish": {
+    "controller.animation.sb_ab.vanish": {
       "initial_state": "idle",
       "states": {
         "idle": {
           "transitions": [
             {
-              "vanish": "query.property('[NAMESPACE]:is_vanishing') == 1"
+              "vanish": "query.property('sb_ab:is_vanishing') == 1"
             }
           ],
           "blend_transition": 0.1
@@ -38,7 +38,7 @@
           "animations": ["vanish"],
           "transitions": [
             {
-              "idle": "query.property('[NAMESPACE]:is_vanishing') == 0 && q.all_animations_finished"
+              "idle": "query.property('sb_ab:is_vanishing') == 0 && q.all_animations_finished"
             }
           ],
           "blend_transition": 0.1

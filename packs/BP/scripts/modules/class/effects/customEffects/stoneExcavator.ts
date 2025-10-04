@@ -29,26 +29,26 @@ const pickaxeTypes = [
   "minecraft:golden_pickaxe",
   "minecraft:diamond_pickaxe",
   "minecraft:netherite_pickaxe",
-  "[NAMESPACE]:deepshard_pickaxes",
+  "sb_ab:deepshard_pickaxes",
 ];
 
 // Array of custom stone blocks from block_set.json
 const customStoneBlocks = [
   // Custom stone variants
-  "[NAMESPACE]:limestone",
-  "[NAMESPACE]:limestone_bricks",
-  "[NAMESPACE]:polished_limestone",
-  "[NAMESPACE]:thin_limestone_bricks",
-  "[NAMESPACE]:andesite_bricks",
-  "[NAMESPACE]:calcite_bricks",
-  "[NAMESPACE]:diorite_bricks",
-  "[NAMESPACE]:granite_bricks",
-  "[NAMESPACE]:ice_bricks",
+  "sb_ab:limestone",
+  "sb_ab:limestone_bricks",
+  "sb_ab:polished_limestone",
+  "sb_ab:thin_limestone_bricks",
+  "sb_ab:andesite_bricks",
+  "sb_ab:calcite_bricks",
+  "sb_ab:diorite_bricks",
+  "sb_ab:granite_bricks",
+  "sb_ab:ice_bricks",
   // Custom ores and materials
-  "[NAMESPACE]:cobalt_ore",
-  "[NAMESPACE]:ruby_ore",
-  "[NAMESPACE]:deepshard_crystal",
-  "[NAMESPACE]:fungal_deepslate",
+  "sb_ab:cobalt_ore",
+  "sb_ab:ruby_ore",
+  "sb_ab:deepshard_crystal",
+  "sb_ab:fungal_deepslate",
 ];
 
 /**

@@ -2,31 +2,31 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_special_fence",
+      "identifier": "sb_ab:${id}_special_fence",
       "menu_category": {
         "category": "construction"
       },
       "states": {
-        "[NAMESPACE]:connect_north": [false, true],
-        "[NAMESPACE]:connect_east": [false, true],
-        "[NAMESPACE]:connect_south": [false, true],
-        "[NAMESPACE]:connect_west": [false, true],
-        "[NAMESPACE]:connect_up": [false, true],
-        "[NAMESPACE]:pole": [true, false]
+        "sb_ab:connect_north": [false, true],
+        "sb_ab:connect_east": [false, true],
+        "sb_ab:connect_south": [false, true],
+        "sb_ab:connect_west": [false, true],
+        "sb_ab:connect_up": [false, true],
+        "sb_ab:pole": [true, false]
       }
     },
     "components": {
       "minecraft:item_visual": {
-        "geometry": "geometry.[NAMESPACE].special_fence.item",
+        "geometry": "geometry.sb_ab.special_fence.item",
         "material_instances": {
           "*": {
-            "texture": "[NAMESPACE]:${id}_special_fence",
+            "texture": "sb_ab:${id}_special_fence",
             "render_method": "alpha_test"
           }
         }
       },
-      "tag:[NAMESPACE]:wall_connect": {},
-      "[NAMESPACE]:wall_connect": {},
+      "tag:sb_ab:wall_connect": {},
+      "sb_ab:wall_connect": {},
       "minecraft:collision_box": {
         "origin": [-2, 0, -2],
         "size": [4, 16, 4]
@@ -40,15 +40,15 @@
         "size": [4, 12.3, 4]
       },
       "minecraft:geometry": {
-        "identifier": "geometry.[NAMESPACE].special_fence",
+        "identifier": "geometry.sb_ab.special_fence",
         "bone_visibility": {
-          "connect_north": "q.block_state('[NAMESPACE]:connect_north')",
-          "connect_east": "q.block_state('[NAMESPACE]:connect_east')",
-          "connect_south": "q.block_state('[NAMESPACE]:connect_south')",
-          "connect_west": "q.block_state('[NAMESPACE]:connect_west')",
-          "connect_north_south": "q.block_state('[NAMESPACE]:connect_north') == true && q.block_state('[NAMESPACE]:connect_east') == false && q.block_state('[NAMESPACE]:connect_south') == true && q.block_state('[NAMESPACE]:connect_west') == false",
-          "connect_east_west": "q.block_state('[NAMESPACE]:connect_north') == false && q.block_state('[NAMESPACE]:connect_east') == true && q.block_state('[NAMESPACE]:connect_south') == false && q.block_state('[NAMESPACE]:connect_west') == true",
-          "pole": "q.block_state('[NAMESPACE]:pole') == true"
+          "connect_north": "q.block_state('sb_ab:connect_north')",
+          "connect_east": "q.block_state('sb_ab:connect_east')",
+          "connect_south": "q.block_state('sb_ab:connect_south')",
+          "connect_west": "q.block_state('sb_ab:connect_west')",
+          "connect_north_south": "q.block_state('sb_ab:connect_north') == true && q.block_state('sb_ab:connect_east') == false && q.block_state('sb_ab:connect_south') == true && q.block_state('sb_ab:connect_west') == false",
+          "connect_east_west": "q.block_state('sb_ab:connect_north') == false && q.block_state('sb_ab:connect_east') == true && q.block_state('sb_ab:connect_south') == false && q.block_state('sb_ab:connect_west') == true",
+          "pole": "q.block_state('sb_ab:pole') == true"
         }
       },
       "tag:wood": {},
@@ -69,7 +69,7 @@
       },
       "minecraft:material_instances": {
         "*": {
-          "texture": "[NAMESPACE]:${id}_special_fence",
+          "texture": "sb_ab:${id}_special_fence",
           "render_method": "alpha_test"
         }
       },
@@ -87,18 +87,18 @@
     },
     "permutations": [
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_up') == true",
+        "condition": "q.block_state('sb_ab:connect_up') == true",
         "components": {
           "minecraft:material_instances": {
             "*": {
-              "texture": "[NAMESPACE]:${id}_special_fence_connect",
+              "texture": "sb_ab:${id}_special_fence_connect",
               "render_method": "alpha_test"
             }
           }
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_south')",
+        "condition": "q.block_state('sb_ab:connect_south')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -2],
@@ -111,7 +111,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north')",
+        "condition": "q.block_state('sb_ab:connect_north')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -8],
@@ -124,7 +124,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_east')",
+        "condition": "q.block_state('sb_ab:connect_east')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -2],
@@ -137,7 +137,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -2],
@@ -150,7 +150,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_south')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_south')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -8],
@@ -163,7 +163,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_east') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_east') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -2],
@@ -176,7 +176,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_east')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_east')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
@@ -189,7 +189,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -8],
@@ -202,7 +202,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -2],
@@ -215,7 +215,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_east')",
+        "condition": "q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_east')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -2],
@@ -228,7 +228,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_east') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_east') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
@@ -241,7 +241,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_east') && !q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_east') && !q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],
@@ -254,7 +254,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_south') && !q.block_state('[NAMESPACE]:connect_east') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_south') && !q.block_state('sb_ab:connect_east') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-2, 0, -8],
@@ -267,7 +267,7 @@
         }
       },
       {
-        "condition": "!q.block_state('[NAMESPACE]:connect_north') && q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_east') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "!q.block_state('sb_ab:connect_north') && q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_east') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -2],
@@ -280,7 +280,7 @@
         }
       },
       {
-        "condition": "q.block_state('[NAMESPACE]:connect_north') && !q.block_state('[NAMESPACE]:connect_south') && q.block_state('[NAMESPACE]:connect_east') && q.block_state('[NAMESPACE]:connect_west')",
+        "condition": "q.block_state('sb_ab:connect_north') && !q.block_state('sb_ab:connect_south') && q.block_state('sb_ab:connect_east') && q.block_state('sb_ab:connect_west')",
         "components": {
           "minecraft:selection_box": {
             "origin": [-8, 0, -8],

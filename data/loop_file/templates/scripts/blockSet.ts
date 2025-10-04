@@ -1,6 +1,6 @@
 //@ts-nocheck
 BlockBehavior.register({
-  id: "[NAMESPACE]:${id}_slab",
+  id: "sb_ab:${id}_slab",
   transform: {
     transforms: [
       {
@@ -10,7 +10,7 @@ BlockBehavior.register({
             value: "bottom",
           },
           {
-            state: "[NAMESPACE]:combined",
+            state: "sb_ab:combined",
             value: false,
           },
         ],
@@ -21,12 +21,12 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: true,
             },
           ],
         },
-        item: "[NAMESPACE]:${id}_slab",
+        item: "sb_ab:${id}_slab",
         sound: "${slab_sound}",
       },
       {
@@ -36,7 +36,7 @@ BlockBehavior.register({
             value: "top",
           },
           {
-            state: "[NAMESPACE]:combined",
+            state: "sb_ab:combined",
             value: false,
           },
         ],
@@ -47,12 +47,12 @@ BlockBehavior.register({
         transformTo: {
           states: [
             {
-              state: "[NAMESPACE]:combined",
+              state: "sb_ab:combined",
               value: true,
             },
           ],
         },
-        item: "[NAMESPACE]:${id}_slab",
+        item: "sb_ab:${id}_slab",
         sound: "${slab_sound}",
       },
     ],

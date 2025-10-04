@@ -2,7 +2,7 @@
   "format_version": "1.21.100",
   "minecraft:block": {
     "description": {
-      "identifier": "[NAMESPACE]:${id}_hole_log",
+      "identifier": "sb_ab:${id}_hole_log",
       "menu_category": {
         "category": "nature"
       },
@@ -48,7 +48,7 @@
           "texture": "${prefix}${id}_log_side"
         },
         "south": {
-          "texture": "[NAMESPACE]:${id}_hole_log"
+          "texture": "sb_ab:${id}_hole_log"
         }
       },
       "minecraft:light_dampening": 15,

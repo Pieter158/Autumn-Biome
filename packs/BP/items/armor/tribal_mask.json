@@ -2,13 +2,13 @@
   "format_version": "1.21.40",
   "minecraft:item": {
     "description": {
-      "identifier": "[NAMESPACE]:tribal_mask",
+      "identifier": "sb_ab:tribal_mask",
       "menu_category": {
         "category": "equipment"
       }
     },
     "components": {
-      "minecraft:icon": "[NAMESPACE]:tribal_mask",
+      "minecraft:icon": "sb_ab:tribal_mask",
       "minecraft:max_stack_size": 1,
       "minecraft:enchantable": {
         "value": 10,

@@ -1,7 +1,7 @@
 {
   "format_version": "1.10.0",
   "animation_controllers": {
-    "controller.animation.[NAMESPACE].has_rider": {
+    "controller.animation.sb_ab.has_rider": {
       "initial_state": "idle",
       "states": {
         "idle": {
@@ -23,7 +23,7 @@
         }
       }
     },
-    "controller.animation.[NAMESPACE].is_riding": {
+    "controller.animation.sb_ab.is_riding": {
       "initial_state": "idle",
       "states": {
         "idle": {

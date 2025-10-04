@@ -11,90 +11,90 @@
           "lang": "Red Maple",
           "map_color": "#B4BF61",
           "map_color_leaves": "#606928",
-          "valid_blocks": ["[NAMESPACE]:red_maple_log"]
+          "valid_blocks": ["sb_ab:red_maple_log"]
         }
       ],
       "files": [
         {
           "inject": "RP/blocks.json",
           "content": {
-            "[NAMESPACE]:${id}_fence": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_fence_gate": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_door": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_trapdoor": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_planks": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_slab": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_leaves": { "sound": "grass" },
-            "[NAMESPACE]:${id}_log": { "sound": "${sound}" },
-            "[NAMESPACE]:stripped_${id}_log": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_wood": { "sound": "${sound}" },
-            "[NAMESPACE]:stripped_${id}_wood": { "sound": "${sound}" },
-            "[NAMESPACE]:${id}_stairs": { "sound": "${sound}" }
+            "sb_ab:${id}_fence": { "sound": "${sound}" },
+            "sb_ab:${id}_fence_gate": { "sound": "${sound}" },
+            "sb_ab:${id}_door": { "sound": "${sound}" },
+            "sb_ab:${id}_trapdoor": { "sound": "${sound}" },
+            "sb_ab:${id}_planks": { "sound": "${sound}" },
+            "sb_ab:${id}_slab": { "sound": "${sound}" },
+            "sb_ab:${id}_leaves": { "sound": "grass" },
+            "sb_ab:${id}_log": { "sound": "${sound}" },
+            "sb_ab:stripped_${id}_log": { "sound": "${sound}" },
+            "sb_ab:${id}_wood": { "sound": "${sound}" },
+            "sb_ab:stripped_${id}_wood": { "sound": "${sound}" },
+            "sb_ab:${id}_stairs": { "sound": "${sound}" }
           }
         },
         {
           "inject": "RP/texts/en_US.lang",
           "content": {
-            "tile.[NAMESPACE]:${id}_fence.name": "${lang} Fence",
-            "item.[NAMESPACE]:${id}_fence": "${lang} Fence",
-            "tile.[NAMESPACE]:${id}_fence_gate.name": "${lang} Fence Gate",
-            "item.[NAMESPACE]:${id}_fence_gate": "${lang} Fence Gate",
-            "tile.[NAMESPACE]:${id}_door.name": "${lang} Door",
-            "item.[NAMESPACE]:${id}_door": "${lang} Door",
-            "tile.[NAMESPACE]:${id}_trapdoor.name": "${lang} Trapdoor",
-            "item.[NAMESPACE]:${id}_trapdoor": "${lang} Trapdoor",
-            "tile.[NAMESPACE]:${id}_planks.name": "${lang} Planks",
-            "item.[NAMESPACE]:${id}_planks": "${lang} Planks",
-            "tile.[NAMESPACE]:${id}_slab.name": "${lang} Slab",
-            "item.[NAMESPACE]:${id}_slab": "${lang} Slab",
-            "tile.[NAMESPACE]:${id}_leaves.name": "${lang} Leaves",
-            "item.[NAMESPACE]:${id}_leaves": "${lang} Leaves",
-            "tile.[NAMESPACE]:${id}_log.name": "${lang} Log",
-            "item.[NAMESPACE]:${id}_log": "${lang} Log",
-            "tile.[NAMESPACE]:stripped_${id}_log.name": "Stripped ${lang} Log",
-            "item.[NAMESPACE]:stripped_${id}_log": "Stripped ${lang} Log",
-            "tile.[NAMESPACE]:${id}_wood.name": "${lang} Wood",
-            "item.[NAMESPACE]:${id}_wood": "${lang} Wood",
-            "tile.[NAMESPACE]:stripped_${id}_wood.name": "Stripped ${lang} Wood",
-            "item.[NAMESPACE]:stripped_${id}_wood": "Stripped ${lang} Wood",
-            "tile.[NAMESPACE]:${id}_stairs.name": "Stripped ${lang} Stairs",
-            "item.[NAMESPACE]:${id}_stairs": "Stripped ${lang} Stairs"
+            "tile.sb_ab:${id}_fence.name": "${lang} Fence",
+            "item.sb_ab:${id}_fence": "${lang} Fence",
+            "tile.sb_ab:${id}_fence_gate.name": "${lang} Fence Gate",
+            "item.sb_ab:${id}_fence_gate": "${lang} Fence Gate",
+            "tile.sb_ab:${id}_door.name": "${lang} Door",
+            "item.sb_ab:${id}_door": "${lang} Door",
+            "tile.sb_ab:${id}_trapdoor.name": "${lang} Trapdoor",
+            "item.sb_ab:${id}_trapdoor": "${lang} Trapdoor",
+            "tile.sb_ab:${id}_planks.name": "${lang} Planks",
+            "item.sb_ab:${id}_planks": "${lang} Planks",
+            "tile.sb_ab:${id}_slab.name": "${lang} Slab",
+            "item.sb_ab:${id}_slab": "${lang} Slab",
+            "tile.sb_ab:${id}_leaves.name": "${lang} Leaves",
+            "item.sb_ab:${id}_leaves": "${lang} Leaves",
+            "tile.sb_ab:${id}_log.name": "${lang} Log",
+            "item.sb_ab:${id}_log": "${lang} Log",
+            "tile.sb_ab:stripped_${id}_log.name": "Stripped ${lang} Log",
+            "item.sb_ab:stripped_${id}_log": "Stripped ${lang} Log",
+            "tile.sb_ab:${id}_wood.name": "${lang} Wood",
+            "item.sb_ab:${id}_wood": "${lang} Wood",
+            "tile.sb_ab:stripped_${id}_wood.name": "Stripped ${lang} Wood",
+            "item.sb_ab:stripped_${id}_wood": "Stripped ${lang} Wood",
+            "tile.sb_ab:${id}_stairs.name": "Stripped ${lang} Stairs",
+            "item.sb_ab:${id}_stairs": "Stripped ${lang} Stairs"
           }
         },
         {
           "inject": "RP/textures/terrain_texture.json",
           "content": {
-            "[NAMESPACE].door_${id}_bottom": {
+            "sb_ab.door_${id}_bottom": {
               "textures": "textures/sb/ob/blocks/door/${id}_door_bottom.png"
             },
-            "[NAMESPACE].door_${id}_top": {
+            "sb_ab.door_${id}_top": {
               "textures": "textures/sb/ob/blocks/door/${id}_door_top.png"
             },
-            "[NAMESPACE]:${id}_trapdoor": {
+            "sb_ab:${id}_trapdoor": {
               "textures": "textures/sb/ob/blocks/trapdoor/${id}_trapdoor.png"
             },
-            "[NAMESPACE]:${id}_planks": {
+            "sb_ab:${id}_planks": {
               "textures": "textures/sb/ob/blocks/planks/${id}_planks.png"
             },
-            "[NAMESPACE]:${id}_slab": {
+            "sb_ab:${id}_slab": {
               "textures": "textures/sb/ob/blocks/planks/${id}_planks.png"
             },
-            "[NAMESPACE]:${id}_leaves": {
+            "sb_ab:${id}_leaves": {
               "textures": "textures/sb/ob/blocks/leaves/${id}_leaves.png"
             },
-            "[NAMESPACE]:${id}_wood": {
+            "sb_ab:${id}_wood": {
               "textures": "textures/sb/ob/blocks/log/${id}_wood.png"
             },
-            "[NAMESPACE]:${id}_log_side": {
+            "sb_ab:${id}_log_side": {
               "textures": "textures/sb/ob/blocks/log/${id}_log_side.png"
             },
-            "[NAMESPACE]:${id}_log_top": {
+            "sb_ab:${id}_log_top": {
               "textures": "textures/sb/ob/blocks/log/${id}_log_top.png"
             },
-            "[NAMESPACE]:stripped_${id}_log_side": {
+            "sb_ab:stripped_${id}_log_side": {
               "textures": "textures/sb/ob/blocks/log/stripped_${id}_log_side.png"
             },
-            "[NAMESPACE]:stripped_${id}_log_top": {
+            "sb_ab:stripped_${id}_log_top": {
               "textures": "textures/sb/ob/blocks/log/stripped_${id}_log_top.png"
             }
           }
@@ -102,7 +102,7 @@
         {
           "inject": "RP/textures/item_texture.json",
           "content": {
-            "[NAMESPACE]:${id}_door": {
+            "sb_ab:${id}_door": {
               "textures": "textures/sb/ob/items/door/${id}_door.png"
             }
           }

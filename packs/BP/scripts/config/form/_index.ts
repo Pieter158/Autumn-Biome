@@ -1,10 +1,10 @@
 import mainForms, { mainForm as MainForm } from "./main";
 
 export const forms = [
-  //{ forms: horrorForms, trigger: "[NAMESPACE]:horror_guide", mainForm: HorrorMainForm },
+  //{ forms: horrorForms, trigger: "sb_ab:horror_guide", mainForm: HorrorMainForm },
   {
     forms: mainForms,
-    trigger: "[NAMESPACE]:overhauled_guide",
+    trigger: "sb_ab:overhauled_guide",
     mainForm: MainForm,
   },
 
